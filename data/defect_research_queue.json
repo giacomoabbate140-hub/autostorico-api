@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T07:55:24.579885+00:00",
-  "cursor": 20,
+  "updatedAt": "2026-12-04T20:49:26.117696+00:00",
+  "cursor": 23,
   "candidates": [
     {
       "status": "approved",
@@ -4603,6 +4603,20 @@
       "title": "Argomenti comuni Classe A - Mercedes-Benz Club Italia",
       "snippet": "Varie problematiche classe <strong>A D180 automatica</strong> Ultimo messaggio da Startaxi Risposte: 1 da Alessio Franzetti » mar mar 24, 2020 8:43 pm:",
       "sourceUrl": "https://www.mercedesbenzclub.it/forum/viewforum.php?f=260"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-04T20:49:26.117696+00:00",
+      "make": "Peugeot",
+      "model": "3008",
+      "year": 2019,
+      "engine": "1.5 BlueHDi",
+      "sourceName": "Passione Peugeot Auto Club Italia",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "richiamo per 1.5 BlueHdi, catena albero a camme (MXL) - Pagina 10 - Passione Peugeot Auto Club Italia - FORUM",
+      "snippet": "Essendo <strong>campagna di richiamo non mi hanno rilasciato ricevuta del lavoro fatto</strong>. Messaggio da Dymanet2 » 25/09/2025, 15:34 · Messaggio da Taurus76 » 26/09/2025, 11:38 Quindi il difetto al castelletto era proprio legato alla catena di montaggio e viene corretto in automatico con l’intervento: ottima notizia, così non devo preoccuparmi di farlo presente. Per curiosità: tu avevi fatto il lavoro direttamente in occasione della campagna MXL o in precedenza? 407 2.0 Hdi Tecno (2009 400.000 km) 3008 1.5 Hdi (2019 58.300 km 2022 157.000 km) ... Ritirata ieri dalla concessionaria Peugeot, effettuato intervento di assistenza previsto dal richiamo MXL dopo 2 mesi dalla verifica e constatazione del problema ed attesa di arrivo dei pezzi. Peugeot 3008 1.5 BlueHDI 130 cv GT Line (Marzo 2019) Ho letto che in alcuni casi, a seconda dello stato del motore, possono intervenire anche su albero a camme e valvole, quindi mi chiedevo se nel tuo caso abbiano fatto un lavoro più esteso. Saluti Mi hanno soltanto sostituito il kit catena che comprende sicuro il castelletto visto che la catena è da 8 e non più da 7 ma non so altro. Essendo campagna di richiamo non mi hanno rilasciato ricevuta del lavoro fatto.",
+      "sourceUrl": "http://www.forumpassionepeugeot.it/viewtopic.php?t=126449&start=135"
     }
   ],
   "latestUpdate": {
