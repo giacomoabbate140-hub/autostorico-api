@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T07:17:02.106558+00:00",
-  "cursor": 17,
+  "updatedAt": "2026-12-04T07:55:24.579885+00:00",
+  "cursor": 20,
   "candidates": [
     {
       "status": "approved",
@@ -4561,23 +4561,65 @@
       "title": "Segni nel display di Alfa Romeo Giulia - ClubAlfa.it Forum",
       "snippet": "Clicca per espandere... Questi errori di difetti sono da pivelli e non di una casa di 110 anni di storia ed esperienza. La cosa più grave é che appurata la diffusa problematica non hanno fatto un richiamo per tutti modificando lo schermo... Mi ricorda molto le maniglie Giulietta che si rompevano e dovevi sostituire tutto e ancora oggi viene perculata per questo.... Ciao a tutti, accendendo il quadro in garage ho notato questi segni nel display, sono all'interno non esternamente. Cosa ne dite é successo a qualcuno? Fino a due giorni fa nn c'erano ne sono sicuro. Clicca per espandere... Questi errori di difetti sono da pivelli e non di una casa di 110 anni di storia ed esperienza. La cosa più grave é che appurata la diffusa problematica non hanno fatto un richiamo per tutti modificando lo schermo... Mi ricorda molto le maniglie Giulietta che si rompevano e dovevi sostituire tutto e ancora oggi viene perculata per questo.... Clicca per espandere... Che vergogna comunque.....sputtanarsi per una cosa che io reputo molto grave un difetto in abitacolo così diffuso ed evidente su auto di questi prezzi é inammissibile e serve solo ad abbassare la percezione di qualità e affidabilità del modello ....",
       "sourceUrl": "https://forum.clubalfa.it/threads/segni-nel-display-di-alfa-romeo-giulia.113311/page-33"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-04T07:55:24.579885+00:00",
+      "make": "Mercedes-Benz",
+      "model": "Classe A",
+      "year": 2018,
+      "engine": "180d",
+      "sourceName": "Mercedes-Benz Club Italia",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Azione di richiamo R20_17 - Pagina 3 - Mercedes-Benz Club Italia",
+      "snippet": "La mia A è stata immatricolata in Febbraio 2016 non so lo data di produzione esatta. <strong>È una 180d</strong>. Ciao a tutti, Ritirata oggi la raccomandata. La mia A è stata immatricolata in Febbraio 2016 non so lo data di produzione esatta. È una 180d. Classe A 180D Automatic Premium Nero Notte con: Mirror Package, Light and sight package, COMAND Online, CarPlay, MirrorLink, Park assist, Sistema di assistenza abbaglianti adattivi, Keyless Start, Lowered comfort suspension Arrivata oggi la famosa lettera W176 180d sport (Restyling) prodotta il 21 gennaio 2016 e immatricolata a febbraio 2016",
+      "sourceUrl": "https://www.mercedesbenzclub.it/forum/viewtopic.php?t=107980&start=30"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-04T07:55:24.579885+00:00",
+      "make": "Mercedes-Benz",
+      "model": "Classe A",
+      "year": 2018,
+      "engine": "180d",
+      "sourceName": "Ministero delle infrastrutture e dei trasporti",
+      "sourceType": "official_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "1 BOLLETTINO SEMESTRALE DI RICHIAMO DEI VEICOLI DIFETTOSI E’ il",
+      "snippet": "260 | <strong>MERCEDES Classe A</strong>, B/GLA/CLA In base a tali accordi, i Costruttori e Concessionari di autoveicoli, motoveicoli e ciclomotori comunicano al Dipartimento dei trasporti terrestri la notizia dell’avvio di “campagne di richiamo” dei veicoli nei quali siano stati accertati difetti di sicurezza tali – per rilevanza e per il numero delle unità coinvolte – da comportare la necessità di una verifica di stato d’uso e di eventuali interventi di ripristino; si sono inoltre obbligati a rendere noto, periodicamente e sino al completamento di ogni campagna di richiamo, il tasso di risposta dell’Utenza. Nel sito INTERNET www.mit.gov.it del Dipartimento vengono di volta in volta pubblicate (Albo dei richiami) le schede delle singole campagne, contenenti più dettagliate informazioni, alla cui consultazione si rinvia: avendo, l’elencazione che segue, carattere meramente riassuntivo e sintetico. N.B. Campagna di richiamo 1, conclusa al 31 dicembre 2008 NOTA: | Campagne n.",
+      "sourceUrl": "https://www.mit.gov.it/sites/default/files/media/documentazione/2018-04/Bollettino%20semestrale%20di%20richiamo%20dei%20veicoli%20difettosi%20n.34.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-04T07:55:24.579885+00:00",
+      "make": "Mercedes-Benz",
+      "model": "Classe A",
+      "year": 2018,
+      "engine": "180d",
+      "sourceName": "Mercedes-Benz Club Italia",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Argomenti comuni Classe A - Mercedes-Benz Club Italia",
+      "snippet": "Varie problematiche classe <strong>A D180 automatica</strong> Ultimo messaggio da Startaxi Risposte: 1 da Alessio Franzetti » mar mar 24, 2020 8:43 pm:",
+      "sourceUrl": "https://www.mercedesbenzclub.it/forum/viewforum.php?f=260"
     }
   ],
   "latestUpdate": {
-    "id": "2026-10-18T04:32:54.758351+00:00",
-    "updatedAt": "2026-10-18T04:32:54.758351+00:00",
+    "id": "2026-12-04T07:55:24.579885+00:00",
+    "updatedAt": "2026-12-04T07:55:24.579885+00:00",
     "addedCount": 1,
-    "summary": "Trovate 1 nuove fonti ufficiali per Land Rover Range Rover Evoque, in verifica.",
+    "summary": "Trovate 1 nuove fonti ufficiali per Mercedes-Benz Classe A, in verifica.",
     "details": [
-      "Ministero delle infrastrutture e dei trasporti: bollettino semestrale di richiamo dei veicoli difettosi"
+      "Ministero delle infrastrutture e dei trasporti: 1 BOLLETTINO SEMESTRALE DI RICHIAMO DEI VEICOLI DIFETTOSI E’ il"
     ],
     "sources": [
-      "https://www.mit.gov.it/sites/default/files/media/documentazione/2020-01/Bollettino%20semestrale%20di%20richiamo%20dei%20veicoli%20difettosi%20n.38.pdf"
+      "https://www.mit.gov.it/sites/default/files/media/documentazione/2018-04/Bollettino%20semestrale%20di%20richiamo%20dei%20veicoli%20difettosi%20n.34.pdf"
     ],
     "vehicles": [
       {
-        "make": "Land Rover",
-        "model": "Range Rover Evoque"
+        "make": "Mercedes-Benz",
+        "model": "Classe A"
       }
     ]
   }
