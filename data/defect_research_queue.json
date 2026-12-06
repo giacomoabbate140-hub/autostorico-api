@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T20:28:23.054107+00:00",
-  "cursor": 0,
+  "updatedAt": "2026-12-06T07:30:11.458345+00:00",
+  "cursor": 3,
   "candidates": [
     {
       "status": "approved",
@@ -4687,6 +4687,20 @@
       "title": "Comunicato di Volkswagen AG | Volkswagen Italia",
       "snippet": "I clienti che scelgono di acquistare tali veicoli devono essere consapevoli che, oltre alla impossibilità di ricevere assistenza (anche in relazione ad eventuali azioni di richiamo che dovessero coinvolgere i prodotti in questione), garanzia e fornitura di pezzi di ricambio, i veicoli sono dotati di una versionesoftware destinata ad un altro mercato, per il quale la rete di assistenza Volkswagen non può prestare alcuna assistenza e/o supporto. Inoltre, questi modelli Golf, T‑Roc e ID. importati [...] Nonostante le dichiarazioni dei rivenditori di tali veicoli - non facenti partedella rete di vendita Volkswagen - questi modelli Volkswagen Golf, T‑Roc e ID. non godono della garanzia prevista per il mercato europeo. Inoltre, tutte le attività di assistenza e manutenzione, tra cui l’applicazione della garanzia e della correntezza commerciale, non possono essere offerti dalle aziende facenti parte della rete di assistenza Volkswagen. Oltre a ciò, il Costruttore Volkswagen AG e, per il mercato",
       "sourceUrl": "https://www.volkswagen.it/it/area-clienti/informazioni-utili/comunicato.html"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-06T07:30:11.458345+00:00",
+      "make": "Alfa Romeo",
+      "model": "Giulietta",
+      "year": 2016,
+      "engine": "1.6 Multijet",
+      "sourceName": "ClubAlfa",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Giulietta 1.6 jtdm revisione pompa + distribuzione - ClubAlfa",
+      "snippet": "Una info <strong>Alfa Romeo ha ammesso o meno il difetto sulla pompa</strong> a quanto leggo riscontrato da più utenti, o meno. Per la sola revisione della pompa ad alta pressione del carburante \"BOSCH Pompa ad alta pressione N° d'articolo: 0 445 010 305 hanno chiesto € 350,00, unico dato certo, oltre la cinghia di distribuzione e pompa annessa (in precedenza € 325,00) non vorrei sbagliare ma andrò a finire iintorno alle 700,00/800,00 euro. Una info Alfa Romeo ha ammesso o meno il difetto sulla pompa a quanto leggo riscontrato da più utenti, o meno. Da un po' di tempo la mia Giulietta ha iniziato a perdere gocce di gasolio, cosa che sembrava di poco conto (magari una guarnizione lenta). Ma ahimè il meccanico mi ha dato la brutta notizia: perde dall'alberino della pompa, e quindi è da revisionare. A detta sua è una partita di motori 1.6 fiat difettosa che presenta lo stesso problema per tutti i veicoli. Clicca per espandere... Mi sono attivato su indicazione del meccanico stesso, la mia perplessità è legata alla affidabilità e durata nel tempo a seguito della revisione della pompa presso un centro Bosh, oltre al prezzo che mi sembra altino, e la garanzia di un solo anno.",
+      "sourceUrl": "https://forum.clubalfa.it/threads/giulietta-1-6-jtdm-revisione-pompa-distribuzione.125678/"
     }
   ],
   "latestUpdate": {
