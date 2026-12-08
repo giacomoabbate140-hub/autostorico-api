@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T08:07:37.579163+00:00",
-  "cursor": 9,
+  "updatedAt": "2026-12-08T01:58:43.705332+00:00",
+  "cursor": 12,
   "candidates": [
     {
       "status": "approved",
@@ -4925,6 +4925,20 @@
       "title": "DACIA DUSTER: IL SALTO DI QUALITÀ DATO DALLA PIATTAFORMA CMF-B  - Dacia media website Italia",
       "snippet": "La piattaforma permette inoltre l'elettrificazione della gamma Duster, disponibile con motorizzazioni mild e full hybrid.\n\n01 Luglio 2026\n\nImmagine - DACIA DUSTER: IL SALTO DI QUALITÀ DATO DALLA PIATTAFORMA CMF-B [...] DACIA DUSTER\n\nPubblicato su 01/07/2026 | Vedere la pubblicazione\n\nImmagine - DACIA DUSTER\n\nBD   HD\n\nDACIA DUSTER\n\nPubblicato su 01/07/2026 | Vedere la pubblicazione\n\nImmagine - DACIA DUSTER\n\nBD   HD\n\nDACIA DUSTER\n\nPubblicato su 01/07/2026 | Vedere la pubblicazione\n\nImmagine - DACIA DUSTER\n\n[BD]( [...] Nata nel 1968 e rilanciata dal Gruppo Renault nel 2004 in tutta Europa e nei Paesi del bacino del Mediterraneo, Dacia ha sempre proposto le auto con il miglior rapporto qualità/equipaggiamenti/prezzo, ridefinendo costantemente l'essenziale. Come brand dirompente, Dacia progetta automobili semplici, versatili, affidabili e in sintonia con lo stile di vita dei suoi clienti. I modelli Dacia sono diventati un riferimento sul mercato: Sandero, l'auto più venduta a privati in Europa ogni anno dal",
       "sourceUrl": "https://media.dacia.it/dacia-duster-il-salto-di-qualita-dato-dalla-piattaforma-cmf-b?lang=ita"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-08T01:58:43.705332+00:00",
+      "make": "Ford",
+      "model": "Focus",
+      "year": 2020,
+      "engine": "1.0 EcoBoost mild hybrid",
+      "sourceName": "Forum Quattroruote",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Vostre esperienze e consigli sulla Focus? | Il Forum di Quattroruote",
+      "snippet": "Guardando su autoscout ci sono delle belle <strong>focus</strong> benzina <strong>1</strong>.0 125 CV e il 1.5 150 CV. Altro punto a favore (almeno nella mia ST-Line) è la tenuta di strada…davvero ottima… L’unico inconveniente riguarda la batteria da 12 V (mia discussione recente) ma potrebbe essere il caso di una batteria difettosa (Ford la garantisce 2 anni) quindi cambiata in garanzia vedremo quanto dura questa… , ma nei periodi più caldi consumava ancora meno… Per il discorso della cinghia di distribuzione a bagno d’olio ho cercato e trovato info nell’ultimo anno come segue: La cinghia a bagno d’olio è stata montata sui 1.0 Ecoboost fino a circa Luglio 2019, ma c’è un ma…",
+      "sourceUrl": "https://forum.quattroruote.it/threads/vostre-esperienze-e-consigli-sulla-focus.148873/"
     }
   ],
   "latestUpdate": {
