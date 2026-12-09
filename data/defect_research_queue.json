@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T18:23:14.349305+00:00",
-  "cursor": 15,
+  "updatedAt": "2026-12-09T11:19:57.120983+00:00",
+  "cursor": 18,
   "candidates": [
     {
       "status": "approved",
@@ -4939,37 +4939,148 @@
       "title": "Vostre esperienze e consigli sulla Focus? | Il Forum di Quattroruote",
       "snippet": "Guardando su autoscout ci sono delle belle <strong>focus</strong> benzina <strong>1</strong>.0 125 CV e il 1.5 150 CV. Altro punto a favore (almeno nella mia ST-Line) è la tenuta di strada…davvero ottima… L’unico inconveniente riguarda la batteria da 12 V (mia discussione recente) ma potrebbe essere il caso di una batteria difettosa (Ford la garantisce 2 anni) quindi cambiata in garanzia vedremo quanto dura questa… , ma nei periodi più caldi consumava ancora meno… Per il discorso della cinghia di distribuzione a bagno d’olio ho cercato e trovato info nell’ultimo anno come segue: La cinghia a bagno d’olio è stata montata sui 1.0 Ecoboost fino a circa Luglio 2019, ma c’è un ma…",
       "sourceUrl": "https://forum.quattroruote.it/threads/vostre-esperienze-e-consigli-sulla-focus.148873/"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-09T11:19:57.120983+00:00",
+      "make": "Kia",
+      "model": "Sportage",
+      "year": 2017,
+      "engine": "1.7 CRDi",
+      "sourceName": "Forum Quattroruote",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Kia Sportage 1.7. turbodiesel problemi motore a temperature rigide ? | Il Forum di Quattroruote",
+      "snippet": "OFFERTE AUTO NOLEGGIO LUNGO TERMINE\n\nHow to\n\nseguici con\n\nNEWS\n* Cronaca\n* .\nCuriosità\n* .\nEco news\n* .\nEventi\n* .\nIndustria e Finanza\n* .\nMercato\n* .\nNovità\n* .\nProve\n* .\nSport\n* .\nTecnologia\n* .\nViabilità\n\nseguici con\n\nLISTINO\n* .\nNuovo\n* .\nArchivio del Nuovo\n* .\nVCL\n* .\nArchivio VCL\n* .\nVIN\n\nseguici con\n\nUSATO\n* .\nInserisci Annuncio\n* .\nAuto usate\n* .\nRuoteclassiche\n* .\nVeicoli commerciali\n\nseguici con\n\nServizi\n* .\nQuotazioni\n* .\nReport Live Market\n* .\nReport Storico\n* .\nProve su Strada\n* . [...] \nTermini e Condizioni d'Uso  -  Privacy  -  Cookie\n* UTILITÀ\n  + Assicurazioni\n  + Burocrazia\n  + Sicurezza\n  + Guide\n    - Assicurazioni\n    - Burocrazia\n    - Sicurezza\n    - AUTO USATE\n    - SCUOLA GUIDA\n    - ASSICURAZIONI\n    - [",
+      "sourceUrl": "https://forum.quattroruote.it/threads/kia-sportage-1-7-turbodiesel-problemi-motore-a-temperature-rigide.72682"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-09T11:19:57.120983+00:00",
+      "make": "Kia",
+      "model": "Sportage",
+      "year": 2017,
+      "engine": "1.7 CRDi",
+      "sourceName": "Kia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Kia | Piacenza (PC), Lodi (LO) - Autostar S.p.a. - Recalls",
+      "snippet": "# CAMPAGNE DI RICHIAMO VETTURE KIA\n## Azioni di Richiamo\n\n  Informazioni sulle Azioni di Richiamo Kia\n\n## Cosa sono le azioni di richiamo delle vetture?\n\nLe azioni di richiamo delle vetture avvengono in caso di problematiche in fase di produzione dell’auto, con conseguenti difetti di fabbrica e problemi di progettazione che possono causare problemi nel comfort di guida. [...] \n## Dove posso trovare il numero di identificazione del veicolo (VIN)?\n* Un ragazzo accede al portale MyKia\nUsa MyKia per restare aggiornato   \n   sulle campagne di richiamo\n\n  Per essere sempre aggiornato e constatare rapidamente l’eventualità di un richiamo per problemi e difetti di produzione, registrati a MyKia, la nostra esclusiva piattaforma on-line. MyKia, inoltre, offre l'accesso a molti vantaggi e servizi di estrema utilità. Entra o registrati adesso - è gratis!\n\n  ENTRA IN MYKIA [...] \n## Potrebbe piacerti anche...\nKia\n\nModelli\n:   Picanto\n:   Stonic\n:   Ceed Hatchback\n:   Ceed SW PHEV\n:   ProCeed\n:   XCeed\n:   XCeed PHEV\n:   Niro SG2 HEV\n:   Niro SG2 PHEV\n:   Niro SG2 EV\n:   Kia Sportage\n:   Sportage HEV\n:   Kia Sportage PHEV\n:   Sorento MQ4 HEV\n:   Sorento MQ4 PHEV\n:   EV6",
+      "sourceUrl": "https://concessionaria.kia.com/it/autostar/service/after-sales-kia/campagne-di-richiamo-vetture"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-09T11:19:57.120983+00:00",
+      "make": "Kia",
+      "model": "Sportage",
+      "year": 2017,
+      "engine": "1.7 CRDi",
+      "sourceName": "Kia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Kia | Bollengo (TO), Charvensod (AO) - Nuova Auto Alpina - Recalls",
+      "snippet": "CHANGE COUNTRY\n* Serbia\n* Slovakia\n* Sweden\n* Switzerland\n* Turkey\n* Ukraine\n* Bulgaria\n* Canary Islands\n* Czech Republic\n* Finland\n* Denmark\n* Germany\n* Estonia\n* Luxembourg\n* Lithuania\n* Montenegro\n* Slovenia\n* Spain\n* Malta\n* Georgia\n* Moldova\n* Macedonia\n* France\nContattaci\n\nNuova Auto Alpina\n1. Home\n2. Service ...\n3. Assistenza ...\n4. Campagne di richiamo vetture | Richiami auto Kia [...] \n# CAMPAGNE DI RICHIAMO VETTURE KIA\n## Potrebbe piacerti anche...\nKia\n\nModelli\n:   Picanto\n:   Stonic\n:   Ceed Hatchback\n:   Ceed SW PHEV\n:   ProCeed\n:   XCeed\n:   XCeed PHEV\n:   Niro SG2 HEV\n:   Niro SG2 PHEV\n:   Niro SG2 EV\n:   Kia Sportage\n:   Sportage HEV\n:   Kia Sportage PHEV\n:   Sorento MQ4 HEV\n:   [Sorento MQ4 PHEV](/it/autoalpina/modelli/sorento-mq4/informazio",
+      "sourceUrl": "https://concessionaria.kia.com/it/autoalpina/service/after-sales-kia/campagne-di-richiamo-vetture"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-09T11:19:57.120983+00:00",
+      "make": "Kia",
+      "model": "Sportage",
+      "year": 2017,
+      "engine": "1.7 CRDi",
+      "sourceName": "Kia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Garanzia Kia di 7 anni | Kia Italia",
+      "snippet": "# Garanzia Kia di 7 anni\n## 27 volte intorno al mondo\nSiamo sempre alla ricerca di nuovi modi per ottimizzare il comfort di guida, l'isolamento dell'abitacolo e la stabilità dello sterzo.\n* ## Qualità a zero difetti\nGarantiamo che le prestazioni e l'affidabilità del sistema elettronico siano costanti anche in condizioni climatiche estreme.\n* ## Qualità emotiva\nValutiamo le prestazioni del sedile, il design ergonomico dei comandi e la soddisfazione sensoriale per ottenere benefici sulla salute e sulla guida.\n* ## Durata [...] \n## I vantaggi di una qualità costruttiva eccellente\nLa garanzia Kia è valida in oltre 20 Paesi europei, per garantirvi la copertura ovunque andiate.\n* ### Trasferibile al prossimo proprietario\nLa garanzia Kia è trasferibile ai proprietari successivi se la vettura è stata sottoposta a regolare manutenzione.\n* ### Maggiore valore di rivendita\nCon questa generosa offerta, i costi di manutenzione dell'auto saranno più bassi e il valore di rivendita sarà probabilmente più alto.\n* ### Copertura dei difetti [...] \n## Dichiarazione di non responsabilità\nQuesta copertura sulla capacità batteria a polimeri di litio è soggetta alle esclusioni elencate alla sezione “Voci non coperte da garanzia”. \\Escluso Sportage HEV da MY 2026 che ricade nelle condizioni espresse per MY 2025.   \n   \n Il consumo di carburante per i veicoli indicati è il seguente (l/100 km)/CO2 (g/km):   \n Picanto: Consumo combinato ciclo WLTP (lx100km) da 5,0 a 7,5. Emissioni CO2 ciclo WLTP (g/km) da 114,0 a 130.",
+      "sourceUrl": "https://www.kia.com/it/service/vantaggi/7-anni-di-garanzia"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-09T11:19:57.120983+00:00",
+      "make": "Kia",
+      "model": "Sportage",
+      "year": 2017,
+      "engine": "1.7 CRDi",
+      "sourceName": "Kia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Garanzia Kia di 7 anni | Kia Italia",
+      "snippet": "# Garanzia Kia di 7 anni\n## 27 volte intorno al mondo\nSiamo sempre alla ricerca di nuovi modi per ottimizzare il comfort di guida, l'isolamento dell'abitacolo e la stabilità dello sterzo.\n- ## Qualità a zero difetti\nGarantiamo che le prestazioni e l'affidabilità del sistema elettronico siano costanti anche in condizioni climatiche estreme.\n\n<!--THE END-->\n- ## Qualità emotiva\nValutiamo le prestazioni del sedile, il design ergonomico dei comandi e la soddisfazione sensoriale per ottenere benefici sulla salute e sulla guida.\n- ## Durata [...] \n## Dichiarazione di non responsabilità\n• Copertura della capacità della batteria alta tensione per i Veicoli Elettrici (EV/PHEV/HEV) - Model Year 2026 e successivi\\  \nIl periodo di copertura in garanzia della capacità della Batteria a Polimeri di Litio (“Batteria EV”) è di 96 mesi o 160.000 km dalla data di immatricolazione, quale delle due accada prima, nel caso la capacità batteria scenda al di sotto del 70% di quella originaria. [...] Questa copertura sulla capacità batteria a polimeri di litio è soggetta alle esclusioni elencate alla sezione “Voci non coperte da garanzia”. \\Escluso Sportage HEV da MY 2026 che ricade nelle condizioni espresse per MY 2025.",
+      "sourceUrl": "https://www.kia.com/it/service/warranty-guides/kia-7-year-warranty"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-09T11:19:57.120983+00:00",
+      "make": "Kia",
+      "model": "Sportage",
+      "year": 2017,
+      "engine": "1.7 CRDi",
+      "sourceName": "Kia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Sportage Tri-Fuel - Modelli | Kia Motors Europe",
+      "snippet": "Costi ridotti\n\nCosti di gestione contenuti che offrono un vantaggio economico reale nel ciclo d’uso quotidiano.\n\nAffidabilità garantita\n\nAffidabilità certificata da un lungo processo di validazione e da una garanzia Kia di 7 anni.\n\nPotenza e accelerazione\n\nI 237 CV garantiscono un’accelerazione da 0-100 km/h in meno di 8 secondi.\n\nTecnologia Full Hybrid di ultima generazione [...] La sinergia tra motore turbo benzina e sistema Full Hybrid, grazie al motore elettrico, assicura potenza continua e una coppia di spunto immediatamente disponibile\n\nComfort in città e dinamismo extraurbano\n\nGuida silenziosa e confortevole in città grazie al motore elettrico, con carattere dinamico nei percorsi extraurbani e autostradali.\n\nBassi costi di utilizzo [...] Prove e test\n\nIl sistema Sportage Tri-Fuel è stato testato per oltre 400.000 km e 5.000 ore di guida per garantire massima affidabilità.\n\nGaranzia a lungo termine\n\nLa garanzia Kia di 7 anni o 150.000 km rappresenta un impegno per la durabilità e la fiducia del cliente.\n\n\\Si prega di notare che questa immagine riflette la versione con equipaggiamento massimo e mostra dotazioni opzionali a pagamento. La configurazione effettiva potrebbe differire.\n\n\\[COMING SOON]",
+      "sourceUrl": "https://www.kia.com/it/modelli/sportage-trifuel-discover"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-09T11:19:57.120983+00:00",
+      "make": "Land Rover",
+      "model": "Range Rover Evoque",
+      "year": 2017,
+      "engine": "2.0 Ingenium diesel",
+      "sourceName": "Land Rover Italia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Assistenza Land Rover | Proprietà | Land Rover",
+      "snippet": "* PANORAMICA\n* INCONTROL\n* AGGIORNAMENTO SOFTWARE\n* ACCESSORI DEFENDER\n* ACCESSORI DISCOVERY\n* ACCESSORI RANGE ROVER\n* ASSISTENZA\n* GARANZIA\n* MANUTENZIONE\n* CERCHI E PNEUMATICI INVERNALI\n* ELECTRIC\n* LIBRERIA PER I PROPRIETARI\n* CONTATTI\n* FAQs\n* THE LAND ROVER CLUB\n* ONLINE SERVICE HISTORY\n* GARANZIA\n* RITIRO E RICICLO\n* ​​​SISTEMI DI INFOTAINMENT\n* CAMPAGNE DI RICHIAMO\nItalian\n\nASSISTENZA ... PANORAMICA [...] SCOPRI PROPRIETÀ\n\nPANORAMICA   ASSISTENZA\n\nLand Rover logo\n\nRange Rover Evoque closeup view of wheel\n\nASSISTENZA\n\nINSIEME, OLTRE IL TEMPO\n\nNelle nostre officine autorizzate, ogni dettaglio è pensato per mantenere inalterata l'essenza originale del tuo veicolo, straordinaria come il primo giorno.\n\nScopri subito tutti i vantaggi che abbiamo riservato per te fino al 30 Giugno 2026.\n\n \n\nRANGE ROVER\n\nSCOPRI LA PROMO\n\nDefender water splash view\n\nDEFENDER\n\nSCOPRI LA PROMO\n\n \n\nDISCOVERY",
+      "sourceUrl": "https://www.landrover.it/ownership/servicing/index.html"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-09T11:19:57.120983+00:00",
+      "make": "Mercedes-Benz",
+      "model": "Classe A",
+      "year": 2018,
+      "engine": "180d",
+      "sourceName": "Forum Quattroruote",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Problema iniettori classe a 180 d premium 2018 | Il Forum di Quattroruote",
+      "snippet": "Qualche mese fa la mia auto causa gasolio sporco di un distributore si è fermata e ha dovuto subire una sostituzione di tutti gli innettori,pompe comprese, per un totale di… NO - indica che l\\u0027archiviazione e l\\u0027accesso senza cookie alle informazioni già memorizzate sul dispositivo di un utente non vengono utilizzati.\",\"vr_dts_hgetl\":\"Limite della lunghezza della richiesta HTTP GET (Kbyte)\",\"vr_dts_hgetl_h\":\"Dimensione massima della richiesta GET in kilobyte per aiutare a diagnosticare i problemi con il passaggio della stringa TC e limitare le stringhe di dimensioni eccessive.\",\"vr_dts_addtnl\":\"Dati aggiuntivi\",\"vr_dts_legaddr\":\"Indirizzo completo dell\\u0027entità legale\",\"vr_dts_b2bcont\":\"Dettagli di contatto B2B\",\"vr_dts_terscp\":\"Ambito territoriale\",\"vr_dts_terscp_h\":\"Indica le giurisdizioni UE\\/SEE\\/UK in cui il fornitore opera con TCF. Qualche mese fa la mia auto causa gasolio sporco di un distributore si è fermata e ha dovuto subire una sostituzione di tutti gli innettori,pompe comprese, per un totale di 5000€ di danno . Purtroppo dalla volta nonostante il cambiamento con pezzi originali in Mercedes-Benz non ha smesso di dare problemi ovvero è tornata in officina ben 3 volte e ogni volta con il cambiamento degli innettori stessi rimessi nuovi. acquisto aiuto alfa romeo assicurazione audi auto auto nuova auto usata autoradio batteria benzina bmw cambio cambio automatico clio consigli consiglio consiglio acquisto auto consumi diesel fiat fiesta ford frizione garanzia golf gpl grande punto hybrid mercedes metano motogp motore nissan olio opel panda pneumatici polo problema punto renault seat subaru suv suzuki toyota usato volkswagen yaris ttimo)|Caratteristiche|Caratteristiche Speciali|Scopi Speciali\",\"sp3_ret\":\"Le scelte che fai riguardo agli scopi e alle entità elencati in questo avviso sono salvate per un massimo di $sp3_retention$ nei seguenti cookie e variabili di archiviazione locale\",\"ill_pp_ttl\":\"Esempi di Utilizzo\",\"vndr_dtls_con\":\"Trattamento dei dati basato sul tuo consenso\",\"vndr_dtls_li\":\"Trattamento dei dati basato sul legittimo interesse\",\"vndr_dtls_fi\":\"Trattamento dei dati basato sul tuo consenso o interesse legittimo\",\"cks_strg_dur\":\"dura $DURATION$\",\"cks_strg_ses\":\"per la sessione attuale\",\"cks_strg_not_used",
+      "sourceUrl": "https://forum.quattroruote.it/threads/problema-iniettori-classe-a-180-d-premium-2018.132661/"
     }
   ],
   "latestUpdate": {
-    "id": "2026-12-07T08:07:37.579163+00:00",
-    "updatedAt": "2026-12-07T08:07:37.579163+00:00",
+    "id": "2026-12-09T11:19:57.120983+00:00",
+    "updatedAt": "2026-12-09T11:19:57.120983+00:00",
     "addedCount": 6,
-    "summary": "Trovate 6 nuove fonti ufficiali per Citroen C3, Dacia Duster, in verifica.",
+    "summary": "Trovate 6 nuove fonti ufficiali per Kia Sportage, Land Rover Range Rover Evoque, in verifica.",
     "details": [
-      "Citroen Italia: Citroën C3 | L'iconica city car elettrica",
-      "Citroen Italia: Offerta di Acquisto per Nuova C3| Citroën IT",
-      "Citroen Italia: Noleggio a Lungo Termine Citroën C3 | Citroën IT",
-      "Dacia Italia: newsdacia Archivi - CENTRO CAR CAZZARO SRL",
-      "Dacia Italia: DUSTER PRO: il SUV ibrido e 4x4 ideale per le aziende - Dacia",
-      "Dacia Italia: DACIA DUSTER: IL SALTO DI QUALITÀ DATO DALLA PIATTAFORMA CMF-B  - Dacia media website Italia"
+      "Kia: Kia | Piacenza (PC), Lodi (LO) - Autostar S.p.a. - Recalls",
+      "Kia: Kia | Bollengo (TO), Charvensod (AO) - Nuova Auto Alpina - Recalls",
+      "Kia: Garanzia Kia di 7 anni | Kia Italia",
+      "Kia: Sportage Tri-Fuel - Modelli | Kia Motors Europe",
+      "Land Rover Italia: Assistenza Land Rover | Proprietà | Land Rover"
     ],
     "sources": [
-      "https://www.citroen.it/modelli/new-C3.html",
-      "https://www.citroen.it/acquista/offerte-privati/e-c3-acquisto.html",
-      "https://www.citroen.it/acquista/offerte-privati/nuova-c3-noleggio.html",
-      "https://centrocarcazzaro.concessionaria.dacia.it/news",
-      "https://www.dacia.it/gamma-aziende/duster-aziende.html",
-      "https://media.dacia.it/dacia-duster-il-salto-di-qualita-dato-dalla-piattaforma-cmf-b?lang=ita"
+      "https://concessionaria.kia.com/it/autostar/service/after-sales-kia/campagne-di-richiamo-vetture",
+      "https://concessionaria.kia.com/it/autoalpina/service/after-sales-kia/campagne-di-richiamo-vetture",
+      "https://www.kia.com/it/service/vantaggi/7-anni-di-garanzia",
+      "https://www.kia.com/it/service/warranty-guides/kia-7-year-warranty",
+      "https://www.kia.com/it/modelli/sportage-trifuel-discover",
+      "https://www.landrover.it/ownership/servicing/index.html"
     ],
     "vehicles": [
       {
-        "make": "Citroen",
-        "model": "C3"
+        "make": "Kia",
+        "model": "Sportage"
       },
       {
-        "make": "Dacia",
-        "model": "Duster"
+        "make": "Land Rover",
+        "model": "Range Rover Evoque"
       }
     ]
   }
