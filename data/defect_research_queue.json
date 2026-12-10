@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T11:19:57.120983+00:00",
-  "cursor": 18,
+  "updatedAt": "2026-12-10T02:59:25.629603+00:00",
+  "cursor": 21,
   "candidates": [
     {
       "status": "approved",
@@ -5051,36 +5051,85 @@
       "title": "Problema iniettori classe a 180 d premium 2018 | Il Forum di Quattroruote",
       "snippet": "Qualche mese fa la mia auto causa gasolio sporco di un distributore si è fermata e ha dovuto subire una sostituzione di tutti gli innettori,pompe comprese, per un totale di… NO - indica che l\\u0027archiviazione e l\\u0027accesso senza cookie alle informazioni già memorizzate sul dispositivo di un utente non vengono utilizzati.\",\"vr_dts_hgetl\":\"Limite della lunghezza della richiesta HTTP GET (Kbyte)\",\"vr_dts_hgetl_h\":\"Dimensione massima della richiesta GET in kilobyte per aiutare a diagnosticare i problemi con il passaggio della stringa TC e limitare le stringhe di dimensioni eccessive.\",\"vr_dts_addtnl\":\"Dati aggiuntivi\",\"vr_dts_legaddr\":\"Indirizzo completo dell\\u0027entità legale\",\"vr_dts_b2bcont\":\"Dettagli di contatto B2B\",\"vr_dts_terscp\":\"Ambito territoriale\",\"vr_dts_terscp_h\":\"Indica le giurisdizioni UE\\/SEE\\/UK in cui il fornitore opera con TCF. Qualche mese fa la mia auto causa gasolio sporco di un distributore si è fermata e ha dovuto subire una sostituzione di tutti gli innettori,pompe comprese, per un totale di 5000€ di danno . Purtroppo dalla volta nonostante il cambiamento con pezzi originali in Mercedes-Benz non ha smesso di dare problemi ovvero è tornata in officina ben 3 volte e ogni volta con il cambiamento degli innettori stessi rimessi nuovi. acquisto aiuto alfa romeo assicurazione audi auto auto nuova auto usata autoradio batteria benzina bmw cambio cambio automatico clio consigli consiglio consiglio acquisto auto consumi diesel fiat fiesta ford frizione garanzia golf gpl grande punto hybrid mercedes metano motogp motore nissan olio opel panda pneumatici polo problema punto renault seat subaru suv suzuki toyota usato volkswagen yaris ttimo)|Caratteristiche|Caratteristiche Speciali|Scopi Speciali\",\"sp3_ret\":\"Le scelte che fai riguardo agli scopi e alle entità elencati in questo avviso sono salvate per un massimo di $sp3_retention$ nei seguenti cookie e variabili di archiviazione locale\",\"ill_pp_ttl\":\"Esempi di Utilizzo\",\"vndr_dtls_con\":\"Trattamento dei dati basato sul tuo consenso\",\"vndr_dtls_li\":\"Trattamento dei dati basato sul legittimo interesse\",\"vndr_dtls_fi\":\"Trattamento dei dati basato sul tuo consenso o interesse legittimo\",\"cks_strg_dur\":\"dura $DURATION$\",\"cks_strg_ses\":\"per la sessione attuale\",\"cks_strg_not_used",
       "sourceUrl": "https://forum.quattroruote.it/threads/problema-iniettori-classe-a-180-d-premium-2018.132661/"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-10T02:59:25.629603+00:00",
+      "make": "Nissan",
+      "model": "Qashqai",
+      "year": 2020,
+      "engine": "1.3 DIG-T",
+      "sourceName": "Nissan Italia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Nissan Qashqai - Offerte Lease - Crossover ibrido | Nissan",
+      "snippet": "Dettagli offerta:\n- Anticipo Ø\n- Noleggio 36 mesi/30.000 Km\n- Canone fisso mensile\n- Servizi \"All-Inclusive\" compresi nel canone\n- Assistenza garantita su tutto il territorio nazionale\n- Eliminazione delle spese non previste\nOFFERTA NOLEGGIO\n\nLA SOLUZIONE IDEALE PER LA GESTIONE A 360° DEL TUO VEICOLO\n\nCON ANTICIPO Ø E KASKO INCLUSA\n\nLa versione comprende: [...] Su Nissan Qashqai N-Connecta Mild Hybrid. Il canone di € 522,29 IVA esclusa prevede: anticipo € 0 (IVA esclusa), noleggio 36 mesi / 30.000 km, manutenzione ordinaria e straordinaria, assicurazione RC auto senza franchigia, assicurazione furto/incendio e kasko con scoperto 10% e franchigia € 500, assistenza stradale 24h. L’offerta non include la tassa di proprietà che verrà calcolata a seconda della Regione o Provincia Autonoma in cui Cliente ha la propria sede legale o residenza. [...] L'offerta, valida fino al 31/12/2026, è riservata ai possessori di partita IVA. Essa non è vincolante per ES Mobility srl ed è soggetta all'approvazione da parte della stessa, dei requisiti economici e di affidabilità del richiedente.\n\nValori massimi ciclo combinato WLTP Nissan Qashqai Mild Hybrid:  \nConsumi: 6,9 l/100 km  \nEmissioni massime CO2: 155 g/km\n\nDai un'occhiata alle altre offerte per Nissan Qashqai o richiedi la tua offerta su misura.\n\nEsplora la flotta Nissan per il tuo business.",
+      "sourceUrl": "https://www.nissan.it/veicoli/veicoli-nuovi/qashqai/offerta-qashqai-noleggio.html"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-10T02:59:25.629603+00:00",
+      "make": "Nissan",
+      "model": "Qashqai",
+      "year": 2020,
+      "engine": "1.3 DIG-T",
+      "sourceName": "Nissan Italia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "2024 Nissan Qashqai Guida Alla Risoluzione Dei Problemi| Nissan UK",
+      "snippet": "# manuali\nNissan Logo\n\nPrenota la tua Nissan\n\nSHOWROOM VIRTUALE \n\nMy Builds   In Stock\n- SHOWROOM VIRTUALE\n\\\\ENTRA IN YOU +\\\\\n\nENTRA IN YOU +\n* manuali \n  + Assistenza Nissan\n  + Manutenzione e riparazione\n  + Accessori\n  + Garanzia\n  + Nissan More\n  + Sistemi in auto NissanConnect\n  + Campagne di richiamo\n  + Manuali per i proprietari\n  + Promessa Nissan\n  + Entra in You+\n  + Pagina di manutenzione\n  + Aggiornamenti OTA\n  + MyNISSAN\nmanuali [...] \n# 5.3.9. Guida alla risoluzione dei problemi\n|  | Possibile causa | Provvedimenti da prendere |\n| --- | --- | --- |\n| L'avviso [Nessuna chiave rilevata] appare sul display informativo multifunzione, il cicalino esterno suona 3 volte e il cicalino d'allarme interno suona per pochi secondi. | Il motore è in funzione e l'Intelligent Key non è a bordo del veicolo. | Portare con sé l'Intelligent Key. Se non è possibile portare con sé l'Intelligent Key, premere per 3 volte consecutive o premere e tenere premuto l'interruttore di accensione per [...] \nArgomento principale:\n\nSistema Intelligent Key (se in dotazione)\n\nManuali per proprietari\n1. Premessa\n1.1. Premessa\n\n1.1.1. Informazioni di sicurezza importanti da ricordare!\n\n1.1.2. Consultazione del libretto\n\n1.1.3. Modifica del veicolo\n\n1.1.4. Prima leggere — Poi guidare in sicurezza\n\n1.1.4.1. Etichette di avvertenza airbag (se in dotazione):\n\n1.1.5. Guida su strada e fuoristrada (modelli 4WD)\n\n1.1.6. Smaltimento delle batterie\n\n1.1.7. Marchi commerciali\n2. Indice illustrato",
+      "sourceUrl": "https://www.nissan.it/servizi/manuali-per-il-proprietario-nissan/manuali/iom/qashqai/0j12/e1/2024/guida-alla-risoluzione-dei-problemi-1.shtml"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-10T02:59:25.629603+00:00",
+      "make": "Nissan",
+      "model": "Qashqai",
+      "year": 2020,
+      "engine": "1.3 DIG-T",
+      "sourceName": "Nissan Italia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Nissan Qashqai | Sistemi di sicurezza alla guida",
+      "snippet": "# Sistemi di sicurezza\n¹Funzionalità disponibili a seconda della versione, di serie o come optional (con sovrapprezzo).\n\n²Non fare affidamento solo sulle funzioni delle caratteristiche pratiche per il guidatore. Alcune di queste caratteristiche potrebbero non funzionare in tutte le circostanze. Si applicano limiti di velocità e altre limitazioni. Per termini e condizioni sulle tecnologie Nissan, contatta il tuo concessionario Nissan. [...] ⁴I nostri sistemi di Intelligent Mobility non ti esentano dal rispetto della normativa e codice della strada e dal tenere alla guida un comportamento corretto. Alcuni sistemi potrebbero non funzionare in tutte le condizioni e circostanze e il conducente deve prestare la massima attenzione e intervenire in caso di necessità.\n\nRichiedi un preventivo\n\nScopri di più su Nissan Qashqai\n\nVISITA LA PAGINA [...] \n# Ti mantiene in carreggiata\nProPILOT Assist è il tuo compagno di viaggio intuitivo, attento e proattivo che ti copre le spalle in ogni viaggio. Segue il flusso del traffico usando sofisticati sensori e il sistema di mappatura del veicolo per prevedere i problemi, avvisarti e guidarti in tantissime situazioni³.\n\nCruise Control Adattivo con Stop&Go",
+      "sourceUrl": "https://www.nissan.it/cf/veicoli/veicoli-nuovi/qashqai/sicurezza"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-10T02:59:25.629603+00:00",
+      "make": "Nissan",
+      "model": "Qashqai",
+      "year": 2020,
+      "engine": "1.3 DIG-T",
+      "sourceName": "Nissan Italia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "2024 Nissan Qashqai Modalità Di Inserimento Manuale| Nissan UK",
+      "snippet": "# manuali\nNissan Logo\n\nPrenota la tua Nissan\n\nSHOWROOM VIRTUALE \n\nMy Builds   In Stock\n- SHOWROOM VIRTUALE\n\\\\ENTRA IN YOU +\\\\\n\nENTRA IN YOU +\n* manuali \n  + Assistenza Nissan\n  + Manutenzione e riparazione\n  + Accessori\n  + Garanzia\n  + Nissan More\n  + Sistemi in auto NissanConnect\n  + Campagne di richiamo\n  + Manuali per i proprietari\n  + Promessa Nissan\n  + Entra in You+\n  + Pagina di manutenzione",
+      "sourceUrl": "https://www.nissan.it/servizi/manuali-per-il-proprietario-nissan/manuali/iom/qashqai/0j12/e1/2024/modalit-di-inserimento-manuale-1.shtml"
     }
   ],
   "latestUpdate": {
-    "id": "2026-12-09T11:19:57.120983+00:00",
-    "updatedAt": "2026-12-09T11:19:57.120983+00:00",
-    "addedCount": 6,
-    "summary": "Trovate 6 nuove fonti ufficiali per Kia Sportage, Land Rover Range Rover Evoque, in verifica.",
+    "id": "2026-12-10T02:59:25.629603+00:00",
+    "updatedAt": "2026-12-10T02:59:25.629603+00:00",
+    "addedCount": 4,
+    "summary": "Trovate 4 nuove fonti ufficiali per Nissan Qashqai, in verifica.",
     "details": [
-      "Kia: Kia | Piacenza (PC), Lodi (LO) - Autostar S.p.a. - Recalls",
-      "Kia: Kia | Bollengo (TO), Charvensod (AO) - Nuova Auto Alpina - Recalls",
-      "Kia: Garanzia Kia di 7 anni | Kia Italia",
-      "Kia: Sportage Tri-Fuel - Modelli | Kia Motors Europe",
-      "Land Rover Italia: Assistenza Land Rover | Proprietà | Land Rover"
+      "Nissan Italia: Nissan Qashqai - Offerte Lease - Crossover ibrido | Nissan",
+      "Nissan Italia: 2024 Nissan Qashqai Guida Alla Risoluzione Dei Problemi| Nissan UK",
+      "Nissan Italia: Nissan Qashqai | Sistemi di sicurezza alla guida",
+      "Nissan Italia: 2024 Nissan Qashqai Modalità Di Inserimento Manuale| Nissan UK"
     ],
     "sources": [
-      "https://concessionaria.kia.com/it/autostar/service/after-sales-kia/campagne-di-richiamo-vetture",
-      "https://concessionaria.kia.com/it/autoalpina/service/after-sales-kia/campagne-di-richiamo-vetture",
-      "https://www.kia.com/it/service/vantaggi/7-anni-di-garanzia",
-      "https://www.kia.com/it/service/warranty-guides/kia-7-year-warranty",
-      "https://www.kia.com/it/modelli/sportage-trifuel-discover",
-      "https://www.landrover.it/ownership/servicing/index.html"
+      "https://www.nissan.it/veicoli/veicoli-nuovi/qashqai/offerta-qashqai-noleggio.html",
+      "https://www.nissan.it/servizi/manuali-per-il-proprietario-nissan/manuali/iom/qashqai/0j12/e1/2024/guida-alla-risoluzione-dei-problemi-1.shtml",
+      "https://www.nissan.it/cf/veicoli/veicoli-nuovi/qashqai/sicurezza",
+      "https://www.nissan.it/servizi/manuali-per-il-proprietario-nissan/manuali/iom/qashqai/0j12/e1/2024/modalit-di-inserimento-manuale-1.shtml"
     ],
     "vehicles": [
       {
-        "make": "Kia",
-        "model": "Sportage"
-      },
-      {
-        "make": "Land Rover",
-        "model": "Range Rover Evoque"
+        "make": "Nissan",
+        "model": "Qashqai"
       }
     ]
   }
