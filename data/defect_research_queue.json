@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T22:40:38.626731+00:00",
-  "cursor": 24,
+  "updatedAt": "2026-12-11T15:03:52.274621+00:00",
+  "cursor": 27,
   "candidates": [
     {
       "status": "approved",
@@ -5163,6 +5163,48 @@
       "title": "Impossibilità consegna Nuova 3008 causa richiamo - Pagina 27 - Passione Peugeot Auto Club Italia - FORUM",
       "snippet": "Albo dei richiami - 3) visualizzazione dati costruttore: Peugeot Automobili Italia S.p.a. marca: Peugeot <strong>modello: Nuovo Suv 3008</strong> Fonte : Ministero Trasporti ITALIA Numero Veicoli: 6439… Sì immagino che i test richiesti anche a quelle successive siano per sicurezza e anche per restringere il campo delle difettose!! Ordinata il 04/03/17 Consegnata il 15/12/2017 3008 GT line 1.6 BlueHDI 120 EAT6 - Bianco Madreperla - Tessuto Tep \"Imila\" - Advanced Grip Controll - Adaptive Cruise Control con funzione di Stop - Portellone \"Hands free\" - Pack City Plus - Tetto panoramico apribile. Data prevista messa a disposizione: 30/08/2017 Data effettiva messa a disposizione: 05/12/2017 ... Peugeottista D.O.C. Il tipo di richiamo è CAMPAGNA RICHIAMO HYB - Peugeot Vari Modelli. Sul sito del Ministero dei trasporti viene indicato il richiamo su motori DV6f. Descrizione Difetto: POSSIBILE NON CONFORMITA\\' CAMERA COMBUSTIONE Azioni correttive: VERIFICA ED EVENTUALE SOSTITUZIONE MOTORE Intervallo telai da: VF3CUBHZMHY143154 Intervallo telai a: VF3LBBHZWHS350275 Il mio telaio inizia con VF3MCBHZWHS.... Campagna richiamo su FAP TUTTO OK ... Albo dei richiami - 3) visualizzazione dati costruttore: Peugeot Automobili Italia S.p.a. marca: Peugeot modello: Nuovo Suv 3008 Fonte : Ministero Trasporti ITALIA Numero Veicoli: 6439 Periodo di produzione: MAG 2016 AGO 2017 Descrizione Difetto: POSSIBILE NON CONFORMITA\\' POSIZIONAMENTO TUBI CARBURANTE Azioni correttive: APPLICAZIONE GUAINA SUPPLEMENTARE Riferimento CONCESSIONARI Note COD HVY Intervallo telai da: VF3MCBHZHGS134833 Intervallo telai a: VF3MCBHZWHS230848 il servizio fornisce informazioni su eventuali anomalie riconosciute dalle case costruttrici in base al D.D. Campagna richiamo su FAP TUTTO OK ... Umbi1969 ha scritto:Albo dei richiami - 3) visualizzazione dati costruttore: Peugeot Automobili Italia S.p.a. marca: Peugeot modello: Nuovo Suv 3008 Fonte : Ministero Trasporti ITALIA Numero Veicoli: 6439 Periodo di produzione: MAG 2016 AGO 2017 Descrizione Difetto: POSSIBILE NON CONFORMITA\\' POSIZIONAMENTO TUBI CARBURANTE Azioni correttive: APPLICAZIONE GUAINA SUPPLEMENTARE Riferimento CONCESSIONARI Note COD HVY Intervallo telai da: VF3MCBHZHGS134833 Intervallo telai a: VF3MCBHZWHS230848 il servizio fornisce informazioni su eventuali anomalie riconosciute dalle case costruttrici in base al D.D.",
       "sourceUrl": "https://www.forumpassionepeugeot.it/viewtopic.php?f=220&start=390&t=110094"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-11T15:03:52.274621+00:00",
+      "make": "Renault",
+      "model": "Clio",
+      "year": 2018,
+      "engine": "0.9 TCe",
+      "sourceName": "Forum Quattroruote",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Nuova Clio TCE 100 GPL | Page 4 | Il Forum di Quattroruote",
+      "snippet": "Informandomi sul web ho letto che <strong>il sensore pressione del rail iniettori degli impianti Landi sono difettosi</strong>. Allora ho dovuto lasciare la clio in offina un mese per via di un difetto impianto a gpl che comutava abbastanza velocemente a freddo da benz a gpl e poi alla prima accelerata tornava a benzina. Hanno dovuto sostituire la centralina motore. Ne è arrivata una sbagliata. Riordinata e hanno avuto problemi a rimappare la chiave di accensione che a detta loro la modalità è che renault invia il codice ed entro un ora deve essere inserito. Ho deciso allora di rivolgermi ad un altro concessionario Renault in zona. La prima volta mi chiedono di lasciargli la macchina per provarla e dopo due giorni mi richiamano dicendo che la macchina non aveva nessun problema e che sarei potuto andarla a ritirare: visto che era quasi ora di chiusura ho chiesto all'accettatore dell'officina di fare insieme i primi km per vedere il comportamento e finalmente capisce qual è il problema. Prendo nuovamente appuntamento dopo qualche giorno per portargliela la sera in modo che il mattino seguente l'accettatore avrebbe fatto vedere ai tecnici d'officina il problema. Mi richiamano in giornata dicendo \"abbiamo capito il problema, Renault consiglia un aggiornamento alla centralina: lo facciamo e domani mattina vediamo come va\". Questo intervento mi era stato fatto direttamente in officina Renault (mi sono rivolto a quella di Asti per comodità). Preciso, però, che da circa un mesetto il problema si è ripresentato. Informandomi sul web ho letto che il sensore pressione del rail iniettori degli impianti Landi sono difettosi.",
+      "sourceUrl": "https://forum.quattroruote.it/threads/nuova-clio-tce-100-gpl.133350/page-4"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-11T15:03:52.274621+00:00",
+      "make": "Renault",
+      "model": "Clio",
+      "year": 2018,
+      "engine": "0.9 TCe",
+      "sourceName": "Forum Quattroruote",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Difetto di fabbrica noto causa guasto da 18.000 euro su auto Renault E-tech | Il Forum di Quattroruote",
+      "snippet": "Sembra che tutte le auto <strong>Renault</strong> equipaggiate con motore E-Tech (Captur, <strong>Clio</strong>, Arkana,...) soffrano di un difetto di fabbrica che può causare un guasto da 18.000 euro! Sembra che tutte le auto Renault equipaggiate con motore E-Tech (Captur, Clio, Arkana,...) soffrano di un difetto di fabbrica che può causare un guasto da 18.000 euro! Già diversi proprietari, in forum sia italiani che stranieri, hanno riportato di essere incorsi in questo disastro; Renault \"risolve\" il problema offrendosi generosamente di coprire metà del costo, se l'auto non è più in garanzia. Ciao anche io sono messo nella stessa situazione, coprata renault clio rs line nell’agosto 2021, da due mesi senza macchina guasto da 12.500€ ma renault italia ha offerto solo 2000€. Si rifiutano di far valere la garanzia (estensione di garanzia 5anni e fino a 100.000km) perchè si attaccano al fatto che ho esiguto il prima tagliando in ritardo, anche se con i due successivi non era stato riscontrata nessuna problematica. Clicca per allargare... Probabilmente non vanno a perder tempo a riparare il powertrain sostituendo solo le parti eventualmente danneggiate ma cambieranno tutto il blocco ( termico, motori, inverter, cambio ). Negli ultimi tempi hanno aumentato i prezzi di listino dei motori a dismisura, tanto: - se è in garanzia, paga la casa il vero costo - se fanno un intervento con partecipazione % della casa, di fatto per la casa è quasi come se lo pagasse tutto di tasca propria il cliente (il 50% è calcolato su 12.000 anziché su un più realistico 6.000).",
+      "sourceUrl": "https://forum.quattroruote.it/threads/difetto-di-fabbrica-noto-causa-guasto-da-18-000-euro-su-auto-renault-e-tech.148074/"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-11T15:03:52.274621+00:00",
+      "make": "Renault",
+      "model": "Clio",
+      "year": 2018,
+      "engine": "0.9 TCe",
+      "sourceName": "Passione Peugeot Auto Club Italia",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Aiuto: 208 vs nuova renault Clio - Passione Peugeot Auto Club Italia - FORUM",
+      "snippet": "# Passione Peugeot Auto Club Italia - FORUM\nPORTALE - WEB TV - GRUPPO FACEBOOK - PAGINA FACEBOOK - INSTAGRAM  \n   \n Benvenuti nel forum di PASSIONE PEUGEOT AUTO CLUB ITALIA, dal 2002 il punto di riferimento degli appassionati italiani del Marchio del Leone!  \n   \n NON SOLO FORUM! SCOPRITE I VANTAGGI DI ESSERE UN PEUGEOTTISTA UFFICIALE:  \n ISCRIVETEVI ANCHE AL CLUB!  \n   \n MILANO AUTOCLASSICA: CERCASI 1007, 307 CC O 207  \n   \n CONCORSO LE NOSTRE LEONESSE 2026  \n   \n I PROSSIMI EVENTI IN PROGRAMMA: [...] PEUGEOT IN MONTAGNA 2026 - PASSO DELLA MENDOLA (TN) - 9 AGOSTO  \n   \n IN CASO DI PROBLEMI CON LA REGISTRAZIONE AL FORUM LEGGERE QUI - RIORDINO THREAD SPARSI CAUSA DISSERVIZIO: LEGGERE L'AVVISO\n\n## Aiuto: 208 vs nuova renault Clio\n\nDiscussioni inerenti la 208 che non rientrano nelle altre categorie\n\nModeratore: Moderatori\n\n35 messaggi\n* 1\n* 2\n* 3\n* Prossimo [...] \nPremesso che la questione estetica è sempre soggettiva per entrambe le auto (mi piacciono ambedue), sembra che il problema della scarca qualità dei materiali sulla Clio sia stato affrontato e migliorato (non so, però, se risolto).  \n Ero sicuro della mia scelta, ma adesso la questione è tornata in discussione...mi autate a districare la matassa?  \n che faccio?  \n grazie mille\n\nTop",
+      "sourceUrl": "https://www.forumpassionepeugeot.it/viewtopic.php?t=103797"
     }
   ],
   "latestUpdate": {
