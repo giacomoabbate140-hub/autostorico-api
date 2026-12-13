@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T04:24:18.936428+00:00",
-  "cursor": 4,
+  "updatedAt": "2026-12-13T21:33:14.315472+00:00",
+  "cursor": 7,
   "candidates": [
     {
       "status": "approved",
@@ -5485,23 +5485,245 @@
       "title": "Forum automobile - Forum auto Caradisiac",
       "snippet": "Présentations de vos Audi, actualités de la marque, problèmes récurrents moteurs TDI/TFSI et électronique. Quattro entre passionnés. Mécanique - Audi · A1 · A3",
       "sourceUrl": "https://forum-auto.caradisiac.com"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-13T21:33:14.315472+00:00",
+      "make": "Audi",
+      "model": "Q3",
+      "year": 2020,
+      "engine": "2.0 TDI",
+      "sourceName": "Audi Italia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Configura > Q3 Sportback > Gamma Audi Q3 > Audi Italia",
+      "snippet": "+ Promozioni\n  + Servizi e Manutenzione\n  + Accessori Originali Audi\n  + Servizi di assistenza\n  + Guida per il consumatore sulle garanzie\n  + Restituzione e riciclo\n  + Contributo AdBlue®\n  + Campagna d'intervento\n  + Azioni di richiamo\n  + Schede di Soccorso\n  + Servizi digitali\n  + Functions on Demand\n  + Audi connect\n  + Temi\n  + myAudi\n  + Accedi a myAudi\n  + Partner Audi\n  + Richiesta assistenza\n  + Contatti\n© 2026 Volkswagen Group Italia S.p.A. [...] Qualora il Cliente/ Aderente non dovesse ritenersi soddisfatto dall’esito del reclamo o in caso di assenza di riscontro entro il termine di legge, ha la facoltà di rivolgersi direttamente all’IVASS, allegando la documentazione relativa al reclamo trattato dall’intermediario o dall’impresa preponente, attraverso le seguenti modalità:\n - posta ordinaria all’indirizzo IVASS, Servizio Tutela del Consumatore, Via del Quirinale n. 21, 00187 Roma;   \n - fax 06.42133206;   \n - e-mail: email@ivass.it; [...] \nalle modalità di presentazione del ricorso e ogni altra indicazione utile; (II) mediazione finalizzata alla conciliazione, per qualsiasi controversia civile o commerciale vertente su diritti disponibili, ai sensi del D.Lgs. n.",
+      "sourceUrl": "https://www.audi.it/it/modelli/q3/q3-sportback/configura"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-13T21:33:14.315472+00:00",
+      "make": "Audi",
+      "model": "Q3",
+      "year": 2020,
+      "engine": "2.0 TDI",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Audi Q3 2.0 TDI design quattro S tronic (7-Gang) (02/15 - 06/18): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Technische Daten des Audi Q3 2.0 TDI design quattro S tronic (7-Gang) (02/15 - 06/18)\n## Allgemein\n| Kategorie | Herstellerangabe |\n|---|---|\n| Marke | Audi |\n| Modell | Q3 2.0 TDI |\n| Typ | design quattro S tronic (7-Gang) |\n| Baureihe | Q3 (8U) (02/15 - 06/18) |\n| Herstellerinterne Baureihenbezeichnung | 8U |\n| Modellstart | 02/15 |\n| Modellende | 06/18 |\n| Baureihenstart | 02/15 |\n| Baureihenende | 06/18 |\n| HSN/TSN Schlüsselnummern | 0588/BCT |\n| KFZ-Steuer ohne Befreiung/Jahr (kann durch WLTP abweichen) | 262 Euro |\n| CO2-Effizienzklasse | A |\n| Grundpreis | 39550 Euro | [...] \n## Motor und Antrieb\n| Kategorie | Herstellerangabe |\n|---|---|\n| Anzahl Ventile (Verbrennungsmotor) | 4 |\n| Hubraum (Verbrennungsmotor) | 1968 ccm |\n| Leistung / Drehmoment (Verbrennungsmotor) | 110 kW (150 PS) / 340 Nm |\n| Leistung maximal bei U/min. (Verbrennungsmotor) | 3500 U/min |\n| Drehmoment maximal bei U/min. (Verbrennungsmotor) | 1750 U/min |\n| Start-/Stopp-Automatik (Verbrennungsmotor) | Serie | [...] \n# Testergebnisse von ähnlichen Autos\n#### Innenraum-Variabilität\n\n4,0\n\nKomfort gesamt\n\n#### Komfort\n\n2,3\n\nFederung\n\n#### Federung\n\n2,6\n\nSitze\n\n#### Sitze\n\n1,8\n\nInnengeräusch\n\n#### Innengeräusch\n\n2,3\n\nKlimatisierung\n\n#### Klimatisierung\n\n2,4\n\nAntrieb gesamt\n\n#### Antrieb\n\n2,2\n\nFahrleistungen\n\n#### Fahrleistungen\n\n2,3\n\nLaufkultur\n\n#### Laufkultur\n\n2,5\n\nGetriebe\n\n#### Getriebe\n\n1,9\n\nGetriebeabstufung alt\n\n#### Getriebeabstufung alt\n\n2,0\n\nFahreigenschaften gesamt\n\n#### Fahreigenschaften\n\n2,1\n\nFahrstabilität\n\n#### Fahrstabilität\n\n2,4",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/audi/q3/8u-facelift/245175"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-13T21:33:14.315472+00:00",
+      "make": "Audi",
+      "model": "Q3",
+      "year": 2020,
+      "engine": "2.0 TDI",
+      "sourceName": "Forum Audi",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Fiche occasion Audi Q3: Fiabilité et guide d'achat (Page 1) / Q3 / Forum-audi.com",
+      "snippet": "# #1 11-03-2017 02:32:59\n## Fiche occasion Audi Q3: Fiabilité et guide d'achat\nLa fiabilité\n\nL’Audi Q3 est une voiture très robuste. Dans l’ensemble, elle a une très bonne fiabilité. Les problèmes mécaniques ou électroniques sont très rares, de l’ordre de 10% au plus. Elle connait tout de même quelques soucis isolés sur certains de ses modèles.\n\nAu plan mécanique\n\nCe qui revient plus souvent comme problème mécanique sur l’Audi Q3peut être résumé comme suit :  \n     •    Grincement de l’accélérateur : 2.0 TDI 140 ch S LINE 2012 33.000 km et 2.0 TDI 177 ch [...] •    Embrayage défectueux : 2.0 TDI 140ch et 2.0 TDI177ch  \n     •    Usure prématurée des pneus : 2.0 TDI 140ch luxe de 2013, 22.000 km et 2.0 TDI 177 ch,  2.0 TFSI 170 ch, 2.0 TFSI 211ch  \n     •    Fissure du bloc moteur : 2.0 TFSI 180 ch 2015 S line 9.000 km  \n     •    Moteur HS : 2.0 TDI 140 ch à 57.000 km  \n     •    Culasse HS : 2.0 TDI 140 ch à 57.000 km  \n     •    Bruits de roulement : 2.0 TDI 140 ch et 2.0 TDI 177 ch,  2.0 TFSI 170 ch s line 2012 52.000 km [...] •    Problème d’alternateur 2.0 TDI 140 ch et 2.0 TDI 177 ch,  \n     •    Pont/essieu : 2.0 TDI 140 ch et 2.0 TDI 177 ch,  2.0 TFSI 170 ch  \n     •    Grincement du siège avant : 2.0 TDI 150 ch\n\nAu plan électronique",
+      "sourceUrl": "https://www.forum-audi.com/topic-1099-fiche-occasion-audi-q3-fiabilite-et-guide-d-achat.html"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-13T21:33:14.315472+00:00",
+      "make": "Audi",
+      "model": "Q3",
+      "year": 2020,
+      "engine": "2.0 TDI",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Audi Q3 2.0 TDI sport (02/15 - 06/18): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Testergebnis\n## Stärken\n- komfortabler Ein- und Ausstieg\n- gutes Platzangebot vorn\n- Xenonscheinwerfer Serie/LED-Licht optional erhältlich\n### Schwächen\n- keine Fahrlichtanzeige im Kombiinstrument\n- Beifahrerairbag-Deaktivierung nur gegen Aufpreis\n- hohe Kosten [...] \n# Technische Daten des Audi Q3 2.0 TDI sport (02/15 - 06/18)\n## Motor und Antrieb\n| Kategorie | Herstellerangabe |\n|---|---|\n| Motorart | Diesel |\n| Motorcode | DFT |\n| Leistung maximal in kW (Systemleistung) | 110 |\n| Leistung maximal in PS (Systemleistung) | 150 |\n| Drehmoment (Systemleistung) | 340 Nm |\n| Kraftstoffart | Diesel |\n| Antriebsart | Vorderrad |\n| Getriebeart | Schaltgetriebe |\n| Anzahl Gänge | 6 |\n| Schadstoffklasse | Euro 6b (NEFZ) | [...] \n| Hubraum (Verbrennungsmotor) | 1968 ccm |\n| Leistung / Drehmoment (Verbrennungsmotor) | 110 kW (150 PS) / 340 Nm |\n| Leistung maximal bei U/min. (Verbrennungsmotor) | 3500 U/min |\n| Drehmoment maximal bei U/min. (Verbrennungsmotor) | 1750 U/min |\n| Start-/Stopp-Automatik (Verbrennungsmotor) | Serie |\n| Schaltpunktanzeige | Serie |",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/audi/q3/8u-facelift/243731"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-13T21:33:14.315472+00:00",
+      "make": "Audi",
+      "model": "Q3",
+      "year": 2020,
+      "engine": "2.0 TDI",
+      "sourceName": "Audi Italia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Q3 | Audi.it",
+      "snippet": "# Nuova Q3\n## Emozione, tecnologia, connettività: il nuovo SUV Audi.\nLasciati avvolgere da uno spazio progettato per valorizzare l’esperienza di guida: il display panoramico curvo con Audi virtual cockpit plus da 11,9” e il display MMI touch da 12,8” uniscono tecnologia avanzata e design in un’unica soluzione armoniosa.\n* Co-piloti affidabili. [...] \nGli interni sono chiari e moderni. Le marce ora si selezionano direttamente sul volante, invece che sulla console centrale. Questo permette al conducente di mantenere l'attenzione esattamente dove deve essere: sulla strada.\n\nPosizione di seduta rialzata per una migliore visibilità nel traffico, combinata con interni che si distinguono per i materiali di alta qualità e il funzionamento intuitivo. [...] \n## Scopri altri modelli Audi.\n### Q7\n  + Servizi e Manutenzione\n  + Accessori Originali Audi\n  + Guida per il consumatore sulle garanzie\n  + Servizi di assistenza\n  + Promozioni\n  + Campagna d'intervento\n  + Azioni di richiamo\n  + Restituzione e riciclo\n  + Richiesta assistenza\n  + Partner Audi\n  + Schede di Soccorso\n  + Contributo AdBlue®\n  + Contatti\n* #### Servizi digitali\n  + Servizi digitali\n  + Audi connect\n  + Functions on Demand\n  + myAudi\n  + Accedi a myAudi\n© 2025 Volkswagen Group Italia S.p.A.",
+      "sourceUrl": "https://www.audi.it/it/modelli/q3/q3"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-13T21:33:14.315472+00:00",
+      "make": "Audi",
+      "model": "Q3",
+      "year": 2020,
+      "engine": "2.0 TDI",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Audi Q3 8U (1. Facelift): Technische Daten, Preise | ADAC",
+      "snippet": "Audi Q3 2.0 TFSI design quattro S tronic (7-Gang) (02/15 - 06/18)\n\nAudi Q3 2.0 TDI (02/15 - 06/18)\n\nAudi Q3 2.0 TDI S tronic (7-Gang) (06/16 - 06/18)\n\nAudi Q3 2.0 TDI sport (02/15 - 06/18)\n\nAudi Q3 2.0 TDI sport S tronic (7-Gang) (06/16 - 06/18)\n\nAudi Q3 2.0 TDI design (02/15 - 06/18)\n\nAudi Q3 2.0 TDI design S tronic (7-Gang) (06/16 - 06/18)\n\nAudi Q3 2.0 TDI (02/15 - 06/18)\n\nAudi Q3 2.0 TDI S tronic (7-Gang) (06/16 - 06/18)\n\nAudi Q3 2.0 TDI quattro (02/15 - 06/18) [...] Audi Q3 2.0 TDI quattro S tronic (7-Gang) (02/15 - 06/18)\n\nAudi Q3 2.0 TDI sport (02/15 - 06/18)\n\nAudi Q3 2.0 TDI sport quattro (02/15 - 06/18)\n\nAudi Q3 2.0 TDI sport quattro S tronic (7-Gang) (02/15 - 06/18)\n\nAudi Q3 2.0 TDI design (02/15 - 06/18)\n\nAudi Q3 2.0 TDI design quattro (02/15 - 06/18)\n\nAudi Q3 2.0 TDI design quattro S tronic (7-Gang) (02/15 - 06/18)\n\nAudi Q3 2.0 TDI ultra (02/15 - 06/18)\n\nAudi Q3 2.0 TDI sport (04/15 - 10/15)\n\nAudi Q3 2.0 TDI sport quattro (02/15 - 06/18) [...] Audi Q3 2.0 TDI design (04/15 - 10/15)\n\nAudi Q3 2.0 TDI design quattro (02/15 - 06/18)\n\nRS Q3 (8U)\n\nBaujahr: 2015 - 2016\n\n2Fahrzeugeanzeigen",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/audi/q3/8u-facelift"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-13T21:33:14.315472+00:00",
+      "make": "Audi",
+      "model": "Q3",
+      "year": 2020,
+      "engine": "2.0 TDI",
+      "sourceName": "Forum Auto Caradisiac",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Forum Audi - Forum Auto",
+      "snippet": "Aller au contenu\n\nPubli info\n\nMarques\n* Aide\n* Marques\n* Pratique\n* Collection\n* Sport\n* Technique\n* Tuning\n* Les clubs\n* Motos\n* Scooters\n* Bateaux\nPoser une question mécanique (cliquez ici)\n\n# Audi\n\nLes quatre anneaux : forum Audi pour A3, A4, Q3, Q5, TT, e-tron. Présentations de vos Audi, actualités de la marque, problèmes récurrents moteurs TDI/TFSI et électronique. Quattro entre passionnés.\n\nAbonnés\n1\n- Affichage des sujets de tous les forums [...] \n\n## Sous-forums\n1. #### Mécanique - Audi\n2. #### A1\nForum Audi A1 : citadine premium des anneaux, moteurs TFSI essence, TDI diesel. Conseils techniques, style compact et entretien.\n\n   369\n   :   messages\n   * Voiture bloquée chez un garagiste depuis janvier\n   * Par\n     boella,\n3. #### A3\nForum Audi A3 : compacte premium iconique toutes générations, moteurs TDI, TFSI, Quattro, S3/RS3. Conseils techniques, pannes courantes DSG et entretien.\n\n   2K\n   :   messages [...] Forum Audi Q2 : SUV urbain compact premium, moteurs TDI, TFSI, Quattro. Conseils techniques, style jeune et entretien.\n\n    14\n    :   messages\n    * [[Topic Officiel] Audi Q2 [GA] (2016)]( \"[Topic Officiel] Audi Q2 [GA] (2016)\")\n    * Par\n      NyvetDuPiC,\n11. #### Q3\nForum Audi Q3 : SUV compact premium toutes générations, moteurs TDI, TFSI, Quattro, RS Q3. Conseils techniques, pannes courantes et entretien.\n\n    158\n    :   messages\n    * Vente de vehicule\n    * Par\n      boella,\n12. #### Q5",
+      "sourceUrl": "https://forum-auto.caradisiac.com/forum/239-audi"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-13T21:33:14.315472+00:00",
+      "make": "Audi",
+      "model": "Q3",
+      "year": 2020,
+      "engine": "2.0 TDI",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Audi Q3 2.0 TDI (02/15 - 06/18): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Technische Daten des Audi Q3 2.0 TDI (02/15 - 06/18)\n## Motor und Antrieb\n| Kategorie | Herstellerangabe |\n|---|---|\n| Motorart | Diesel |\n| Motorcode | DFT |\n| Leistung maximal in kW (Systemleistung) | 88 |\n| Leistung maximal in PS (Systemleistung) | 120 |\n| Drehmoment (Systemleistung) | 290 Nm |\n| Kraftstoffart | Diesel |\n| Antriebsart | Vorderrad |\n| Getriebeart | Schaltgetriebe |\n| Anzahl Gänge | 6 |\n| Schadstoffklasse | Euro 6b (NEFZ) | [...] \n| Hubraum (Verbrennungsmotor) | 1968 ccm |\n| Leistung / Drehmoment (Verbrennungsmotor) | 88 kW (120 PS) / 290 Nm |\n| Leistung maximal bei U/min. (Verbrennungsmotor) | 3250 U/min |\n| Drehmoment maximal bei U/min. (Verbrennungsmotor) | 1500 U/min |\n| Start-/Stopp-Automatik (Verbrennungsmotor) | Serie |\n| Schaltpunktanzeige | Serie | [...] \n# Laufende Kosten\n## Kosten Steuer und Versicherung\nTipp: Berechnen Sie jetzt die Versicherungskosten passend zu Ihrem Fahrzeug und Ihren individuellen Angaben. Als ADAC Mitglied sparen Sie dabei bis zu 15% mit der ADAC Autoversicherung.\n\nAutoversicherung berechnen\n\n## Rückrufe & Mängel des Audi Q3\n\n#### Alle Rückrufe\n\nHier können Sie sich zu den Rückrufen des Fahrzeuges informieren. Welche Fahrzeuge genau betroffen sind, entnehmen Sie bitte dem Rückruf",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/audi/q3/8u-facelift/245176"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-13T21:33:14.315472+00:00",
+      "make": "Audi",
+      "model": "Q3",
+      "year": 2020,
+      "engine": "2.0 TDI",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Dgebrauchtwageninfo",
+      "snippet": "# Dgebrauchtwageninfo\n## Audi Q3 (2011-2018) Diesel\nIn der ADAC-Pannenstatistik gibt der Audi Q3 keinen Anlass zur Sorge und erzielt sehr gute Ergebnisse. Auch der TÜV bescheinigt dem Q3 gute Gene, denn bei den Hauptuntersuchungen schneidet der SUV weit überdurchschnittlich gut ab. Am ehesten bereiten bei älteren Modellen gebrochene Federn und rostige Bremsscheiben Sorgen. Empfehlung: Für den Q3 gibt es 2.0 TDI in verschiedenen Leistungsklassen. Alle Motoren bieten eine gute Laufkultur und halten sich im Verbrauch zurück. [...] \n### <u>Technische Daten (wichtigste Motorvarianten)</u>\n|TYP|2.0 TDI|2.0 TDI|2.0 TDI|2.0 TDI quattro S tronic|2.0 TDI sport|\n|---|---|---|---|---|---|\n|Aufbau/Türen|SUV/5|SUV/5|SUV/5|SUV/5|SUV/5|\n|Bauzeitraum|2015-2018|2011-2014|2014-2018|2011-2014|2014-2018|\n|Zylinder/Hubraum [-/ccm]|4/1968|4/1968|4/1968|4/1968|4/1968|\n|Leistung [kW/PS]|88/120|103/140|110/150|130/177|135/184|\n|Max. Drehmoment [Nm] bei U/min|290/1500|320/1750|340/1750|380/1750|380/1750| [...] \n|Beschleunigung 0-100km/h [s]|10,9|9,9|9,6|8,2|7,9|\n|Höchstgeschwindigkeit [km/h]|190|202|204|212|219|\n|Verbrauch Hersteller pro 100km [l]|4,5 D|5,2 D|4,4 D|5,9 D|5,2 D|\n|Anhängelast gebremst/ungebr. [kg]|1800/750|1800/750|1800/750|2000/750|2000/750|",
+      "sourceUrl": "https://assets.adac.de/Autodatenbank/GWInfo/gw0224-audi-q3-2011-2018-diesel-bericht.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-13T21:33:14.315472+00:00",
+      "make": "Audi",
+      "model": "Q3",
+      "year": 2020,
+      "engine": "2.0 TDI",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Audi Q3",
+      "snippet": "# Audi Q3\nDas Kompakt-SUV Audi Q3 ist größer und erwachsener geworden als die zweite Generation. Aber auch teurer. Test, alle Infos und Bilder.Mehr\n\nAudi Q3: Gut gemacht, aber nicht in allen Punkten perfekt\n\nFront und Seitenansicht eines stehenden Audi Q3\n\nKorrosion gefährdet das Lenkgetriebe. Jetzt sind auch Modelle von Škoda betroffen.Mehr\n\nGefahr bei VW, Seat, Škoda und Audi: Millionen Autos müssen in die Werkstatt\n\nVW Cockpit",
+      "sourceUrl": "https://www.adac.de/tags/audi-q3"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-13T21:33:14.315472+00:00",
+      "make": "Citroen",
+      "model": "C3",
+      "year": 2019,
+      "engine": "1.2 PureTech",
+      "sourceName": "Citroën-Club Italia",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Citroën-Club e DS Forum • Leggi argomento - C3 II 1.2 VTi 82cv - distribuzione consigli..",
+      "snippet": "Portale    Forum    Chi siamo    Notizie ed articoli    Ricordi    Utilitá e svago    Iscrizione\n\n#\n\n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n\n--- | --- | Indice | Login\n\nOggi è 16 gennaio 2026, 16:22\n\nMessaggi senza risposta | Argomenti attivi\n\n  \n\nIndice » DISCUSSIONI E AREA TECNICA » Vetture Citroën » C3 II » C3 II | Argomenti a Carattere Tecnico  Tutti gli orari sono UTC + 1 ora [ ora legale ] [...] \n# C3 II 1.2 VTi 82cv - distribuzione consigli..\n|  |  |  |\n| --- | --- | --- |\ncontrollo visivo. E' sufficiente svitare il tappo dell'olio e controllate la cinghia, in quanto è ben visibile. Se si notano crepe o screpolature, la cinghia e' da sostituire subito. I casi di cinghie scepolate e usurate hanno portato a volte ad intasare il circuito dell'olio. Questa problematica viene segnalata da eventuali accensioni della spia dell'olio. E' vero però che i casi riscontrati sono quasi tutti delle versioni sovralimentate (Puretech 110). Anche [...] \nconsigliano la sostituzione dell'intero kit di distribuzione. I tuoi Km percorsi sono però molto bassi. E' giusto però verificare al meglio lo stato della cinghia. Qui trovi ulteriori informazioni in merito, compreso il richiamo che venne fatto su un numero di motori PureTech prodotti: viewtopic.php?f=72&t=32492&hilit=Albero+motore+puretech   Non hai i permessi necessari per visualizzare i file allegati in questo messaggio. |  |  | --- |",
+      "sourceUrl": "https://www.citroen-club.it/forum/viewtopic.php?f=72&t=37732"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-13T21:33:14.315472+00:00",
+      "make": "Citroen",
+      "model": "C3",
+      "year": 2019,
+      "engine": "1.2 PureTech",
+      "sourceName": "Citroën-Club Italia",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Citroën-Club e DS Forum • Leggi argomento - Consiglio motore C3",
+      "snippet": "| Autore | Messaggio |\n|---|---|\n| Croissant |  |\n| Iscritto il: 15 gennaio 2019, 21:09Messaggi: 17 Provincia: TO - Torino La mia auto: C3 PureTech 110 CV Shine (2019) Non connesso |  |\n| Top | Profilo | [...] \nOra, vorrei davvero tanto poter prendere una C3 Shine 1.2 Puretech da 110 cv ma il concessionario non ne ha in pronta consegna, se non una color sabbia, i tempi e il budget potrebbero non consentirli, quindi molto probabilmente sarò costretto a scegliere il 1.2 da 82 cv. [...] \nQualcuno che ha la macchina sa darmi qualche parere sul comportamento del motore, ci sono problematiche note su questo tipo di motore, i puretech turbo presentano gli stessi problemi di vuoti in accelerazioni come le cugine peugeot?\n\nGrazie mille in anticipo per tutte le risposte! :ya:\n\nP.S: a prescindere da tutto, non vedo l'ora di tornare in citroen dopo ford e peugeot, mi ricordo ancora quando mia madre mi scorrazzava in giro con la sua saxo bianca 20 anni fa!",
+      "sourceUrl": "https://www.citroen-club.it/forum/viewtopic.php?f=190&t=33848"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-13T21:33:14.315472+00:00",
+      "make": "Citroen",
+      "model": "C3",
+      "year": 2019,
+      "engine": "1.2 PureTech",
+      "sourceName": "Citroen Italia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Estensione Garanzia Citroën sui Motori PureTech 1.0 e 1.2 | Citroën IT",
+      "snippet": "* + Configura e ordina\n  + Pronta consegna\n  + Valuta il tuo usato\n  + Veicoli usati\n  + Nuova Ami\n  + ElettricaBenzinaIbrida\n  + Nuovo Suv C3 Aircross\nElettricaBenzinaIbrida\n  + ElettricaBenzinaIbrida\n  + C4 X\nElettricaBenzinaIbrida\n  + Nuovo SUV C5 Aircross\nElettricaPlug-in HybridIbrida\n  + C5 X\n  + Nuovo Berlingo\nElettricaDiesel\n  + Nuovo Spacetourer\nElettricaDiesel\n  + ELO\nCONCEPT CAR\n  + Ami Buggy Vision\nCONCEPT CAR\n  + Formula E\nCITROËN RACING\n  + Ami Buggy Rip Curl Vision\nElettrica [...] + Nuova Ami\nElettrica\n  + ë-C3\nElettrica\n  + C3\nBenzinaIbrida\n  + Nuovo Suv ë-C3 Aircross\nElettrica\n  + Nuovo Suv C3 Aircross\nBenzinaIbrida\n  + ë-C4\nElettrica\n  + C4\nBenzinaIbrida\n  + ë-C4 X\nElettrica\n  + C4 X\nBenzinaIbrida\n  + C5 X\nIbrida\n  + Nuovo ë-Berlingo\nElettrica\n  + Nuovo Berlingo\nDiesel\n  + Nuovo ë-Spacetourer\nElettrica\n  + Nuovo Spacetourer\nDiesel\n  + Ami Buggy Vision\nCONCEPT CAR\n  + Formula E\nCITROËN RACING\n  + Nuovo SUV ë-C5 Aircross\nElettrica\n  + Nuovo SUV C5 Aircross [...] \nElettrica\n    - Garanzia estesa per motori Puretech 1.0 e 1.2\n    - Garanzia estesa per motori Diesel 1.5 Blue HDI\n  + Garanzia estesa We Care\n  + Compra accessori\n  + - Pezzi di ricambio\n    - Aggiornamento Mappe\n    - Richiedi un preventivo online\n    - Trova un riparatore autorizzato\n    - Richiedi un certificato di conformità (COC)\n    - Campagne di richiamo\n    - Campagna di richiamo motori 1.5 BlueHDI\n    - Takata Airbags\n  + Appuntamento online",
+      "sourceUrl": "http://citroen.it/post-vendita/estensione-garanzia-puretech-citroen.html"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-13T21:33:14.315472+00:00",
+      "make": "Citroen",
+      "model": "C3",
+      "year": 2019,
+      "engine": "1.2 PureTech",
+      "sourceName": "Citroen Italia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Promo Detail Page",
+      "snippet": "- Garanzia estesa per motori Puretech 1.0 e 1.2\n    - Garanzia estesa per motori Diesel 1.5 Blue HDI\n  + Garanzia estesa We Care\n  + Compra accessori\n  + - Pezzi di ricambio\n    - Aggiornamento Mappe\n    - Richiedi un preventivo online\n    - Trova un riparatore autorizzato\n    - Richiedi un certificato di conformità (COC)\n    - Campagne di richiamo\n    - Campagna di richiamo motori 1.5 BlueHDI\n    - Takata Airbags\n  + Appuntamento online",
+      "sourceUrl": "https://www.citroen.it/acquista/offerte-business/c3-aircross-hybrid-finanziamento.html"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-13T21:33:14.315472+00:00",
+      "make": "Citroen",
+      "model": "C3",
+      "year": 2019,
+      "engine": "1.2 PureTech",
+      "sourceName": "Citroen Italia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Offerta noleggio E-C3 Aircross | Citroën IT",
+      "snippet": "- Garanzia estesa per motori Puretech 1.0 e 1.2\n    - Garanzia estesa per motori Diesel 1.5 Blue HDI\n  + Garanzia estesa We Care\n  + Compra accessori\n  + - Pezzi di ricambio\n    - Aggiornamento Mappe\n    - Richiedi un preventivo online\n    - Trova un riparatore autorizzato\n    - Richiedi un certificato di conformità (COC)\n    - App MyCitroën\n    - Campagne di richiamo\n    - Campagna di richiamo motori 1.5 BlueHDI\n    - Takata Airbags\n  + Appuntamento online",
+      "sourceUrl": "http://citroen.it/acquista/offerte-privati/nuovo-e-c3-aircross-noleggio.html"
     }
   ],
   "latestUpdate": {
-    "id": "2026-12-12T09:32:46.167298+00:00",
-    "updatedAt": "2026-12-12T09:32:46.167298+00:00",
-    "addedCount": 1,
-    "summary": "Trovate 1 nuove fonti ufficiali per Volkswagen Golf, in verifica.",
+    "id": "2026-12-13T21:33:14.315472+00:00",
+    "updatedAt": "2026-12-13T21:33:14.315472+00:00",
+    "addedCount": 5,
+    "summary": "Trovate 5 nuove fonti ufficiali per Audi Q3, Citroen C3, in verifica.",
     "details": [
-      "NHTSA: Part 573 Safety Recall Report 22V-815"
+      "Audi Italia: Configura > Q3 Sportback > Gamma Audi Q3 > Audi Italia",
+      "Audi Italia: Q3 | Audi.it",
+      "Citroen Italia: Estensione Garanzia Citroën sui Motori PureTech 1.0 e 1.2 | Citroën IT",
+      "Citroen Italia: Promo Detail Page",
+      "Citroen Italia: Offerta noleggio E-C3 Aircross | Citroën IT"
     ],
     "sources": [
-      "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V815-9115.PDF"
+      "https://www.audi.it/it/modelli/q3/q3-sportback/configura",
+      "https://www.audi.it/it/modelli/q3/q3",
+      "http://citroen.it/post-vendita/estensione-garanzia-puretech-citroen.html",
+      "https://www.citroen.it/acquista/offerte-business/c3-aircross-hybrid-finanziamento.html",
+      "http://citroen.it/acquista/offerte-privati/nuovo-e-c3-aircross-noleggio.html"
     ],
     "vehicles": [
       {
-        "make": "Volkswagen",
-        "model": "Golf"
+        "make": "Audi",
+        "model": "Q3"
+      },
+      {
+        "make": "Citroen",
+        "model": "C3"
       }
     ]
   }
