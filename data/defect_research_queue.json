@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T09:32:46.167298+00:00",
-  "cursor": 1,
+  "updatedAt": "2026-12-13T04:24:18.936428+00:00",
+  "cursor": 4,
   "candidates": [
     {
       "status": "approved",
@@ -5457,6 +5457,34 @@
       "title": "Volkswagen T-Cross vs Volkswagen T-Roc",
       "snippet": "# New Volkswagen T-Cross vs Volkswagen T-Roc\nVolkswagen T-Cross vs Volkswagen T-Roc fronts\n\n## The contenders\n\n### NEW Volkswagen T-Cross 1.0 TSI 115 Style\n\nList price £27,630  \nTarget Price£26,502\n\nThe brand’s smallest SUV handily undercuts the T-Roc on price, and it’s just been upgraded with a smarter interior\n\n### Volkswagen T-Roc 1.0 TSI 115 Life\n\nList price £28,330  \nTarget Price£26,832 [...] The T-Roc is one of our favourite small SUVs, with a fine blend of comfort and practicality. It won’t be easy to beat in this test\n\nThe small SUV battlefield is incredibly crowded these days, and this is as true within Volkswagen’s own model range as it is in the car market as a whole.\n\nVolkswagen T-Cross vs Volkswagen T-Roc rears [...] Well, to attract as many buyers as possible, Volkswagen has tried to cover off every possible taste. The Taigo – with a hint of coupé about its roofline – is for those who are willing to sacrifice a bit of practicality for sleeker looks. Meanwhile, the T-Cross and T-Roc have more traditional SUV styling, but with the former about 100mm shorter and more budget-focused.",
       "sourceUrl": "https://www.whatcar.com/news/volkswagen-t-cross-vs-volkswagen-t-roc/n21853"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-13T04:24:18.936428+00:00",
+      "make": "Alfa Romeo",
+      "model": "Giulia",
+      "year": 2018,
+      "engine": "2.2 diesel",
+      "sourceName": "ClubAlfa",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Affidabilità motore 2.2 diesel - Club Alfa Forum - ClubAlfa.it",
+      "snippet": "Infatti quello che vorrei capire è se c&#x27;è un <strong>problema</strong> strutturale (sempre che la notizia sia vera) o è semplicemente una… Io di alfa Romeo ne ho avute 4 e mai problemi con i motori, ma fate attenzione che a molti non piace questo ritorno dell' alfa sul mercato specialmente della Giulietta ione vedo tantissime qui in Emilia Romagna. Infatti quello che vorrei capire è se c'è un problema strutturale (sempre che la notizia sia vera) o è semplicemente una casualità...visto che da quello che ho capito il 2.2 diesel della Giulia è un motore completamente nuovo (il primo Alfa diesel in alluminio?). Penso di sì......visto che per Giulietta non esiste il 2.2 ! Clicca per espandere... Si ho controllato adesso è 2.0 150cv e 175cv mi ricordavo male... ... Il 2.2 diesel di Alfa è diverso pure dal 2.2 di jeep visto che il primo ha il basamento in alluminio ed il secondo in ghisa. Perché non frequenti altri forum di altre marche per sentire i loro problemi e perché probabilmente presti più attenzione alle note negative che non a quelle positive. Ed in questo forum c'è già tanta gente con Giulia che potrebbe darti o meno conferma, non per sentito dire e senza nemmeno averla in mano, ovviamente questo è solo il mio punto di vista.",
+      "sourceUrl": "https://forum.clubalfa.it/threads/affidabilita-motore-2-2-diesel.110185/page-2"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-13T04:24:18.936428+00:00",
+      "make": "Audi",
+      "model": "A3",
+      "year": 2017,
+      "engine": "1.6 TDI",
+      "sourceName": "Forum Auto Caradisiac",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Forum automobile - Forum auto Caradisiac",
+      "snippet": "Présentations de vos Audi, actualités de la marque, problèmes récurrents moteurs TDI/TFSI et électronique. Quattro entre passionnés. Mécanique - Audi · A1 · A3",
+      "sourceUrl": "https://forum-auto.caradisiac.com"
     }
   ],
   "latestUpdate": {
