@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T21:33:14.315472+00:00",
-  "cursor": 7,
+  "updatedAt": "2026-12-14T14:01:49.565170+00:00",
+  "cursor": 10,
   "candidates": [
     {
       "status": "approved",
@@ -5695,6 +5695,20 @@
       "title": "Offerta noleggio E-C3 Aircross | Citroën IT",
       "snippet": "- Garanzia estesa per motori Puretech 1.0 e 1.2\n    - Garanzia estesa per motori Diesel 1.5 Blue HDI\n  + Garanzia estesa We Care\n  + Compra accessori\n  + - Pezzi di ricambio\n    - Aggiornamento Mappe\n    - Richiedi un preventivo online\n    - Trova un riparatore autorizzato\n    - Richiedi un certificato di conformità (COC)\n    - App MyCitroën\n    - Campagne di richiamo\n    - Campagna di richiamo motori 1.5 BlueHDI\n    - Takata Airbags\n  + Appuntamento online",
       "sourceUrl": "http://citroen.it/acquista/offerte-privati/nuovo-e-c3-aircross-noleggio.html"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-14T14:01:49.565170+00:00",
+      "make": "Fiat",
+      "model": "Tipo",
+      "year": 2018,
+      "engine": "1.6 Multijet",
+      "sourceName": "Forum Quattroruote",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Fiat Tipo a 53.000km è da buttare. | Il Forum di Quattroruote",
+      "snippet": "Un colosso che se ne frega anche dei consumatori che denunciano ai giornali i <strong>problemi avuti non è più affidabile</strong> per quanto mi riguarda. Un colosso che se ne frega anche dei consumatori che denunciano ai giornali i problemi avuti non è più affidabile per quanto mi riguarda. Neppure se inizieranno a produrre macchine da 1000 euro comprerò mai più una di Fiat. Comportamento indegno e in alcune officine anche offensivo nei miei riguardi che ho pagato l'auto quanto richiesto e da due anni non ne posso fare pieno utilizzo. Clicca per allargare... Ne conosco 3, due delle quali ordinate prima ancora di vederle dal vivo in concessionaria, che non hanno avuto nessuno dei difetti lamentati qui sul foum. Per questo consiglio di non generalizzare. Un conto è uno stesso difetto ricorrente, un altro problemi rilevati sporadicamente su alcuni esemplari. Non stò generalizzando. Dico e vedo su tanti forum che questa tipo non è poi l'eccellenza di quanto pubblicizzano! Con il tempo purtroppo i difetti escono fuori. Purtroppo a chi prima e a chi dopo! E posso assicurarti che altrettanti non se ne rendono nemmeno conto dei difetti finché non rimangono a piedi.",
+      "sourceUrl": "https://forum.quattroruote.it/threads/fiat-tipo-a-53-000km-%C3%A8-da-buttare.114482/"
     }
   ],
   "latestUpdate": {
