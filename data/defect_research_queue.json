@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T13:55:18.226973+00:00",
-  "cursor": 13,
+  "updatedAt": "2026-12-16T08:32:40.660980+00:00",
+  "cursor": 16,
   "candidates": [
     {
       "status": "approved",
@@ -6199,23 +6199,57 @@
       "title": "Ford Puma im Test: Wie gut ist das Kleinwagen-SUV?",
       "snippet": "# Ford Puma: Praktischer Kleinwagen mit Mildhybrid-Motor im Test\nVon Jochen Wieler\n\nFeedback\n\nDrucken\n\nFord Puma fahrend, schräg von vorne\n\nFord steckt in Deutschland in einer tiefen Krise. Das merkt man dem Modell Puma aber nicht an: Das kleine SUV schlug sich prima im letzten ADAC Test. Durch ein Facelift ist er inzwischen noch mal aufgewertet geworden. 2025 kommt die Elektroversion Puma E-Gen.\n\nGute Testnote 2,4: Ford Puma mit Mildhybrid-Technik [...] Momentan versucht der Puma den Konkurrenten Seat Arona, Peugeot 2008, Renault Captur, Hyundai Kona, Opel Crossland und VW T-Cross nicht allein den Markt der Kleinwagen-SUVs zu überlassen. Und das macht er technisch beurteilt nicht schlecht.\n\nInhaltsverzeichnis\n\nDer Puma geizt nicht mit Platz\n\nDurchdachte Details im Kofferraum\n\nIm Test: Hybridmotor mit 125 PS\n\nTestverbrauch: 6,1 l/100 Kilometer\n\nFord Puma: Das jüngste Facelift\n\nAusblick 2025: Der Puma wird elektrisch [...] \n## Im Test: Hybridmotor mit 125 PS\nBeim Fahren merkt man, dass sein sanfter E-Antrieb bis zu 50 Nm Drehmoment zusätzlich spendiert – und so ganz elegant das Turboloch im unteren Drehzahlbereich ausgleicht. Beim Tritt aufs Gas beschleunigt der Puma mit dem Hybrid-Motor daher fast verzögerungsfrei, dreht munter hoch und gefällt durch gute Fahrleistungen. Im Alltag reicht die 125-PS-Variante völlig aus: Sie bringt den Puma in 9,8 Sekunden auf Tempo 100, Schluss ist erst bei 191 km/h.",
       "sourceUrl": "https://adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ford-puma"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-16T08:32:40.660980+00:00",
+      "make": "Jeep",
+      "model": "Renegade",
+      "year": 2021,
+      "engine": "1.6 Multijet",
+      "sourceName": "Stellantis",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "FCA faz recall de Jeep® Renegade | Jeep® | Stellantis Media",
+      "snippet": "# FCA faz recall de Jeep® Renegade\n## Campanha envolve 1.877 unidades que podem ter de trocar o conjunto da pinça do freio traseiro direito\nFoi identificada a possibilidade da quebra de um dos pontos de fixação do conjunto da pinça de freio, podendo ocasionar a redução da capacidade de frenagem do veículo, aumentando o risco de acidente, com potenciais danos materiais, danos físicos graves ou até mesmo fatais aos ocupantes do veículo e/ou terceiros. [...] Estão envolvidas nesta campanha 1.877 unidades do Jeep Renegade, com os números de chassi não sequenciais (últimos seis dígitos) entre 297348 e 309065. O tempo mínimo para o reparo é de aproximadamente uma hora. Solicitamos que agende previamente a visita à concessionária Jeep de sua preferência. [...] Para consulta dos chassis envolvidos ou obter mais informações, o consumidor pode acessar o site www.jeep.com.br ou contatar a Central de Serviços ao Cliente Jeep, pelo telefone 0800-703-7150 ou por meio do WhatsApp da Jeep no número (31) 2123-4000.\n\nCom esta iniciativa, a FCA visa a assegurar a satisfação dos seus clientes, garantindo a qualidade, a segurança e a confiabilidade dos veículos da marca Jeep.",
+      "sourceUrl": "https://www.media.stellantis.com/br-pt/jeep/press/fca-faz-recall-de-jeep-renegade-1581678892"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-16T08:32:40.660980+00:00",
+      "make": "Kia",
+      "model": "Sportage",
+      "year": 2017,
+      "engine": "1.7 CRDi",
+      "sourceName": "Kia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Garanzia Kia di 7 anni | Kia Italia",
+      "snippet": "La garanzia Kia è trasferibile ai proprietari successivi se la vettura è stata sottoposta a regolare manutenzione.\n\nCon questa generosa offerta, i costi di manutenzione dell'auto saranno più bassi e il valore di rivendita sarà probabilmente più alto.\n\nLa garanzia Kia di 7 anni copre qualsiasi guasto che possa essere attribuito a un difetto di produzione o di assemblaggio durante il normale utilizzo. [...] Questa copertura sulla capacità batteria a polimeri di litio è soggetta alle esclusioni elencate alla sezione “Voci non coperte da garanzia”. \\Escluso Sportage HEV da MY 2026 che ricade nelle condizioni espresse per MY 2025.\n\nIl consumo di carburante per i veicoli indicati è il seguente (l/100 km)/CO2 (g/km):  \nPicanto: Consumo combinato ciclo WLTP (lx100km) da 5,0 a 7,5. Emissioni CO2 ciclo WLTP (g/km) da 114,0 a 130.",
+      "sourceUrl": "https://www.kia.com/it/7-anni-di-garanzia"
     }
   ],
   "latestUpdate": {
-    "id": "2026-12-15T13:55:18.226973+00:00",
-    "updatedAt": "2026-12-15T13:55:18.226973+00:00",
-    "addedCount": 1,
-    "summary": "Trovate 1 nuove fonti ufficiali per Ford Fiesta, in verifica.",
+    "id": "2026-12-16T08:32:40.660980+00:00",
+    "updatedAt": "2026-12-16T08:32:40.660980+00:00",
+    "addedCount": 2,
+    "summary": "Trovate 2 nuove fonti ufficiali per Jeep Renegade, Kia Sportage, in verifica.",
     "details": [
-      "NHTSA: ODI RESUME"
+      "Stellantis: FCA faz recall de Jeep® Renegade | Jeep® | Stellantis Media",
+      "Kia: Garanzia Kia di 7 anni | Kia Italia"
     ],
     "sources": [
-      "https://static.nhtsa.gov/odi/inv/2025/INCLA-PE25020-57166.pdf"
+      "https://www.media.stellantis.com/br-pt/jeep/press/fca-faz-recall-de-jeep-renegade-1581678892",
+      "https://www.kia.com/it/7-anni-di-garanzia"
     ],
     "vehicles": [
       {
-        "make": "Ford",
-        "model": "Fiesta"
+        "make": "Jeep",
+        "model": "Renegade"
+      },
+      {
+        "make": "Kia",
+        "model": "Sportage"
       }
     ]
   }
