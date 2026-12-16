@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T08:32:40.660980+00:00",
-  "cursor": 16,
+  "updatedAt": "2026-12-16T21:02:49.608129+00:00",
+  "cursor": 19,
   "candidates": [
     {
       "status": "approved",
@@ -6227,29 +6227,203 @@
       "title": "Garanzia Kia di 7 anni | Kia Italia",
       "snippet": "La garanzia Kia è trasferibile ai proprietari successivi se la vettura è stata sottoposta a regolare manutenzione.\n\nCon questa generosa offerta, i costi di manutenzione dell'auto saranno più bassi e il valore di rivendita sarà probabilmente più alto.\n\nLa garanzia Kia di 7 anni copre qualsiasi guasto che possa essere attribuito a un difetto di produzione o di assemblaggio durante il normale utilizzo. [...] Questa copertura sulla capacità batteria a polimeri di litio è soggetta alle esclusioni elencate alla sezione “Voci non coperte da garanzia”. \\Escluso Sportage HEV da MY 2026 che ricade nelle condizioni espresse per MY 2025.\n\nIl consumo di carburante per i veicoli indicati è il seguente (l/100 km)/CO2 (g/km):  \nPicanto: Consumo combinato ciclo WLTP (lx100km) da 5,0 a 7,5. Emissioni CO2 ciclo WLTP (g/km) da 114,0 a 130.",
       "sourceUrl": "https://www.kia.com/it/7-anni-di-garanzia"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-16T21:02:49.608129+00:00",
+      "make": "Land Rover",
+      "model": "Range Rover Evoque",
+      "year": 2017,
+      "engine": "2.0 Ingenium diesel",
+      "sourceName": "NHTSA",
+      "sourceType": "official_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Vehicle Detail Search - 2026 land rover Range Rover Evoque | NHTSA",
+      "snippet": "National Highway Traffic Safety Administration, part of the U.S. Department of TransportationAn icon that symbolizes the United States Department of Transportation logo.\n\nSearch the site\n\nReport a Safety Problem\n\nNational Highway Traffic Safety Administration Homepage Toggle navigation\n\nMenu\n\nReport a Safety Problem\n- Ratings\n- Recalls\n- Risky Driving\n  - Drunk Driving\n  - Drug-Impaired Driving\n  - Distracted Driving\n  - Speeding\n  - Drowsy Driving\n- Road Safety [...] - Child Safety\n  - Teen Driving\n  - Older Drivers\n  - Pedestrian Safety\n  - Bicycle Safety\n  - Motorcycle Safety\n  - School Bus Safety\n- Vehicle Safety\n  - Car Seats & Boosters\n  - Seat Belts\n  - Tires\n  - Air Bags\n  - Takata Recall Spotlight\n  - Driver Assistance Technologies\n  - Electric & Hybrid Vehicles\n  - Automated Vehicles\n  - Vehicle Theft Prevention\n  - Odometer Fraud\n  - Adapted Vehicles\n  - 15-Passenger Vans\n- More [...] \n# NHTSA Information\n- About NHTSA\n- Careers & Internships\n- Contact Us\n- Recall Information\n- Report a Safety Problem\n## Information For\n- Vehicle Manufacturers\n- State Governments\n- Enforcement & Justice\n## NHTSA Sites\n- SaferCar App\n- TrafficSafetyMarketing.gov\n- EMS.gov\n- 911.gov",
+      "sourceUrl": "https://www.nhtsa.gov/vehicle/2026/land%20rover/Range%20Rover%20Evoque"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-16T21:02:49.608129+00:00",
+      "make": "Land Rover",
+      "model": "Range Rover Evoque",
+      "year": 2017,
+      "engine": "2.0 Ingenium diesel",
+      "sourceName": "Baby Range Rover Forum",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Evoque Diesel recall",
+      "snippet": "A concern has been identified where diesel fuel can leak from the spill return connector joint where it mates with the fuel injector spill return spigot. Fuel odor may be smelled and in some circumstances with the vehicle static, there could be liquid fuel underneath the front of the vehicle, which in the presence of an ignition source, could lead to a fire. [...] Answer\n\nEngineering analysis of field reports of diesel fuel leaks from the joint between the fuel injector fuel return spigot and the spill return pipe has concluded that during the manufacturing process the joint integrity may have become compromised. The ‘O’ Ring seal used on the spill rail connector may be rolled down the spigot allowing a breach of the seal. [...] Answer\n\nParts are available for Land Rover authorised repairers to conduct this repair.\n\nQuestion 15\n\nHow much will the recall cost Jaguar Land Rover Limited?\n\nAnswer\n\nCost was not a factor in deciding to recall these vehicles.\n\nQuestion 16\n\nHow do I know if my Land Rover Freelander 2/LR2 or Range Rover Evoque vehicle is affected?\n\nAnswer\n\nAll owners of potentially affected vehicles will shortly receive a letter inviting them to contact a Land Rover Authorised Repairer for the work",
+      "sourceUrl": "https://babyrr.com/forum/Thread-Evoque-Diesel-recall?page=4"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-16T21:02:49.608129+00:00",
+      "make": "Land Rover",
+      "model": "Range Rover Evoque",
+      "year": 2017,
+      "engine": "2.0 Ingenium diesel",
+      "sourceName": "What Car? Reliability Survey",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Range Rover Evoque review 2026, Price & Specs | What Car?",
+      "snippet": "- Best cars overall\n  - Best electric cars\n  - Best small cars\n  - Best SUVs\n  - Best small SUVs\n  - Best hybrid cars\n  - All best car categories\n- News\n  - Car news\n  - New car awards\n  - Used car awards\n  - Electric car awards\n  - Tow car awards\n  - Van awards\n- Advice\n  - Advice\n  - My What Car?\n  - Valuations\n  - Tools & services\n  - Car reliability\n  - Real MPG\n  - Fuel calculator\n  - Tyres\n<!--THE END-->\n- Reviews [...] - New car reviews\n  - Used car reviews\n  - Long-term reviews\n  - Best cars\n  - Car comparisons\n- New cars\n  - New car deals\n  - Leasing deals\n  - Cars available now\n  - New car reviews\n  - New car awards\n- Used cars\n  - Used car deals\n  - Used car reviews\n  - Used car awards\n- Leasing\n  - Leasing homepage\n  - Leasing deals\n  - Leasing advice\n- Electric\n- Best cars [...] \n# Breadcrumb\n1. Home\n2. Land Rover\n3. Range Rover Evoque review\n# Range Rover Evoque review\n\n## Some rivals are better to drive, but the Range Rover Evoque has the image, equipment and residual values that premium SUV buyers expect.\n\nStar Rating Red Star Rating Red Star Rating Red Star Rating Red Star Rating Grey\n\nRRP £44,855\n- New\n- Used",
+      "sourceUrl": "https://www.whatcar.com/land-rover/range-rover-evoque/4x4/review/n109"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-16T21:02:49.608129+00:00",
+      "make": "Land Rover",
+      "model": "Range Rover Evoque",
+      "year": 2017,
+      "engine": "2.0 Ingenium diesel",
+      "sourceName": "Land Rover Forums",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Range Rover Evoque - Page 8 - Land Rover Forums - Land Rover Enthusiast Forum",
+      "snippet": "# Range Rover Evoque\n#### Camshaft Position Sensor location\n\nGo to last post\n\n#### Rattle Front drivers side on new Evoque\n\nGo to last post\n\n#### 2020 Evoque stalls. Not the Eco Stop/start feature\n\nGo to last post\n\n#### Purchasing used, long term reliability, other questions.\n\nGo to last post\n\n#### swapping out parts on evoque\n\nGo to last post\n\n#### Nail in tire near sidewall - replace all 4 tires?\n\nGo to last post\n\nUnhappy\ncpo, evoque, turbo, warranty\n\n#### Evoque Turbo Problems\n\nGo to last post [...] \n\n#### Low Battery message on 2016\n\nGo to last post\n\n#### Accidental Oil drain Mistake!!\n\nGo to last post\n\n#### Rattle/vibrating sound from dashboard\n\nGo to last post\nNew posts\nNo new posts\nClosed Thread\nMore than 15 replies or 150 views\nMore than 15 replies or 150 views\n\nLand Rover Forums - Land Rover Enthusiast Forum\n\n© 2026 MH Sub I, LLC dba Internet Brands [...] When you click on links to various merchants on this site and make a purchase, this can result in this site earning a commission. Affiliate programs and affiliations include, but are not limited to, the eBay Partner Network.",
+      "sourceUrl": "https://landroverforums.com/forum/range-rover-evoque-40/page8"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-16T21:02:49.608129+00:00",
+      "make": "Land Rover",
+      "model": "Range Rover Evoque",
+      "year": 2017,
+      "engine": "2.0 Ingenium diesel",
+      "sourceName": "Land Rover Forums",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Range Rover Evoque - Page 2 - Land Rover Forums",
+      "snippet": "*   Brand Reviews\n        *   Appearance & Camping Set Ups\n        *   Audio/Visual Electronics\n        *   Detailing\n        *   Engine & Internal\n        *   Headers, Intake, & Exhaust\n        *   Nitrous, Super Chargers, & Turbos\n        *   Tires\n        *   Suspension sponsored by Arnott Inc. [...] \n*   New Posts\n*   Tools\n    *   Car Payment Calculator\n    *   Tire Rim Calculator\n    *   Vin Decoder\n    *   Recalls\n    *   Technical Service Bulletins (TSBs)\n    *   Members List\n    *   Live Feed\n*   Gallery\n*   View Dark Mode\n    *   Please register or login to enable Dark Mode.\n*   Log In\n*   Register\nImage 3: Land Rover Forums - Land Rover Enthusiast Forum\n    *   Threads\n        *    Google  \n        *    Threads  \n        *    Posts  \n        *   Advanced [...] \n_or_\n\n Login with Facebook\n*   Land Rover Forums - Land Rover Enthusiast Forum\n*   Range Rover\n*   Range Rover Evoque\nRange Rover EvoqueTalk about the Land Rover Range Rover Evoque within.\n\nCommunity Links\n\nPictures & Albums\n\nMembers\n\nSearch Forums\n\nShow Threads Show Posts \n\nTag Search\n\nAdvanced Search\n\nFind All Liked Posts\n\nGo to Page...\n\nNew ThreadSubscribe\n*   Filters\nPage 2 of 12\n\n<\n\n1\n\n2\n\n3\n\n4\n\n[>]( \"N",
+      "sourceUrl": "https://landroverforums.com/forum/range-rover-evoque-40/page2"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-16T21:02:49.608129+00:00",
+      "make": "Land Rover",
+      "model": "Range Rover Evoque",
+      "year": 2017,
+      "engine": "2.0 Ingenium diesel",
+      "sourceName": "NHTSA",
+      "sourceType": "official_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10211012-0001.pdf",
+      "snippet": "Number (VIN): Registration Number: Program Number: N622 Date: month/year EMISSIONS RELATED RECALL - Range Rover Velar, Discovery Sport and Range Rover Evoque vehicles -Secondary Fuel Adaptions Dear Jaguar Land Rover Limited would like to advise you that during ongoing quality assessment of our product it has been identified that an emissions compliance related problem may occur on certain 2018 model year Range Rover Velar, Discovery Sport and Range Rover Evoque vehicles equipped with Ingenium",
+      "sourceUrl": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10211012-0001.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-16T21:02:49.608129+00:00",
+      "make": "Nissan",
+      "model": "Juke",
+      "year": 2016,
+      "engine": "1.2 DIG-T",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Nissan Juke 1.2 DIG-T Acenta (07/15 - 07/18): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Testergebnisse von ähnlichen Autos\n#### Alltagstauglichkeit\n\n2,9\n\nLicht und Sicht\n\n#### Licht und Sicht\n\n3,0\n\nEin-/Ausstieg\n\n#### Ein-/Ausstieg\n\n2,6\n\nKofferraum-Volumen\n\n#### Kofferraum-Volumen\n\n3,4\n\nKofferraum-Nutzbarkeit\n\n#### Kofferraum-Nutzbarkeit\n\n2,7\n\nKofferraum-Variabilität\n\n#### Kofferraum-Variabilität\n\n2,9\n\nInnenraum gesamt\n\n#### Innenraum\n\n3,1\n\nBedienung\n\n#### Bedienung\n\n2,6\n\nRaumangebot vorn\n\n#### Raumangebot vorn\n\n3,0\n\nRaumangebot hinten\n\n#### Raumangebot hinten\n\n4,5\n\nInnenraum-Variabilität [...] \n\n#### Innenraum-Variabilität\n\n4,0\n\nKomfort gesamt\n\n#### Komfort\n\n2,8\n\nFederung\n\n#### Federung\n\n2,6\n\nSitze\n\n#### Sitze\n\n2,7\n\nInnengeräusch\n\n#### Innengeräusch\n\n2,6\n\nKlimatisierung\n\n#### Klimatisierung\n\n3,2\n\nAntrieb gesamt\n\n#### Antrieb\n\n2,6\n\nFahrleistungen\n\n#### Fahrleistungen\n\n3,1\n\nLaufkultur\n\n#### Laufkultur\n\n2,3\n\nGetriebe\n\n#### Getriebe\n\n2,4\n\nGetriebeabstufung alt\n\n#### Getriebeabstufung alt\n\n2,5\n\nFahreigenschaften gesamt\n\n#### Fahreigenschaften\n\n2,4\n\nFahrstabilität\n\n#### Fahrstabilität\n\n2,7 [...] Lenkung\n\n#### Lenkung\n\n2,7\n\nBremse\n\n#### Bremse\n\n1,9\n\nSicherheit gesamt\n\n#### Sicherheit\n\n2,5\n\nAktive Sicherheit\n\n#### Aktive Sicherheit\n\n2,0\n\nPassive Sicherheit\n\n#### Passive Sicherheit\n\n2,5\n\nKindersicherheit\n\n#### Kindersicherheit\n\n2,6\n\nSicherheit ungeschützte Personen\n\n#### Sicherheit ungeschützte Personen\n\n3,4\n\nUmwelt gesamt\n\n#### Umwelt\n\n3,1\n\nVerbrauch/CO2\n\n#### Verbrauch/CO2\n\n3,8\n\nSchadstoffe\n\n#### Schadstoffe\n\n2,4\n\nsehr gut\n\n0,6 - 1,5\n\ngut\n\n1,6 - 2,5\n\nbefriedigend\n\n2,6 - 3,5",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/juke/f15-facelift/249606"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-16T21:02:49.608129+00:00",
+      "make": "Nissan",
+      "model": "Juke",
+      "year": 2016,
+      "engine": "1.2 DIG-T",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "ADAC Gebrauchtwageninfos Nissan Juke (2010-2019) | ADAC",
+      "snippet": "# Design-Ikone?\n## Empfehlung\nFür den Nissan Juke gibt es verschiedene Benzinmotoren. Die 1,6er Saugmotoren mit 94 bis 117 PS sind relativ durchzugsschwach, gelten aber als weitgehend unproblematisch. Der 1.2 DIG-T mit 115 PS bietet den besten Kompromis aus Leistung und Sparsamkeit und ist deshalb unsere empfohlene Motorisierung. Wer auf Allradantrieb Wert legt, der muss zum 1.6 DIG-T mit mindestens 190 PS greifen. Der kräftige Motor verlangt aber nach einer ordentlichen Menge Kraftstoff. [...] \n## Modellgeschichte Nissan Juke\nleichtes Facelift und Modellpflege, neue zusätzliche Motorvariante 1.2 DIG-T (85 kW/115 PS); Motorvariante 1.6 DIG-T (140 kW/190 PS) erfüllt Schadstoffklasse Euro 6b; Spurhalte- und Spurwechselassistent optional verfügbar\n\nalle Motoren erfüllen Schadstoffklasse Euro 6b; Topmodell Juke Nismo (160 kW/218 PS), wahlweise mit Allradantrieb und CVT-Automatik (157 kW/214 PS) [...] \n# Technische Daten\nBreite ohne Außenspiegel\n\n#### Breite ohne Außenspiegel\n\n1765 mm\n\nHöhe\n\n#### Höhe\n\n1570 mm\n\nKofferraumvolumen\n\n#### Kofferraumvolumen\n\n251 l\n\nDachlast\n\n#### Dachlast\n\n75 kg\n\n## Technische Daten der Motorvarianten\n\n1.6\n\n1.6\n\n1.2 DIG-T\n\n1.6\n\n1.6\n\n1.6 DIG-T\n\nNismo\n\n1.5 dCi\n\nTyp1.61.61.2 DIG-T1.61.61.6 DIG-TNismo1.5 dCi\n\nAufbau/Türen\n\n#### Aufbau/Türen\n\nSUV/5\n\n#### Aufbau/Türen\n\nSUV/5\n\n#### Aufbau/Türen\n\nSUV/5\n\n#### Aufbau/Türen\n\nSUV/5\n\n#### Aufbau/Türen\n\nSUV/5\n\n#### Aufbau/Türen\n\nSUV/5",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/auto-kaufen-verkaufen/gebrauchtwagenkauf/gebrauchtwageninfos/nissan-juke-420"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-16T21:02:49.608129+00:00",
+      "make": "Nissan",
+      "model": "Juke",
+      "year": 2016,
+      "engine": "1.2 DIG-T",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Nissan Juke 1.0 DIG-T 114 N-",
+      "snippet": "# DAUTOKOSTEN 2,3\nDie Fahreigenschaften sind un-3,3 Stadtverkehr aufgeregt und sicher, der Federungskomfort geht für ein kleines SUV durchaus in Ordnung-viele Konkurrenten wirken deutlich staksiger. Der Dreizylinder-Turbobenziner2,9 Senioren entwickelt aus einem Liter Hubraum stattliche 114 PS und sorgt für durchaus flotte Fahrleistungen, Laufkultur und Leistungsentfaltung können jedoch nur bedingt gefal-2,9 Langstrecke len. [...] Zudem fährt der Juke mit dem optionalen Doppelkupplungsgetriebe nur verzögert und eher gemächlich an. Das Interieur überzeugt mit eingängiger Bedienung und or-Transport 3,1 dentlicher Verarbeitung, der Fond fällt jedoch recht knapp aus und muss zudem ohne separate Luftausströmer auskommen-im Sommer kann es dort schnell unangenehmFahrspaß 3,2 warm werden. [...] Stand auch in gewünschter Stellung, aber schon bei gewährleistet ist. Weiterführende Informationen gibt es unter geringer Fahrzeugneigung halten sie nicht mehr zuverlässig. www.adac.de/keyless.",
+      "sourceUrl": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6445-nissan-juke-10-dig-t-114-n-connecta-dct/nissan-juke-10-dig-t-114-n-connecta-dct.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-16T21:02:49.608129+00:00",
+      "make": "Nissan",
+      "model": "Juke",
+      "year": 2016,
+      "engine": "1.2 DIG-T",
+      "sourceName": "Nissan Italia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "2024 Nissan Juke Pneumatici Per Tutte Le Stagioni| Nissan UK",
+      "snippet": "Nissan Juke   Nissan Townstar Combi   Nissan Townstar Van   Nissan Primastar Bus   Nissan Primastar   Nissan Interstar   Nissan Interstar Chassis\n\nNano\n* manuali \nmanuali\n  + Assistenza Nissan\n  + Manutenzione e riparazione\n  + Accessori\n  + Garanzia\n  + Nissan More\n  + Sistemi in auto NissanConnect\n  + Campagne di richiamo\n  + Manuali per i proprietari\n  + Promessa Nissan\n  + Entra in You+\n  + Pagina di manutenzione",
+      "sourceUrl": "https://www.nissan.it/servizi/manuali-per-il-proprietario-nissan/manuali/iom/juke/0f16/e1/2024/pneumatici-per-tutte-le-stagioni-1.shtml"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-16T21:02:49.608129+00:00",
+      "make": "Nissan",
+      "model": "Juke",
+      "year": 2016,
+      "engine": "1.2 DIG-T",
+      "sourceName": "Nissan Italia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "2024 Nissan Juke Sensori Di Parcheggio A Ultrasuoni (Se In Dotazione)| Nissan UK",
+      "snippet": "# manuali\nNissan Logo\n\nPrenota la tua Nissan\n\nSHOWROOM VIRTUALE \n\nMy Builds   In Stock\n- SHOWROOM VIRTUALE\n\\\\ENTRA IN YOU +\\\\\n\nENTRA IN YOU +\n* manuali \n  + Assistenza Nissan\n  + Manutenzione e riparazione\n  + Accessori\n  + Garanzia\n  + Nissan More\n  + Sistemi in auto NissanConnect\n  + Campagne di richiamo\n  + Manuali per i proprietari\n  + Promessa Nissan\n  + Entra in You+\n  + Pagina di manutenzione\n  + Aggiornamenti OTA",
+      "sourceUrl": "https://www.nissan.it/servizi/manuali-per-il-proprietario-nissan/manuali/iom/juke/0f16/e1/2024/sensori-di-parcheggio-a-ultrasuoni-se-in-dotazione-1.shtml"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-16T21:02:49.608129+00:00",
+      "make": "Nissan",
+      "model": "Juke",
+      "year": 2016,
+      "engine": "1.2 DIG-T",
+      "sourceName": "Nissan Italia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "2024 Nissan Juke Hybrid Pressione Di Gonfiaggio Degli Pneumatici| Nissan UK",
+      "snippet": "* Passa ai contenuti principali\nPrenota la tua Nissan\n\nSHOWROOM VIRTUALE \n\nMy Builds   In Stock\n\nENTRA IN YOU +\n\nOpen Menu\n* TUTTI I VEICOLI\n* VEICOLI 100% ELETTRICI\n* VEICOLI HYBRID & E-POWER\n* VEICOLI TERMICI\n* MICROMOBILITÀ URBANA\n* manuali \nmanuali\n  + Assistenza Nissan\n  + Manutenzione e riparazione\n  + Accessori\n  + Garanzia\n  + Nissan More\n  + Sistemi in auto NissanConnect\n  + Campagne di richiamo\n  + Manuali per i proprietari\n  + Promessa Nissan\n  + Entra in You+",
+      "sourceUrl": "https://www.nissan.it/servizi/manuali-per-il-proprietario-nissan/manuali/iom/jukehybrid/hf16/e1/2024/pressione-di-gonfiaggio-degli-pneumatici-1.shtml"
     }
   ],
   "latestUpdate": {
-    "id": "2026-12-16T08:32:40.660980+00:00",
-    "updatedAt": "2026-12-16T08:32:40.660980+00:00",
-    "addedCount": 2,
-    "summary": "Trovate 2 nuove fonti ufficiali per Jeep Renegade, Kia Sportage, in verifica.",
+    "id": "2026-12-16T21:02:49.608129+00:00",
+    "updatedAt": "2026-12-16T21:02:49.608129+00:00",
+    "addedCount": 5,
+    "summary": "Trovate 5 nuove fonti ufficiali per Land Rover Range Rover Evoque, Nissan Juke, in verifica.",
     "details": [
-      "Stellantis: FCA faz recall de Jeep® Renegade | Jeep® | Stellantis Media",
-      "Kia: Garanzia Kia di 7 anni | Kia Italia"
+      "NHTSA: Vehicle Detail Search - 2026 land rover Range Rover Evoque | NHTSA",
+      "NHTSA: https://static.nhtsa.gov/odi/tsbs/2022/MC-10211012-0001.pdf",
+      "Nissan Italia: 2024 Nissan Juke Pneumatici Per Tutte Le Stagioni| Nissan UK",
+      "Nissan Italia: 2024 Nissan Juke Sensori Di Parcheggio A Ultrasuoni (Se In Dotazione)| Nissan UK",
+      "Nissan Italia: 2024 Nissan Juke Hybrid Pressione Di Gonfiaggio Degli Pneumatici| Nissan UK"
     ],
     "sources": [
-      "https://www.media.stellantis.com/br-pt/jeep/press/fca-faz-recall-de-jeep-renegade-1581678892",
-      "https://www.kia.com/it/7-anni-di-garanzia"
+      "https://www.nhtsa.gov/vehicle/2026/land%20rover/Range%20Rover%20Evoque",
+      "https://static.nhtsa.gov/odi/tsbs/2022/MC-10211012-0001.pdf",
+      "https://www.nissan.it/servizi/manuali-per-il-proprietario-nissan/manuali/iom/juke/0f16/e1/2024/pneumatici-per-tutte-le-stagioni-1.shtml",
+      "https://www.nissan.it/servizi/manuali-per-il-proprietario-nissan/manuali/iom/juke/0f16/e1/2024/sensori-di-parcheggio-a-ultrasuoni-se-in-dotazione-1.shtml",
+      "https://www.nissan.it/servizi/manuali-per-il-proprietario-nissan/manuali/iom/jukehybrid/hf16/e1/2024/pressione-di-gonfiaggio-degli-pneumatici-1.shtml"
     ],
     "vehicles": [
       {
-        "make": "Jeep",
-        "model": "Renegade"
+        "make": "Land Rover",
+        "model": "Range Rover Evoque"
       },
       {
-        "make": "Kia",
-        "model": "Sportage"
+        "make": "Nissan",
+        "model": "Juke"
       }
     ]
   }
