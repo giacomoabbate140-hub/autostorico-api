@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T21:02:49.608129+00:00",
-  "cursor": 19,
+  "updatedAt": "2026-12-17T05:50:39.724334+00:00",
+  "cursor": 22,
   "candidates": [
     {
       "status": "approved",
@@ -6395,35 +6395,235 @@
       "title": "2024 Nissan Juke Hybrid Pressione Di Gonfiaggio Degli Pneumatici| Nissan UK",
       "snippet": "* Passa ai contenuti principali\nPrenota la tua Nissan\n\nSHOWROOM VIRTUALE \n\nMy Builds   In Stock\n\nENTRA IN YOU +\n\nOpen Menu\n* TUTTI I VEICOLI\n* VEICOLI 100% ELETTRICI\n* VEICOLI HYBRID & E-POWER\n* VEICOLI TERMICI\n* MICROMOBILITÀ URBANA\n* manuali \nmanuali\n  + Assistenza Nissan\n  + Manutenzione e riparazione\n  + Accessori\n  + Garanzia\n  + Nissan More\n  + Sistemi in auto NissanConnect\n  + Campagne di richiamo\n  + Manuali per i proprietari\n  + Promessa Nissan\n  + Entra in You+",
       "sourceUrl": "https://www.nissan.it/servizi/manuali-per-il-proprietario-nissan/manuali/iom/jukehybrid/hf16/e1/2024/pressione-di-gonfiaggio-degli-pneumatici-1.shtml"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-17T05:50:39.724334+00:00",
+      "make": "Nissan",
+      "model": "Qashqai",
+      "year": 2020,
+      "engine": "1.3 DIG-T",
+      "sourceName": "Forum Quattroruote",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Qashqai - Guasto sistema e-POWER | Page 2 | Il Forum di Quattroruote",
+      "snippet": "Da quanto pare emerso (ovviamente senza una conferma ufficiale Nissan), è che <strong>si tratti di un batch difettoso dello specifico componente</strong>. Da quanto pare emerso (ovviamente senza una conferma ufficiale Nissan), è che si tratti di un batch difettoso dello specifico componente. Non tutti e non tutto il motore. È una cosa molto frustrante per l'acquirente (anche se per fortuna saputo di dover tenere l'auto in officina mi hanno subito dato una sostitutiva), ma non è uno di quegli scandali che scuotono il mondo dell'automobile. Vista con distacco è un richiamo minore, come se ne vedono abbastanza spesso in altri marchi. Poi per carità, se ancora andrà male vorrà dire che alla prossima il logo sul muso non sarà Nissan, ma altro. Non ho mai acquistato lo stesso marchio per due auto di fila, né è tradizione nella mia famiglia. L'auto in Italia è una religione ma grazie al Cielo abbiamo libertà di culto. Per rispondere devi eseguire la login o registrarti. ... Vulneratibilità RX450H 4 gen tramite Can Bus richio furto in 90 secondi. il conto sostenuto da Nissan è pari a 14.782€, per il generatore elettrico e poco più. Praticamente quel solo pezzo installato costa un terzo dell'intera auto, e per allestimenti inferiori la proporzione aumenta.",
+      "sourceUrl": "https://forum.quattroruote.it/threads/qashqai-guasto-sistema-e-power.144968/page-2"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-17T05:50:39.724334+00:00",
+      "make": "Nissan",
+      "model": "Qashqai",
+      "year": 2020,
+      "engine": "1.3 DIG-T",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Nissan Qashqai 1.3 DIG-T Zama (10/20 - 06/21): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Technische Daten des Nissan Qashqai 1.3 DIG-T Zama (10/20 - 06/21)\n## Allgemein\n| Kategorie | Herstellerangabe |\n|---|---|\n| Marke | Nissan |\n| Modell | Qashqai 1.3 DIG-T |\n| Typ | Zama |\n| Baureihe | Qashqai (J11) (07/17 - 06/21) |\n| Herstellerinterne Baureihenbezeichnung | J11 |\n| Modellstart | 10/20 |\n| Modellende | 06/21 |\n| Baureihenstart | 07/17 |\n| Baureihenende | 06/21 |\n| HSN/TSN Schlüsselnummern | 1329/ALO |\n| KFZ-Steuer ohne Befreiung/Jahr (kann durch WLTP abweichen) | 105 Euro |\n| CO2-Effizienzklasse | C |\n| Grundpreis | 29575 Euro | [...] \n## Karosserie und Fahrwerk\n| Kategorie | Herstellerangabe |\n|---|---|\n| Karosserie | SUV |\n| Türanzahl | 5 |\n| Fahrzeugklasse | Untere Mittelklasse (z.B. Golf) |\n| Sitzanzahl | 5 |\n| Federung vorne | Schraube |\n| Federung hinten | Schraube |\n| Servolenkung | Serie |\n| Bremse vorne | Scheibe |\n| Bremse hinten | Scheibe |\n| Reifengröße | 215/55R18 |\n| Reifendruckkontrolle | Serie |\n| Reifendruckkontrolle - Bezeichnung | direkte Messung (Sensor) | [...] \n## Preise und Ausstattung\n| Kategorie | Herstellerangabe |\n|---|---|\n| Grundpreis | 29575 Euro |\n| Klassenübliche Ausstattung nach ADAC-Vorgabe | 600 Euro |\n| Klimaanlage | Serie |\n| Zentralverriegelung | Serie |\n| Fensterheber elektr. vorne | Serie |\n| Fensterheber elektr. hinten | Serie |\n| Einparkhilfe | Serie |\n| Einparkhilfe - Bezeichnung | vo.+hi. mit Rückfahrkamera |\n| Berganfahrassistent | Serie |\n| Radio | Serie |",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/qashqai/j11-facelift/316458"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-17T05:50:39.724334+00:00",
+      "make": "Nissan",
+      "model": "Qashqai",
+      "year": 2020,
+      "engine": "1.3 DIG-T",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Nissan Qashqai 1.3 DIG-T Shiro (10/20 - 06/21): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Testergebnisse von ähnlichen Autos\nKarosserie gesamt\n\n#### Karosserie\n\n2,7\n\n#### Karosserie\n\n2,7\n\nVerarbeitung\n\n#### Verarbeitung\n\n2,9\n\n#### Verarbeitung\n\n2,9\n\nAlltagstauglichkeit\n\n#### Alltagstauglichkeit\n\n3,0\n\n#### Alltagstauglichkeit\n\n3,1\n\nLicht und Sicht\n\n#### Licht und Sicht\n\n2,6\n\n#### Licht und Sicht\n\n2,8\n\nEin-/Ausstieg\n\n#### Ein-/Ausstieg\n\n2,3\n\n#### Ein-/Ausstieg\n\n2,3\n\nKofferraum-Volumen\n\n#### Kofferraum-Volumen\n\n3,0\n\n#### Kofferraum-Volumen\n\n2,5\n\nKofferraum-Nutzbarkeit\n\n#### Kofferraum-Nutzbarkeit\n\n2,6 [...] \n\n#### Kofferraum-Nutzbarkeit\n\n2,6\n\nKofferraum-Variabilität\n\n#### Kofferraum-Variabilität\n\n2,9\n\n#### Kofferraum-Variabilität\n\n2,9\n\nInnenraum gesamt\n\n#### Innenraum\n\n2,3\n\n#### Innenraum\n\n2,3\n\nBedienung\n\n#### Bedienung\n\n1,9\n\n#### Bedienung\n\n1,9\n\nMultimedia\n\n#### Multimedia\n\n2,8\n\n#### Multimedia\n\n2,5\n\nRaumangebot vorn\n\n#### Raumangebot vorn\n\n2,3\n\n#### Raumangebot vorn\n\n2,3\n\nRaumangebot hinten\n\n#### Raumangebot hinten\n\n2,4\n\n#### Raumangebot hinten\n\n2,4\n\nInnenraum-Variabilität [...] Laufkultur\n\n#### Laufkultur\n\n2,8\n\n#### Laufkultur\n\n2,4\n\nGetriebe\n\n#### Getriebe\n\n2,0\n\n#### Getriebe\n\n2,2\n\nFahreigenschaften gesamt\n\n#### Fahreigenschaften\n\n2,6\n\n#### Fahreigenschaften\n\n2,3\n\nFahrstabilität\n\n#### Fahrstabilität\n\n2,4\n\n#### Fahrstabilität\n\n2,5\n\nLenkung\n\n#### Lenkung\n\n2,6\n\n#### Lenkung\n\n2,6\n\nBremse\n\n#### Bremse\n\n2,8\n\n#### Bremse\n\n1,8\n\nSicherheit gesamt\n\n#### Sicherheit\n\n2,5\n\n#### Sicherheit\n\n2,5\n\nAktive Sicherheit\n\n#### Aktive Sicherheit\n\n2,0\n\n#### Aktive Sicherheit\n\n1,9",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/qashqai/j11-facelift/316457"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-17T05:50:39.724334+00:00",
+      "make": "Nissan",
+      "model": "Qashqai",
+      "year": 2020,
+      "engine": "1.3 DIG-T",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Nissan Qashqai 1.3 DIG-T Zama DCT (10/20 - 06/21): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Technische Daten des Nissan Qashqai 1.3 DIG-T Zama DCT (10/20 - 06/21)\n## Allgemein\n| Kategorie | Herstellerangabe |\n|---|---|\n| Marke | Nissan |\n| Modell | Qashqai 1.3 DIG-T |\n| Typ | Zama DCT |\n| Baureihe | Qashqai (J11) (07/17 - 06/21) |\n| Herstellerinterne Baureihenbezeichnung | J11 |\n| Modellstart | 10/20 |\n| Modellende | 06/21 |\n| Baureihenstart | 07/17 |\n| Baureihenende | 06/21 |\n| HSN/TSN Schlüsselnummern | 1329/AML |\n| KFZ-Steuer ohne Befreiung/Jahr (kann durch WLTP abweichen) | 94 Euro |\n| CO2-Effizienzklasse | B |\n| Grundpreis | 33525 Euro | [...] \n## Preise und Ausstattung\n| Kategorie | Herstellerangabe |\n|---|---|\n| Grundpreis | 33525 Euro |\n| Klassenübliche Ausstattung nach ADAC-Vorgabe | 600 Euro |\n| Klimaanlage | Serie |\n| Zentralverriegelung | Serie |\n| Fensterheber elektr. vorne | Serie |\n| Fensterheber elektr. hinten | Serie |\n| Einparkhilfe | Serie |\n| Einparkhilfe - Bezeichnung | vo.+hi. mit Rückfahrkamera |\n| Berganfahrassistent | Serie |\n| Radio | Serie | [...] \n# Testergebnisse von ähnlichen Autos\nPassive Sicherheit\n\n#### Passive Sicherheit\n\n2,7\n\n#### Passive Sicherheit\n\n2,7\n\nKindersicherheit\n\n#### Kindersicherheit\n\n3,0\n\n#### Kindersicherheit\n\n3,0\n\nSicherheit ungeschützte Personen\n\n#### Sicherheit ungeschützte Personen\n\n3,1",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/qashqai/j11-facelift/316461"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-17T05:50:39.724334+00:00",
+      "make": "Nissan",
+      "model": "Qashqai",
+      "year": 2020,
+      "engine": "1.3 DIG-T",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Nissan Qashqai 1.3 DIG-T Akari DCT (10/20 - 06/21): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Technische Daten des Nissan Qashqai 1.3 DIG-T Akari DCT (10/20 - 06/21)\n## Allgemein\n| Kategorie | Herstellerangabe |\n|---|---|\n| Marke | Nissan |\n| Modell | Qashqai 1.3 DIG-T |\n| Typ | Akari DCT |\n| Baureihe | Qashqai (J11) (07/17 - 06/21) |\n| Herstellerinterne Baureihenbezeichnung | J11 |\n| Modellstart | 10/20 |\n| Modellende | 06/21 |\n| Baureihenstart | 07/17 |\n| Baureihenende | 06/21 |\n| HSN/TSN Schlüsselnummern | 1329/AML |\n| KFZ-Steuer ohne Befreiung/Jahr (kann durch WLTP abweichen) | 94 Euro |\n| CO2-Effizienzklasse | B |\n| Grundpreis | 36220 Euro | [...] \n## Messwerte Hersteller\n| Kategorie | Herstellerangabe |\n|---|---|\n| Beschleunigung 0-100km/h | 9,9 s |\n| Höchstgeschwindigkeit | 197 km/h |\n| Fahrgeräusch | 69 dB |\n| Verbrauch Innerorts (NEFZ) | 6,4 l/100 km |\n| Verbrauch Außerorts (NEFZ) | 5,0 l/100 km |\n| Verbrauch Gesamt (NEFZ) | 5,5 l/100 km |\n| CO2-Wert (NEFZ) | 127 g/km |\n| Tankgröße | 55,0 l | [...] \n## Preise und Ausstattung\n| Kategorie | Herstellerangabe |\n|---|---|\n| Grundpreis | 36220 Euro |\n| Klassenübliche Ausstattung nach ADAC-Vorgabe | 600 Euro |\n| Klimaanlage | Serie |\n| Zentralverriegelung | Serie |\n| Fensterheber elektr. vorne | Serie |\n| Fensterheber elektr. hinten | Serie |\n| Einparkhilfe | Serie |\n| Einparkhilfe - Bezeichnung | vo.+hi. mit Rückfahrkamera |\n| Berganfahrassistent | Serie |\n| Radio | Serie |",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/qashqai/j11-facelift/316462"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-17T05:50:39.724334+00:00",
+      "make": "Nissan",
+      "model": "Qashqai",
+      "year": 2020,
+      "engine": "1.3 DIG-T",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "ADAC Gebrauchtwageninfos Nissan Qashqai (2014-2021) Benziner | ADAC",
+      "snippet": "# Talent mit Schwächen\n## Empfehlung\nDer modernere 1.3 DIG-T bietet eine gute Laufkultur und ist ebenfalls kräftig. Der Verbrauch liegt auf dem Niveau des 1.6 DIG-T. Den starken 1.3 DIG-T mit 160 PS gibt es auch mit einer passabel funktionierenden Doppelkupplungsautomatik (DCT). Bereits die Basisausstattung Visia hat die wichtigsten Dinge, wie elektrische Fensterheber und eine Klimaanlage serienmäßig an Bord. Die nächsthöhere Linie Acenta bietet alles wirklich Notwendige serienmäßig, außer einer Navigationsfunktion. [...] \n## Modellgeschichte NissanQashqai\nneue zusätzliche Motorvariante: 1.6 DIG-T (120 kW/163 PS), erfüllt Schadstoffklasse Euro 6b\n\nalle Motoren erfüllen Schadstoffklasse Euro 6b\n\nModellpflege und Facelift\n\nneue Motoren: 1.3 DIG-T (103 kW/140 PS), 1.3 DIG-T (117 kW/160 PS), 1.5 dCi (85 kW/115 PS) und 1.7 dCi (110 kW/150 PS), alle Motoren erfüllen Schadstoffklasse Euro 6d-TEMP (WLTP)\n\nalle Motoren erfüllen Schadstoffklasse Euro 6d-TEMP-EVAP-ISC (WLTP)\n\nEinstellung der Produktion; Nachfolgemodell ab 06/2021 [...] \n# Technische Daten\nBreite ohne Außenspiegel\n\n#### Breite ohne Außenspiegel\n\n1806 mm\n\nHöhe\n\n#### Höhe\n\n1590 mm\n\nKofferraumvolumen\n\n#### Kofferraumvolumen\n\n430 l\n\nDachlast\n\n#### Dachlast\n\n75 kg\n\n## Technische Daten der Motorvarianten\n\n1.2 DIG-T\n\n1.2 DIG-T Xtronic\n\n1.3 DIG-T\n\n1.3 DIG-T\n\n1.3 DIG-T DCT\n\n1.6 DIG-T\n\nTyp1.2 DIG-T1.2 DIG-T Xtronic1.3 DIG-T1.3 DIG-T1.3 DIG-T DCT1.6 DIG-T\n\nAufbau/Türen\n\n#### Aufbau/Türen\n\nSUV/5\n\n#### Aufbau/Türen\n\nSUV/5\n\n#### Aufbau/Türen\n\nSUV/5\n\n#### Aufbau/Türen\n\nSUV/5",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/auto-kaufen-verkaufen/gebrauchtwagenkauf/gebrauchtwageninfos/nissan-qashqai-383"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-17T05:50:39.724334+00:00",
+      "make": "Nissan",
+      "model": "Qashqai",
+      "year": 2020,
+      "engine": "1.3 DIG-T",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Nissan Qashqai J11 (1. Facelift): Technische Daten, Preise | ADAC",
+      "snippet": "Nissan Qashqai 1.3 DIG-T N-CONNECTA (08/19 - 10/20)\n\nNissan Qashqai 1.3 DIG-T Zama (10/20 - 06/21)\n\nNissan Qashqai 1.3 DIG-T N-TEC (01/20 - 10/20)\n\nNissan Qashqai 1.3 DIG-T Tekna (10/18 - 08/19)\n\nNissan Qashqai 1.3 DIG-T Tekna (08/19 - 09/20)\n\nNissan Qashqai 1.3 DIG-T N-MOTION (01/19 - 06/19)\n\nNissan Qashqai 1.3 DIG-T Akari (10/20 - 06/21)\n\nNissan Qashqai 1.3 DIG-T Tekna+ (10/18 - 08/19)\n\nNissan Qashqai 1.3 DIG-T Tekna+ (08/19 - 09/20)\n\nNissan Qashqai 1.3 DIG-T Shiro DCT (10/20 - 06/21) [...] Nissan Qashqai 1.3 DIG-T Zama DCT (10/20 - 06/21)\n\nNissan Qashqai 1.3 DIG-T Akari DCT (10/20 - 06/21)\n\nNissan Qashqai 1.3 DIG-T Acenta (10/18 - 08/19)\n\nNissan Qashqai 1.3 DIG-T Acenta (08/19 - 09/20)\n\nNissan Qashqai 1.3 DIG-T Acenta DCT (01/19 - 08/19)\n\nNissan Qashqai 1.3 DIG-T Acenta DCT (08/19 - 10/20)\n\nNissan Qashqai 1.3 DIG-T N-WAY (05/19 - 08/19)\n\nNissan Qashqai 1.3 DIG-T N-WAY (08/19 - 10/20)\n\nNissan Qashqai 1.3 DIG-T N-WAY DCT (05/19 - 08/19) [...] Nissan Qashqai 1.3 DIG-T N-WAY DCT (08/19 - 10/20)\n\nNissan Qashqai 1.3 DIG-T N-CONNECTA DCT (01/19 - 08/19)\n\nNissan Qashqai 1.3 DIG-T N-CONNECTA DCT (08/19 - 10/20)\n\nNissan Qashqai 1.3 DIG-T N-TEC (01/20 - 09/20)\n\nNissan Qashqai 1.3 DIG-T N-TEC DCT (01/20 - 10/20)\n\nNissan Qashqai 1.3 DIG-T Tekna (10/18 - 08/19)\n\nNissan Qashqai 1.3 DIG-T Tekna (08/19 - 09/20)\n\nNissan Qashqai 1.3 DIG-T Tekna DCT (01/19 - 08/19)\n\nNissan Qashqai 1.3 DIG-T Tekna DCT (08/19 - 09/20)",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/qashqai/j11-facelift"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-17T05:50:39.724334+00:00",
+      "make": "Nissan",
+      "model": "Qashqai",
+      "year": 2020,
+      "engine": "1.3 DIG-T",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Nissan Qashqai 1.3 DIG-T Visia (10/18 - 08/19): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Technische Daten des Nissan Qashqai 1.3 DIG-T Visia (10/18 - 08/19)\n## Allgemein\n| Kategorie | Herstellerangabe |\n|---|---|\n| Marke | Nissan |\n| Modell | Qashqai 1.3 DIG-T |\n| Typ | Visia |\n| Baureihe | Qashqai (J11) (07/17 - 06/21) |\n| Herstellerinterne Baureihenbezeichnung | J11 |\n| Modellstart | 10/18 |\n| Modellende | 08/19 |\n| Baureihenstart | 07/17 |\n| Baureihenende | 06/21 |\n| HSN/TSN Schlüsselnummern | 1329/ALO |\n| KFZ-Steuer ohne Befreiung/Jahr (kann durch WLTP abweichen) | 80 Euro |\n| CO2-Effizienzklasse | B |\n| Grundpreis | 21790 Euro | [...] \n# Testergebnisse von ähnlichen Autos\nPassive Sicherheit\n\n#### Passive Sicherheit\n\n2,7\n\n#### Passive Sicherheit\n\n2,7\n\nKindersicherheit\n\n#### Kindersicherheit\n\n3,0\n\n#### Kindersicherheit\n\n3,0\n\nSicherheit ungeschützte Personen\n\n#### Sicherheit ungeschützte Personen\n\n3,1\n\n#### Sicherheit ungeschützte Personen\n\n3,1\n\nUmwelt gesamt\n\n#### Umwelt\n\n4,7\n\n#### Umwelt\n\n2,6\n\nVerbrauch/CO2\n\n#### Verbrauch/CO2\n\n3,8\n\n#### Verbrauch/CO2\n\n4,1\n\nSchadstoffe\n\n#### Schadstoffe\n\n5,5\n\n#### Schadstoffe\n\n1,1\n\nsehr gut\n\n0,6 - 1,5\n\ngut\n\n1,6 - 2,5 [...] \n\nbefriedigend\n\n2,6 - 3,5\n\nausreichend\n\n3,6 - 4,5\n\nmangelhaft\n\n4,6 - 5,5\n\n## Laufende Kosten\n\n#### Individuelle Berechnung\n\nBerechnung\n\nFahrzeugpreis\n\n23.239 €\n\n467 €\n\n/ Monat\n\n37,4 ct\n\n/ km\n\nWertverlust\n\n49 €\n\nBetriebskosten\n\n162",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/qashqai/j11-facelift/295646"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-17T05:50:39.724334+00:00",
+      "make": "Nissan",
+      "model": "Qashqai",
+      "year": 2020,
+      "engine": "1.3 DIG-T",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Nissan Qashqai 1.3 DIG-T N-CONNECTA DCT (01/19 - 08/19): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Testergebnis\n## Schwächen\n- erhöhter Verbrauch\n- kein Abbiegelicht erhältlich\n- kein Allradantrieb für Benziner [...] \n# Fazit zum Nissan Qashqai 1.3 DIG-T N-CONNECTA DCT (01/19 - 08/19)\nAn den bekannten Qashqai-Qualitäten hat sich nichts geändert. Das Platzangebot für Passagiere und Gepäck ist gut, die Sicherheits- und Komfortausstattung umfangreich. Leider ist für den Qashqai auch nach dem Facelift kein Abbiegelicht erhältlich und wer einen für ein SUV standesgemäßen Allradantrieb haben möchte, muss statt zum Benziner zum ebenfalls neuen 1,7-Liter-Diesel greifen. [...] \n# Technische Daten des Nissan Qashqai 1.3 DIG-T N-CONNECTA DCT (01/19 - 08/19)\n## Allgemein\n| Kategorie | Herstellerangabe |\n|---|---|\n| Marke | Nissan |\n| Modell | Qashqai 1.3 DIG-T |\n| Typ | N-CONNECTA DCT |\n| Baureihe | Qashqai (J11) (07/17 - 06/21) |\n| Herstellerinterne Baureihenbezeichnung | J11 |\n| Modellstart | 01/19 |\n| Modellende | 08/19 |\n| Baureihenstart | 07/17 |\n| Baureihenende | 06/21 |\n| HSN/TSN Schlüsselnummern | 1329/ALP |\n| KFZ-Steuer ohne Befreiung/Jahr (kann durch WLTP abweichen) | 100 Euro |\n| CO2-Effizienzklasse | C |\n| Grundpreis | 32060 Euro |",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/qashqai/j11-facelift/297199"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-17T05:50:39.724334+00:00",
+      "make": "Opel",
+      "model": "Corsa",
+      "year": 2019,
+      "engine": "1.2 benzina",
+      "sourceName": "Forum Quattroruote",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Campagna richiamo KUU | Il Forum di Quattroruote",
+      "snippet": "E&#x27; appena comparsa nell&#x27;app MyOpel la <strong>campagna di richiamo KUU per il 1.2 a catena</strong>. Il mio è senza ibrido. Anch'io ho dovuto portare la mia corsa in officina, ma i richiami per l'ibrido erano due perni tubo benzina sul rail e perni puleggia albero motore, tutto risolto in due ore. acquisto aiuto alfa romeo assicurazione audi auto auto nuova auto usata autoradio batteria benzina bmw cambio cambio automatico clio consigli consiglio consiglio acquisto auto consumi diesel fiat fiesta ford frizione garanzia golf gpl grande punto hybrid mercedes metano motogp motore nissan olio opel panda pneumatici polo problema punto renault seat subaru suv suzuki toyota usato volkswagen yaris Buonasera, Combo del 2019 con 90mila km con il 1.5d 130cv di origine Psa, fatto oggi il richiamo, mi hanno liquidato cambiando l'olio motore e aggiornando il software centralina ( dicono?! Clicca per allargare... Sul portale MyOpel scrivono a proposito del richiamo:",
+      "sourceUrl": "https://forum.quattroruote.it/threads/campagna-richiamo-kuu.150071/"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-17T05:50:39.724334+00:00",
+      "make": "Opel",
+      "model": "Corsa",
+      "year": 2019,
+      "engine": "1.2 benzina",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "ADAC Gebrauchtwageninfos Opel Corsa E (2014-2019) Benziner | ADAC",
+      "snippet": "# Kleinwagen-Bestseller\n## Empfehlung\nDie Basisversion mit dem 1,2 l-Saugbenziner mit 70 PS ist nur für Wenigfahrer, die hauptsächlich in der Stadt unterwegs sind, eine Empfehlung. Deutlich flotter bei nur geringem Mehrverbrauch ist der Saugbenziner mit 1,4 l Hubraum und 90 PS. Der 1.4 LPG (Autogas) ist für Vielfahrer eine Empfehlung, da die Betriebskosten deutlich niedriger ausfallen, der Einkauf aber teurer ist. [...] Der seltene Corsa OPC mit 207 PS ist nur für Liebhaber eine gute Wahl. Modelle mit dem Easytronic getauften, automatisierten Schaltgetriebe nerven mit langen Schaltzeiten, ruckartigem Anfahren und erhöhtem Verbrauch.\n\nGebrauchtwageninfos im Detail\n\nPDF · 373,04 kB\n\nPDF ansehen\n\n### Modellgeschichte OpelCorsa\n\nStand 26.03.2026 [...] Modelleinführung der fünften Generation mit acht Motorvarianten: 1.2 (51 kW/70 PS), 1.4 (66 kW/90 PS), 1.4 ecoFlex (66 kW/90 PS), 1.0 DI Turbo (66 kW/90 PS), 1.4 Turbo ecoFlex (74 kW/100 PS), 1.0 DI Turbo (85 kW/115 PS), 1.3 CDTI ecoFlex (55 kW/75 PS) und 1.3 CDTI ecoFlex (70 kW/95 PS); alle Motoren erfüllen Schadstoffklasse Euro 6b; Xenon-Scheinwerfer, Spurwechsel- und Spurhalteassistent, Kollisionswarnung sowie Verkehrszeichenerkennung optional erhältlich",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/auto-kaufen-verkaufen/gebrauchtwagenkauf/gebrauchtwageninfos/opel-corsa-355"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-17T05:50:39.724334+00:00",
+      "make": "Opel",
+      "model": "Corsa",
+      "year": 2019,
+      "engine": "1.2 benzina",
+      "sourceName": "Forum Quattroruote",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Tutti (o quasi) i difetti dell'Opel Corsa | Il Forum di Quattroruote",
+      "snippet": "OFFERTE AUTO NOLEGGIO LUNGO TERMINE\n\nHow to\n\nseguici con\n\nNEWS\n* Cronaca\n* .\nCuriosità\n* .\nEco news\n* .\nEventi\n* .\nIndustria e Finanza\n* .\nMercato\n* .\nNovità\n* .\nProve\n* .\nSport\n* .\nTecnologia\n* .\nViabilità\n\nseguici con\n\nLISTINO\n* .\nNuovo\n* .\nArchivio del Nuovo\n* .\nVCL\n* .\nArchivio VCL\n* .\nVIN\n\nseguici con\n\nUSATO\n* .\nInserisci Annuncio\n* .\nAuto usate\n* .\nRuoteclassiche\n* .\nVeicoli commerciali\n\nseguici con\n\nServizi\n* .\nQuotazioni\n* .\nReport Live Market\n* .\nReport Storico\n* .\nProve su Strada\n* . [...] \nVisualizza Profilo\n\nImpostazioni e Dati  Auto  Quotazioni  Abbonamenti  Esci\n\n%> Termini e Condizioni d'Uso  -  %> Privacy  -  %> Cookie\n* NEWS\n  + Cronaca\n  + Industria e finanza\n  + Tecnologia\n  + Mercato\n  + Eventi\n  + Viabilità\n  + Curiosità\n  + Eco news\n  + Sport [...] \n%> Termini e Condizioni d'Uso  -  %> Privacy  -  %> Cookie\n* UTILITÀ\n  + Assicurazioni\n  + Burocrazia\n  + Sicurezza\n  + Guide\n    - Assicurazioni\n    - Burocrazia\n    - Sicurezza\n    - AUTO USATE\n    - SCUOLA GUIDA\n    - ASSICURAZIONI\n    - FINANZIAMENTI\n    - PNEUMATICI\n    - [TASSE AUTOMOBILISTICHE](",
+      "sourceUrl": "https://forum.quattroruote.it/threads/tutti-o-quasi-i-difetti-dellopel-corsa.12441"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-17T05:50:39.724334+00:00",
+      "make": "Opel",
+      "model": "Corsa",
+      "year": 2019,
+      "engine": "1.2 benzina",
+      "sourceName": "Ministero delle infrastrutture e dei trasporti",
+      "sourceType": "official_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "https://www.mit.gov.it/sites/default/files/media/documentazione/2019-03/Bollettino%20semestrale%20di%20richiamo%20dei%20veicoli%20difettosi%20n.36.pdf",
+      "snippet": "7 OPEL CORSA C diesel Periodo di produzione: anni 2001-2002 Numero veicoli da richiamare: 17966 Difetto: possibile fessurazione dell’involucro della batteria. Inizio campagna di richiamo: febbraio 2002 Al 30 giugno 2003, risanati 13805 veicoli Al 30 giugno 2004, risanati 14.600 veicoli Al 31 dicembre 2004, risanati 14645 veicoli Al 30 giugno 2005, risanati 14658 veicoli Al 31 dicembre 2005, risanati 14659 veicoli Al 30 giugno 2007, risanati 14.698 veicoli Al 31 dicembre 2008, risanati 15.000 [...] veicoli Al 30 giugno 2009, risanati 15667 veicoli Al 31 dicembre 2012, risanati 15667 veicoli Al 30 giugno 2016, risanati 14671 veicoli Al 30 giugno 2018, risanati 14679 veicoli 8 OPEL CORSA C Periodo di produzione: 2002 Numero veicoli da richiamare: 3673 Difetto: dispositivo di blocco guida sedili anteriori difettoso Inizio campagna di richiamo: febbraio 2002 Al 30 giugno 2003, risanati 2367 veicoli Al 30 giugno 2016, risanati 2704 veicoli Al 30 giugno 2018, risanati 2711 [...] Difetto: crepe leva attivazione freno stazionamento Inizio campagna di richiamo: settembre 2006 Al 30 giugno 2007, risanati 71 veicoli Al 30 giugno 2016, risanati 143 veicoli Al 30 giugno 2018, risanati 163 veicoli 8 24 OPEL CORSA Periodo di produzione: anno 2007 Numero veicoli da richiamare: 31041 Difetto: possibile non corretta saldatura braccio trasversale anteriore Inizio campagna di richiamo: maggio 2007 Al 31 dicembre 2008, risanati 28.353 veicoli Al 31 dicembre 2009, risanati 28.571",
+      "sourceUrl": "https://www.mit.gov.it/sites/default/files/media/documentazione/2019-03/Bollettino%20semestrale%20di%20richiamo%20dei%20veicoli%20difettosi%20n.36.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-17T05:50:39.724334+00:00",
+      "make": "Opel",
+      "model": "Corsa",
+      "year": 2019,
+      "engine": "1.2 benzina",
+      "sourceName": "Opel Italia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Opel Corsa bonus",
+      "snippet": "Diesel\n* + - Servizi e-payment\n    - Cerca riparatore autorizzato\n    - Appuntamento online\n    - Controllo di sicurezza\n    - Spazzole tergicristallo\n    - Pastiglie dei freni\n    - Cambio olio\n    - Controllo fari\n    - Revisione motore\n    - Batteria\n    - Controllo motore\n    - Manutenzione veicoli termici\n    - Manutenzione veicoli elettrici\n    - Piccole riparazioni veloci\n    - Campagne di richiamo\n    - Campagne di richiamo Chevrolet\n    - Manutenzione per i veicoli con più di 3 anni [...] \ndi finanziamento Scelta Opel su Corsa MY26A Edition 1.2 Benzina 100 cv, cambio manuale: Prezzo Listino (IVA e messa su strada incluse, IPT, kit sicurezza + contributo PFU e bollo su dichiarazione di conformità esclusi) 21.200 €. Prezzo Promo 14.550 € (oppure 13.550€ oltre oneri finanziari, solo con finanziamento Scelta Opel). Anticipo 3.005€ - Importo Totale del Credito 11.211€ L'offerta include il servizio Identicar 12 mesi di 271 €.",
+      "sourceUrl": "https://www.opel.it/landingpage/corsa-bonus.html?x-marketing-id=corsa-bonus_sito"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-17T05:50:39.724334+00:00",
+      "make": "Peugeot",
+      "model": "208",
+      "year": 2020,
+      "engine": "1.2 PureTech",
+      "sourceName": "Passione Peugeot Auto Club Italia",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Campagna di richiamo JZR su motore 1.2 PureTech Turbo - Pagina 20 - Passione Peugeot Auto Club Italia - FORUM",
+      "snippet": "<strong>Non avevo ricevuto alcuna lettera di richiamo</strong> però ho deciso di cambiarla lo stesso (anticipatamente) perchè non sono fidato e ho fatto bene. Peugeot 1.5 BlueHDi 130 cv eat8 2018 Cellulare Samsung A52 con Android 14. ... Cambiato la cinghia anche alla mia 208 dopo 57000km e quasi 5 anni. Non avevo ricevuto alcuna lettera di richiamo però ho deciso di cambiarla lo stesso (anticipatamente) perchè non sono fidato e ho fatto bene. Peugeottista D.O.C. ... Sfilacciatura = cedimento delle tele Prevenire è meglio che curare. Fossi in te farei smontare la coppa Saluti · ==========>gianluigi<========= 407 SW 2.2 HDI Bi-turbo feline con superchiusura, caricatore di CD RT3 versione 6.63 ... Buongiorno a tutti, io ho una 308 SW del 2015 che ha subito il richiamo JZR. 2) non ritenete che avendola anticipata dovrebbe pagarla Peugeot? 3) visto che mi sembra di aver capito che il controllo che è stato fatto durante il richiamo JZR fosse proprio sulla tipologia (larghezza) di cinghia montata originalmente, ritenete che debba essere fatta presso officina autorizzata o (in caso non riuscissi a farmela pagare da Peugeot) possa farla fare anche dal mio meccanico non Peugeot? buon giorno io ho cambiato la cinghia a 35.500 km e sei anni e mezzo nonostante la mia auto avesse superato brillantemente il richiamo jzr. Costo in officina ufficiale peugeot aprile 2021 € 630,00. Sostituito cinghia distribuzione, cinghia servizi cinghia pompa acqua.",
+      "sourceUrl": "https://www.forumpassionepeugeot.it/viewtopic.php?t=119601&start=285"
     }
   ],
   "latestUpdate": {
-    "id": "2026-12-16T21:02:49.608129+00:00",
-    "updatedAt": "2026-12-16T21:02:49.608129+00:00",
-    "addedCount": 5,
-    "summary": "Trovate 5 nuove fonti ufficiali per Land Rover Range Rover Evoque, Nissan Juke, in verifica.",
+    "id": "2026-12-17T05:50:39.724334+00:00",
+    "updatedAt": "2026-12-17T05:50:39.724334+00:00",
+    "addedCount": 2,
+    "summary": "Trovate 2 nuove fonti ufficiali per Opel Corsa, in verifica.",
     "details": [
-      "NHTSA: Vehicle Detail Search - 2026 land rover Range Rover Evoque | NHTSA",
-      "NHTSA: https://static.nhtsa.gov/odi/tsbs/2022/MC-10211012-0001.pdf",
-      "Nissan Italia: 2024 Nissan Juke Pneumatici Per Tutte Le Stagioni| Nissan UK",
-      "Nissan Italia: 2024 Nissan Juke Sensori Di Parcheggio A Ultrasuoni (Se In Dotazione)| Nissan UK",
-      "Nissan Italia: 2024 Nissan Juke Hybrid Pressione Di Gonfiaggio Degli Pneumatici| Nissan UK"
+      "Ministero delle infrastrutture e dei trasporti: https://www.mit.gov.it/sites/default/files/media/documentazione/2019-03/Bollettino%20semestrale%20di%20richiamo%20dei%20veicoli%20difettosi%20n.36.pdf",
+      "Opel Italia: Opel Corsa bonus"
     ],
     "sources": [
-      "https://www.nhtsa.gov/vehicle/2026/land%20rover/Range%20Rover%20Evoque",
-      "https://static.nhtsa.gov/odi/tsbs/2022/MC-10211012-0001.pdf",
-      "https://www.nissan.it/servizi/manuali-per-il-proprietario-nissan/manuali/iom/juke/0f16/e1/2024/pneumatici-per-tutte-le-stagioni-1.shtml",
-      "https://www.nissan.it/servizi/manuali-per-il-proprietario-nissan/manuali/iom/juke/0f16/e1/2024/sensori-di-parcheggio-a-ultrasuoni-se-in-dotazione-1.shtml",
-      "https://www.nissan.it/servizi/manuali-per-il-proprietario-nissan/manuali/iom/jukehybrid/hf16/e1/2024/pressione-di-gonfiaggio-degli-pneumatici-1.shtml"
+      "https://www.mit.gov.it/sites/default/files/media/documentazione/2019-03/Bollettino%20semestrale%20di%20richiamo%20dei%20veicoli%20difettosi%20n.36.pdf",
+      "https://www.opel.it/landingpage/corsa-bonus.html?x-marketing-id=corsa-bonus_sito"
     ],
     "vehicles": [
       {
-        "make": "Land Rover",
-        "model": "Range Rover Evoque"
-      },
-      {
-        "make": "Nissan",
-        "model": "Juke"
+        "make": "Opel",
+        "model": "Corsa"
       }
     ]
   }
