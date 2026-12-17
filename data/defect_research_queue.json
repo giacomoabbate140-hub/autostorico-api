@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T05:50:39.724334+00:00",
-  "cursor": 22,
+  "updatedAt": "2026-12-17T13:01:13.149777+00:00",
+  "cursor": 25,
   "candidates": [
     {
       "status": "approved",
@@ -6605,6 +6605,90 @@
       "title": "Campagna di richiamo JZR su motore 1.2 PureTech Turbo - Pagina 20 - Passione Peugeot Auto Club Italia - FORUM",
       "snippet": "<strong>Non avevo ricevuto alcuna lettera di richiamo</strong> però ho deciso di cambiarla lo stesso (anticipatamente) perchè non sono fidato e ho fatto bene. Peugeot 1.5 BlueHDi 130 cv eat8 2018 Cellulare Samsung A52 con Android 14. ... Cambiato la cinghia anche alla mia 208 dopo 57000km e quasi 5 anni. Non avevo ricevuto alcuna lettera di richiamo però ho deciso di cambiarla lo stesso (anticipatamente) perchè non sono fidato e ho fatto bene. Peugeottista D.O.C. ... Sfilacciatura = cedimento delle tele Prevenire è meglio che curare. Fossi in te farei smontare la coppa Saluti · ==========>gianluigi<========= 407 SW 2.2 HDI Bi-turbo feline con superchiusura, caricatore di CD RT3 versione 6.63 ... Buongiorno a tutti, io ho una 308 SW del 2015 che ha subito il richiamo JZR. 2) non ritenete che avendola anticipata dovrebbe pagarla Peugeot? 3) visto che mi sembra di aver capito che il controllo che è stato fatto durante il richiamo JZR fosse proprio sulla tipologia (larghezza) di cinghia montata originalmente, ritenete che debba essere fatta presso officina autorizzata o (in caso non riuscissi a farmela pagare da Peugeot) possa farla fare anche dal mio meccanico non Peugeot? buon giorno io ho cambiato la cinghia a 35.500 km e sei anni e mezzo nonostante la mia auto avesse superato brillantemente il richiamo jzr. Costo in officina ufficiale peugeot aprile 2021 € 630,00. Sostituito cinghia distribuzione, cinghia servizi cinghia pompa acqua.",
       "sourceUrl": "https://www.forumpassionepeugeot.it/viewtopic.php?t=119601&start=285"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-17T13:01:13.149777+00:00",
+      "make": "Peugeot",
+      "model": "3008",
+      "year": 2019,
+      "engine": "1.5 BlueHDi",
+      "sourceName": "Passione Peugeot Auto Club Italia",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Campagna di richiamo MF6 Peugeot modelli vari. - Pagina 7 - Passione Peugeot Auto Club Italia - FORUM",
+      "snippet": "<strong>Peugeot 3008 Allure Pack - 1.5 blueHDi 130 EAT8</strong> - Grigio Platinium Citroen C3 1.2 Puretech &quot;Monna Lisa&quot; Precedenti: 3 x Nissan Qashqai - MB Classe A - Citroen Xsara Picasso - Fiat Bravo -… Peugeot 3008 Allure Pack - 1.5 blueHDi 130 EAT8 - Grigio Platinium Citroen C3 1.2 Puretech \"Monna Lisa\" Precedenti: 3 x Nissan Qashqai - MB Classe A - Citroen Xsara Picasso - Fiat Bravo - Ford Fiesta - Fiat Uno Altre avute in famiglia: Fiat 500 - Peugeot 206 Peugeot 308 II Serie 1.5 BlueHDI 130cv Gt Line 08/2020 Tessera Club Passione Peugeot N. 745 ... Lettera arrivata anche a me, quindi come dice Yurasik è un aggiornamento riguardo la gestione dell'AdBlue? Se è così è positivo, magari chi ha in questi giorni l'appuntamento chiede come ha fatto Yurasik per avere altre conferme riguardo ciò. ... Proprio adesso sto dando un occhio sul web e su car-recalls.eu specifica in maniera curata il richiamo in questione, e conferma appunto una risoluzione di un problema riguardo l'adblue. Vettura Precedente : Nuova Peugeot 508 SW 130 BlueHDI S&S EAT8 GT Pack Bianco Madreperla, Cerchi da 19\" Pollici, Interni in Alcantara, Portellone Posteriore Automatico e con Apertura Mani Occupate, Tetto Aprilbile e Tendina con Apertura Elettronicamente, Ruotino di Scorta, Ritirata il 24.01.2022 Nuova 508 SW 130 BlueHDi S&S EAT8 GT , Grigio Titanium, Cerchi Augusta Bicolore Diamantati Bruniti 19\", Interni in Alcantara, Portellone Posteriore Automatico e con Apertura Mani Occupate, Ruotino di Scorta, Ritirata il 17.09.2025 Peugeot 2008 Allure Pack 1.5 BlueHDI 110 cv.",
+      "sourceUrl": "https://www.forumpassionepeugeot.it/viewtopic.php?t=124074&start=90"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-17T13:01:13.149777+00:00",
+      "make": "Renault",
+      "model": "Captur",
+      "year": 2015,
+      "engine": "1.2 TCe",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "ADAC Gebrauchtwageninformation",
+      "snippet": "# Gebrauchtwageninfo\n## Renault Captur (2013-2019)\n|Mängel und Allgemein|<sub>Inde</sub>R ü c<sub>DACPan</sub>k ru f er A nenstatistik kommt der Renault Captur auf sehr gute Werte. Der TÜV bemängelt lediglich (SUV-typische) Probleme mit der Radaufhängung und selten mit der Funktion der Bremsen. Insgesamt schneidet der Capture deutlich besser als der Durchschnitt ab.||\n|---|---|---|\n| Bauteilfehler Rückrufe | 4/2015: Durch ungenau montierte Radhausverkleidungen an der Vorderachse können diese an den daneben verlaufenden Bremsschläuchen scheuern [...] \nund Montage der vorderen Radhausverkleidungen. Wenn es zum Scheuern gekommen ist, werden auch die Bremsschläuche getauscht. Start der Ak- tion war im März 2015. Die [...] \n|||betroffen)|||Zugkombination führen. Abhilfe: Die fehlenden Daten werden in der Zulassungsbescheinigung bei der nächsten erforderlichen Befassung durch eine Zulassungsstelle ergänzt. Dauer in der Werkstatt: kein Werkstattaufenthalt. Betroffene Fzg. in Deutschland: 944 (auch andere Modelle|\n|---|---|---|---|---|---|\n| 03/2017 |  | hältlich | TCe 120 (87 kW/118 PS) und ENERGY dCi 110 entfallen |  | leichte Modellpflege; Motoren unverändert; LED- Scheinwerfer und Spurwechselassistent optional",
+      "sourceUrl": "https://assets.adac.de/Autodatenbank/GWInfo/gw0231-renault-captur-2013-2019-bericht.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-17T13:01:13.149777+00:00",
+      "make": "Renault",
+      "model": "Captur",
+      "year": 2015,
+      "engine": "1.2 TCe",
+      "sourceName": "What Car? Reliability Survey",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Used Renault Captur 2020-present review review | What Car?",
+      "snippet": "# Used Renault Captur 2020-present review review\n## Used cars available now\n- September 2026: more powerful entry-level TCe 115 engine introduced, which we drove to update our review\n- June 2025: new E-Tech 160 engine available and adaptive cruise control with speed limiter now fitted as standard on hybrid versions of mid-range techno models and above\n- April 2024: second-gen Renault Captur gets substantial facelift, which includes a revamped interior and larger infotainment screen",
+      "sourceUrl": "https://www.whatcar.com/renault/captur/hatchback/used-review/n24277"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-17T13:01:13.149777+00:00",
+      "make": "Renault",
+      "model": "Clio",
+      "year": 2018,
+      "engine": "0.9 TCe",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "ADAC Gebrauchtwageninfos Renault Clio (2012-2020) | ADAC",
+      "snippet": "# Französischer Kleinwagen mit Charme\n## Empfehlung\nDer schwächste Diesel mit 75 PS reicht für den Alltag prinzipiell aus, viel souveräner sind aber die stärkeren Varianten mit 90 und 110 PS. Sparsam und langlebig sind alle Dieselmotoren.\n\nGebrauchtwageninfos im Detail\n\nPDF · 347,78 kB\n\nPDF ansehen\n\n### Modellgeschichte Renault Clio\n\nStand 08.09.2026 [...] Modelleinführung der vierten Generation des Renault Clio (nur Fünftürer) mit vier Motorvarianten: 1.2 16V (54 kW/74 PS), 0.9 ENERGY TCe 90 (66 kW/90 PS), 1.5 dCi 75 (55 kW/75 PS) und 1.5 ENERGY dCi 90 (66 kW/90 PS), alle Motoren erfüllen Schadstoffklasse Euro 5; ESP, Fahrer-, Beifahrer- und Seitenairbags inkl. Kopfschutz serienmäßig [...] \n# Technische Daten\n#### Breite mit Außenspiegel\n\n1945 mm\n\n#### Breite mit Außenspiegel\n\n1945 mm\n\nBreite ohne Außenspiegel\n\n#### Breite ohne Außenspiegel\n\n1732 mm\n\n#### Breite ohne Außenspiegel\n\n1732 mm\n\nHöhe\n\n#### Höhe\n\n1445 mm\n\n#### Höhe\n\n1448 mm\n\nKofferraumvolumen\n\n#### Kofferraumvolumen\n\n443 l\n\n#### Kofferraumvolumen\n\n300 l\n\nDachlast\n\n#### Dachlast\n\n80 kg\n\n#### Dachlast\n\n80 kg\n\n## Technische Daten der Motorvarianten\n\n1.2 16V 65\n\n1.2 16V 75\n\nTCe 90\n\nENERGY TCe 120\n\ndCi 75\n\ndCi 90\n\nENERGY dCi 110\n\nR.S.",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/auto-kaufen-verkaufen/gebrauchtwagenkauf/gebrauchtwageninfos/renault-clio-280"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-17T13:01:13.149777+00:00",
+      "make": "Renault",
+      "model": "Clio",
+      "year": 2018,
+      "engine": "0.9 TCe",
+      "sourceName": "What Car? Reliability Survey",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Used Renault Clio 2019-present review - reliability & common problems | What Car?",
+      "snippet": "# Used Renault Clio 2019-present reliability review\n## What should I look for in a used Renault Clio?\n### What are the most common problems with a used Renault Clio?\nPower steering failure: A small number of Clios made between 1 June and 31 November 2019 have an issue with the power steering system. A warning message may appear in the instrument cluster, and the driver may notice less assistance, too. If this happens to you or you're informed of this recall, it'll need to have the steering column replaced by your Renault dealer, but this won't cost you anything – all recalls are carried out free of charge. [...] Click here for more information. Contact your local Renault dealer if you believe your vehicle is involved in a recall.\n\n### Is a used Renault Clio reliable?\n\nThe Renault Clio finished in a disappointing 18th place out of 26 cars in the small car class in our latest 2025 What Car? Reliability Survey. It did so with a good overall score, though, of 93.7%. [...] \n## Used Renault Clio: owners' reliability data\nA significant number of respondents reported satisfaction with the car's general dependability, noting that the vehicle rarely required unscheduled repairs. However, there were notable grievances concerning electrical issues, particularly with the hybrid models, which often necessitated dealer intervention.",
+      "sourceUrl": "https://www.whatcar.com/renault/clio/hatchback/used-review/n22574/reliability"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-17T13:01:13.149777+00:00",
+      "make": "Renault",
+      "model": "Clio",
+      "year": 2018,
+      "engine": "0.9 TCe",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Renault Clio ENERGY TCe 90 Limited (06/16 - 05/18): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Allgemeine Daten zum Renault Clio ENERGY TCe 90 Limited (06/16 - 05/18)\n1 von 7\n\n## Testergebnis\n\nJuni 2018\n\nKarosserie\n\n3,2\n\nInnenraum\n\n3,0\n\nKomfort\n\n3,4\n\nAntrieb\n\n3,1\n\nFahreigenschaften\n\n3,0\n\nSicherheit\n\n3,6\n\nUmwelt\n\n2,3\n\nADAC Urteil Autotest\n\n3,1\n\nAutokosten\n\n1,2\n\nsehr gut\n\n0,6 - 1,5\n\ngut\n\n1,6 - 2,5\n\nbefriedigend\n\n2,6 - 3,5\n\nausreichend\n\n3,6 - 4,5\n\nmangelhaft\n\n4,6 - 5,5 [...] \n\n## Stärken\n- gutes Platzangebot vorn\n- bequemer Ein- und Ausstieg vorn\n- vergleichsweise gute Anhängelast für Kleinwagen (1,2 t)\n### Schwächen\n- hoher Geräuschpegel im Innenraum\n- kaum Assistenzsysteme verfügbar\n- teils zu spät regelndes ESP [...] \n# Fazit zum Renault Clio ENERGY TCe 90 Limited (06/16 - 05/18)\nDagegen sieht es bei den Assistenzsystemen mager aus - während die Konkurrenz schon Systeme aus der Oberklasse auffährt, gibt es beim Clio außer Tempomat und Limiter praktisch nichts. Hier sollte Renault bald nachbessern. Der kleine Benziner im Testwagen hat nur 0,9 Liter Hubraum, mobilisiert dank Turboaufladung aber 90 PS und 140 Nm Drehmoment - das macht den Kleinwagen ausreichend kräftig. Seine Laufkultur geht in Ordnung, ist für einen Dreizylinder gar nicht schlecht.",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/iv-facelift/258057"
     }
   ],
   "latestUpdate": {
