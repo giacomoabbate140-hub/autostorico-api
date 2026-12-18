@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T22:03:51.399507+00:00",
-  "cursor": 28,
+  "updatedAt": "2026-12-18T05:21:13.609658+00:00",
+  "cursor": 2,
   "candidates": [
     {
       "status": "approved",
@@ -6955,6 +6955,34 @@
       "title": "VW Golf",
       "snippet": "# VW Golf\nRealitätscheck mit drei Tests: Benziner, Diesel und Plug-in-Hybrid. So gut ist der VW Golf 8.Mehr\n\nDer gute alte VW Golf: Wie zeitgemäß ist er noch?\n\nSeitenansicht und Front des VW Golf nach Facelift und die Vorgängermodelle\n\nKorrosion gefährdet das Lenkgetriebe. Jetzt sind auch Modelle von Škoda betroffen.Mehr\n\nGefahr bei VW, Seat, Škoda und Audi: Millionen Autos müssen in die Werkstatt\n\nVW Cockpit",
       "sourceUrl": "https://www.adac.de/tags/vw-golf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-18T05:21:13.609658+00:00",
+      "make": "Volkswagen",
+      "model": "T-Roc",
+      "year": 2020,
+      "engine": "1.0 TSI",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Rückruf VW T-Roc: Ausfall der Lenkung möglich",
+      "snippet": "# Rückruf VW T-Roc: Ausfall der Lenkung\nVon Regina Ammel\n\nEin T-Roc fährt auf einer Straße\n\nVW beordert einige seiner T-Roc-Modelle in die Werkstatt. Grund für den Rückruf ist ein Problem an der Lenkung. Die Autos dürfen aus Sicherheitsgründen nicht mehr bewegt werden. Was Betroffene jetzt wissen müssen.\n- Über 1400 Fahrzeuge in Deutschland zurückgerufen\n- Ausfall der Lenkung möglich\n- Betroffene Halterinnen und Halter werden von VW informiert [...] \nBesitzerinnen und Besitzer eines T-Rocs könnten in den nächsten Tagen Post erhalten. Der Wolfsburger Autohersteller Volkswagen hat in Zusammenarbeit mit dem Kraftfahrt-Bundesamt (KBA) eine Rückrufaktion wegen möglicher Probleme beim Lenken bis hin zum Kontrollverlust gestartet. Konkret geht es in Deutschland um rund 1404 Fahrzeuge aus dem Produktionszeitraum 6. September 2025 bis 5. Februar 2026, weltweit sind es über 4000. [...] \n## VW: Problem bei Lenkung kann behoben werden\nDie KBA-Referenznummer dieses Rückrufs lautet 16132R. Der Rückrufcode des Herstellers ist 48AX.\n\nRückrufe scheinen mittlerweile fast alltäglich. Keine Woche, in der man nicht davon hört, dass ein Hersteller Modelle seiner Fahrzeugflotte in die Werkstatt beordert. Hier erfahren Sie, warum das so ist.",
+      "sourceUrl": "https://www.adac.de/news/auto-rueckruf-vw-t-roc"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-18T05:21:13.609658+00:00",
+      "make": "Volkswagen",
+      "model": "T-Roc",
+      "year": 2020,
+      "engine": "1.0 TSI",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "ADAC Gebrauchtwageninformation",
+      "snippet": "# Gebrauchtwageninfo\n## VW T-Roc (2017-2025)\nAuf‐ grund ordentlicher Sitze mit passendem Seitenhalt sind auch längere Etappen mit dem VW drin. Hervorzuheben ist das gute Abschneiden beim TÜV und in der ADAC Pannenstatistik. Hier wie da kommt der im portugiesischen Setubal gefertigte T- Roc auf sehr gute Werte. Da der VW seit Baubeginn zu den meistverkauften Autos in Deutschland gehört, gibt es eine große Anzahl an Gebrauchtwagen.\n\nEmpfehlung: Die Basismotorisierung ist ein 1.0 TSI mit 81 oder 85 kW (110/115 PS). [...] \n### Mängel und Rückrufe\nSowohl im TÜV-Report als auch in der ADAC Pannenstatistik erreicht der VW T-Roc sehr gute Allgemein Werte. In der Pannenstatik bekommt das SUV oft die Note 1. Bei den Hauptuntersuchungen fal‐ len bisher keine Baugruppen negativ auf. In Summe zeugt das von hoher Qualität und guter Langlebigkeit. [...] Betroffene Fzg. in Deutschland: 13.900 (auch andere Mo‐ delle betroffen) 4/2019: Angaben im Betriebshandbuch zum Thema proaktives Insassenschutzsystem, zu den Airbags und um das Kapitel Kinder sicher transportieren sind offenbar lückenhaft. Insassen kön‐ nen ohne diese Hinweise unwissentlich in Gefahr geraten. Dauer in der Werkstatt: keine Angabe. Betroffene Fzg. in Deutschland: 4.000 4/2021: Erhöhte Verletzungsgefahr aufgrund eingeschränkt funktionierendem Rückhaltesystem.",
+      "sourceUrl": "https://assets.adac.de/Autodatenbank/GWInfo/gw0524-vw-t-roc-2017-2025-bericht.pdf"
     }
   ],
   "latestUpdate": {
