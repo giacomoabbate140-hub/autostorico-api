@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T12:04:13.834852+00:00",
-  "cursor": 14,
+  "updatedAt": "2026-12-19T17:02:42.529979+00:00",
+  "cursor": 17,
   "candidates": [
     {
       "status": "approved",
@@ -8131,27 +8131,157 @@
       "title": "Recensement des pannes rencontrées sur le 1.0 ecoboost",
       "snippet": "# populaires\nImage 9\nLe Dacia Bigster GPL va mettre tout le monde Dakar\n\nGuide d'achat\n\n### Tous les guides d'achat\n\nAccueilGuide d'achat neufAvis de propriétairesFiches techniquesFiches fiabilitéPromos des constructeursVoitures de fonction\n\n### fiabilité\n\nImage 10\nSoyez prudents si vous achetez une Seat Ibiza 4 en occasion\n\n### guide d'achat\n\nImage 11\nSUV Dacia Bigster: lequel choisir?\n\nImage 12\nSUV Ford Puma et Ford Puma GEN-E: lequel choisir?\n\nImage 13\nRenault 5 E-Tech électrique: laquelle choisir?",
       "sourceUrl": "https://forum-auto.caradisiac.com/topic/163633-recensement-des-pannes-rencontr%C3%A9es-sur-le-10-ecoboost"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-19T17:02:42.529979+00:00",
+      "make": "Jeep",
+      "model": "Renegade",
+      "year": 2021,
+      "engine": "1.6 Multijet",
+      "sourceName": "ClubAlfa",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Multiair 1.4 turbina con pressione che scompare - TUTTI I MOTORI - ClubAlfa",
+      "snippet": "Spero di fare cosa gradita a qualcuno che sta incappando nel problema che vado ad illustrare (chi il problema l'ha avuto precedentemente, si è fatto sostituire la turbina, al 99% delle probabilità...)\n\nLa vera e propria \"epidemia\" si è manifestata nei Multiair 1.4 da140 cv montati su 500X, Jeep Renegade e Compass, nonché su Lancia delta, ma ho visto che in maniera inferiore riguarda anche altri allestimenti di potenza.\n\nQual'è il difetto?",
+      "sourceUrl": "https://forum.clubalfa.it/threads/multiair-1-4-turbina-con-pressione-che-scompare.135009"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-19T17:02:42.529979+00:00",
+      "make": "Jeep",
+      "model": "Renegade",
+      "year": 2021,
+      "engine": "1.6 Multijet",
+      "sourceName": "Forum Auto Caradisiac",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Kit Ethanol E85 sur Jeep Renegade - Page 13 - Renegade - Jeep - Forum Marques Automobile",
+      "snippet": "12 août 20197 a Petit update Jeep Renegade etorq 1.6 E85.. boîtier éthanol 33500 kms. Roule exclusivement à le85 depuis que le compteur a 4500 kms. Toujours rien à signaler. Maintenance des 15000 faite dans 1500 je fais celle des 35000 ( indique par l’odb) Je ne sais pas dans quel état est mon moteur ni les injecteurs ni le turbo mais j’espère qu’à la prochaine maintenance on ne va pas m’annoncer des catastrophes ?? [...] Hi, je n'ai pas posé de kit éthanol ni fait de repro moteur mais j'avais un Renegade 1.6 essence (donné à ma fille) qui roule au 100 % E85 .tout se passe sans problème (25.000km avec éthanol), 2 coups de démarreur quand il fait plus froid. Cordialement. Binchou\n\n29 août 20197 a J'ai une 1.4 t jet 140cv depuis 50000km et je confirme qu'en sp 95 la conso moyenne est bien de 7.5- 8 l en cycle mixte . [...] 27 janvier 20215 a Bonjour Je roule a l'e85 depuis nov avec un Renegade acheté neuf avec boîtier. Ras juste le voyant moteur qui reste allumé. Mais jeep m'a dit que c'était normal\n\n30 janvier 20215 a Le 27/01/2021 à 12:23, juno 57 a dit : moi aussi depuis le debut quasiment , mais reprogrammé aucun soucis. Tu as le voyant moteur d'allumé en permanence ?",
+      "sourceUrl": "https://forum-auto.caradisiac.com/topic/79780-kit-ethanol-e85-sur-jeep-renegade/page/13"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-19T17:02:42.529979+00:00",
+      "make": "Jeep",
+      "model": "Renegade",
+      "year": 2021,
+      "engine": "1.6 Multijet",
+      "sourceName": "NHTSA",
+      "sourceType": "official_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10226018-9999.pdf",
+      "snippet": "2016 (KL) Jeep® Cherokee 2016 (PF) Dodge Dart 2016 (UF) Chrysler 200 2016 (BU) Jeep® Renegade 2016 (FB) Fiat 500X 2016 (VM) Ram ProMaster City NOTE: This recall applies only to the above vehicles equipped with a 2.4L Engine (Sales Codes ED6, ED8 or EDD). NOTE: Some vehicles above may have been identified as not involved in this recall and therefore have been excluded from this recall.\nRemedy Available IMPORTANT: Some of the involved vehicles may be in Dealer vehicle inventory. [...] (Gasket and Heat Shield) (UF) Chrysler 200 (KL) Jeep Cherokee (PF) Dodge Dart Each package contains the following components: Quantity Description 1 Upper Heat Shield 1 Gasket, Exhaust Manifold Part Number Description CEZGU908AA Campaign Kit (Gasket and Heat Shield) (VM) Ram ProMaster City (FB) Fiat 500X (BU) Jeep Renegade Each package contains the following components: Quantity Description 1 Upper Heat Shield 1 Gasket, Exhaust Manifold Parts Information [Continued] Emissions Recall U90 [...] Catalyst Efficiency Page 5 NOTE: ONLY ONE Maniverter Campaign Kit below will be required. Either FED or PZEV depending on vehicle emissions. Part Number Description CEZGU902AB Campaign Kit (Maniverter) Equipped with: Federal (FED) emissions (UF) Chrysler 200 (KL) Jeep Cherokee (PF) Dodge Dart (VM) Ram ProMaster City (FB) Fiat 500X (BU) Jeep Renegade Each package contains the following components: Quantity Description 1 Maniverter 2 Bolts, Maniverter to Outlet Bracket M8X1.25X25.00 1",
+      "sourceUrl": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10226018-9999.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-19T17:02:42.529979+00:00",
+      "make": "Jeep",
+      "model": "Renegade",
+      "year": 2021,
+      "engine": "1.6 Multijet",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Jeep Renegade 2.0 Multijet Limited Active Drive Low Automatik (10/14 - 08/18): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Testergebnis\n## Schwächen\nADAC Fahrzeugwelt\n\nAnzeige\n\n#### Jeep Modelle ab 169 €/mtl. Leasen oder finanzieren mit ADAC Vorteil!\n\n## Fazit zum Jeep Renegade 2.0 Multijet Limited Active Drive Low Automatik (10/14 - 08/18)\n\nDer Renegade - ein völlig neu entwickeltes SUV mit modernem Blechkleid, das dennoch optisch sofort als Jeep zu identifizieren ist. Dafür stehen Designelemente wie der Kühlergrill oder auch die runden Hauptscheinwerfer. [...] \n# Technische Daten des Jeep Renegade 2.0 Multijet Limited Active Drive Low Automatik (10/14 - 08/18)\n## Motor und Antrieb\n| Kategorie | Herstellerangabe |\n|---|---|\n| Anzahl Ventile (Verbrennungsmotor) | 4 |\n| Hubraum (Verbrennungsmotor) | 1956 ccm |\n| Leistung / Drehmoment (Verbrennungsmotor) | 103 kW (140 PS) / 350 Nm |\n| Leistung maximal bei U/min. (Verbrennungsmotor) | 3750 U/min |\n| Drehmoment maximal bei U/min. (Verbrennungsmotor) | 1750 U/min |\n| Start-/Stopp-Automatik (Verbrennungsmotor) | Serie | [...] \n# Testergebnisse von ähnlichen Autos\nHier finden Sie eine Übersicht aller Autotests aus derselben Baureihengeneration wie das ausgewählte Fahrzeug.\n\nJeep Renegade 2.0 Multijet Limited Active Drive Low Automatik\n\n1 ähnliche Fahrzeugeim ADAC Autotest\n\nADAC Urteil Autotest\n\nAutokosten\n\nJeep Renegade 2.0 Multijet Limited Active Drive Low Automatik\n\nsehr gut\n\n0,6 - 1,5\n\ngut\n\n1,6 - 2,5\n\nbefriedigend\n\n2,6 - 3,5\n\nausreichend\n\n3,6 - 4,5\n\nmangelhaft\n\n4,6 - 5,5\n\nKarosserie gesamt\n\n#### Karosserie\n\n2,6",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu/242216"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-19T17:02:42.529979+00:00",
+      "make": "Land Rover",
+      "model": "Range Rover Evoque",
+      "year": 2017,
+      "engine": "2.0 Ingenium diesel",
+      "sourceName": "NHTSA",
+      "sourceType": "official_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "https://static.nhtsa.gov/odi/rcl/2018/RCMN-18V087-6911.pdf",
+      "snippet": "This Recall Service Bulletin serves as notification to all Land Rover retailers in the United States and Federalized Territories that any affected new vehicles may not be sold and delivered for customer use until the Recall repair is completed. CHANGES ARE HIGHLIGHTED IN BLUE DESCRIPTION OF ISSUE An issue has been identified on a limited number of vehicles within the listed Affected Vehicle Range for an underhood gasoline fuel leak. [...] TECHNICAL Q & A: SAFETY RECALL N138 Main Message: A concern has been identified on certain 2018 Model Year Land Rover Discovery Sport, Range Rover Evoque, and Range Rover Velar vehicles, fitted with the INGENIUM I4 2.0L Petrol engine, for an underhood gasoline fuel leak. Liquid fuel may leak into the engine bay. Fuel odor may be noticed by the driver and they may also observe liquid fuel if the hood is raised. Q1 Who do I contact if a member of the press contacts me about this recall? A Please [...] Q13 Which vehicles are affected by this recall in the USA? A The following Land Rover vehicles are affected: 2018MY Discovery Sport, Range Rover Evoque, and Range Rover Velar manufactured between 26 April 2017 and 28 December 2017. Q14 Are other Jaguar Land Rover models affected by these actions? A Yes. This issue also affects the following Jaguar models: 2018MY E-PACE, F-PACE, F-TYPE XE, and XF manufactured between 5 December 2016 and 16 January 2018.",
+      "sourceUrl": "https://static.nhtsa.gov/odi/rcl/2018/RCMN-18V087-6911.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-19T17:02:42.529979+00:00",
+      "make": "Land Rover",
+      "model": "Range Rover Evoque",
+      "year": 2017,
+      "engine": "2.0 Ingenium diesel",
+      "sourceName": "What Car? Reliability Survey",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Used Range Rover Evoque 2011-2019 reliability | What Car?",
+      "snippet": "# Used Range Rover Evoque 2011-2019 reliability review\n## What should I look for in a used Land Rover Range Rover Evoque?\n### Electrical short circuit\nThere have been two recalls for the Evoque that relate to a damaged electrical wiring harness that can lead to a short circuit. The first applies to Evoques manufactured between 9 July 2015 and 16 October 2015, and the second is for cars fitted with a 2.0-litre fitted with an automatic gearbox and built from 4 July to 10 October 2016. Check with a dealer if you think your car is affected by this because it'll need to be inspected by a technician and have the necessary repair work carried out. [...] \n### Front passenger airbag\nThe front passenger airbag of some cars made between 12 July to 26 October 2016 may not deploy at all in a collision, potentially increasing the risk of injury. Affected Evoques will need to have the airbag replaced as part of this recall. [...] \n\n### Insecure locking ring for the fuel pump\nA few examples built between 2-7 March 2017 could have a loose locking ring (which secures the fuel pump in the fuel tank), and this could lead to fuel vapour escaping into the interior or fuel to leak out onto the ground. Speak to a Land Rover dealer for further information because a technician will need to check that the ring is tightened correctly to prevent future issues.",
+      "sourceUrl": "https://www.whatcar.com/land-rover/range-rover-evoque/4x4/used-review/n846/reliability"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-19T17:02:42.529979+00:00",
+      "make": "Land Rover",
+      "model": "Range Rover Evoque",
+      "year": 2017,
+      "engine": "2.0 Ingenium diesel",
+      "sourceName": "Land Rover Forums",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Range Rover Evoque - Land Rover Forums",
+      "snippet": "*   Image 2: Land Rover Forums - Land Rover Enthusiast Forum\n*   Forums\n    *   General Land Rover Forums\n        *   New Member Introduction\n        *   Off Topic\n        *   Sights N Sounds\n        *   General Tech Help\n        *   Modifications\n        *   Build Threads\n        *   Engine Swaps\n        *   4X4 Events and Weekend Outings\n        *   ROAMING WITH FRIENDS\n        *   TEST FORUM [...] \n    *   Brand Reviews\n        *   Appearance & Camping Set Ups\n        *   Audio/Visual Electronics\n        *   Detailing\n        *   Engine & Internal\n        *   Headers, Intake, & Exhaust\n        *   Nitrous, Super Chargers, & Turbos\n        *   Tires\n        *   Suspension sponsored by Arnott Inc. [...] \n*   New Posts\n*   Tools\n    *   Car Payment Calculator\n    *   Tire Rim Calculator\n    *   Vin Decoder\n    *   Recalls\n    *   Technical Service Bulletins (TSBs)\n    *   Members List\n    *   Live Feed\n*   Gallery\n*   View Dark Mode\n    *   Please register or login to enable Dark Mode.\n*   Log In\n*   Register\nImage 3: Land Rover Forums - Land Rover Enthusiast Forum\n    *   Threads\n        *    Google  \n        *    Threads  \n        *    Posts  \n        *   Advanced",
+      "sourceUrl": "https://landroverforums.com/forum/range-rover-evoque-40"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-19T17:02:42.529979+00:00",
+      "make": "Land Rover",
+      "model": "Range Rover Evoque",
+      "year": 2017,
+      "engine": "2.0 Ingenium diesel",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Land Rover Range Rover Velar D300 Automatik (01/21 - 08/21): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Rückrufe & Mängel des Land Rover Range Rover Velar\n|  |  |\n|---|---|\n| Rückrufdatum | Juli 2024 |\n| Anlass | Fehlerhafte Turbolader-Ölzufuhrleitung |\n| Betroffene Modelle | Discovery V (ab 03/21), Range Rover Evoque II (04/19 - 06/23), Range Rover Velar 1. Generation (07/17 - 02/23), Range Rover Velar 1. Generation (ab 02/23) |\n| Variante | nicht bekannt |\n| Bauzeitraum betroffener Fahrzeuge | 01/2021 - 11/2024 |\n| Anzahl betroffener Fahrzeuge | 7.155 (Deutschland) 86.914 (weltweit) | [...] \n| Rückrufdatum | November 2021 |\n| Anlass | Kraftstoffaustritt an der Rücklaufleitung |\n| Betroffene Modelle | Discovery Sport 1. Generation (ab 09/19), Range Rover Evoque II (04/19 - 06/23), Range Rover Velar 1. Generation (07/17 - 02/23) |\n| Variante | mit 2.0 l I4 Dieselmotor |\n| Bauzeitraum betroffener Fahrzeuge | Baujahr 2020 bis 2021 |",
+      "sourceUrl": "https://adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/land-rover/range-rover-velar/1generation/316233"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-19T17:02:42.529979+00:00",
+      "make": "Land Rover",
+      "model": "Range Rover Evoque",
+      "year": 2017,
+      "engine": "2.0 Ingenium diesel",
+      "sourceName": "Land Rover Italia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Panoramica - Proprietà - Land Rover",
+      "snippet": "# SERVIZI CONNESSI\nIl programma di assistenza in caso di incidente consente di accedere alla nostra rete di centri di riparazione. Gli specialisti di questi centri sono sottoposti a una formazione completa e certificata per poter affrontare qualsiasi problema, dalle imperfezioni minori ai gravi danni da collisione. Ci impegniamo a garantire che la tua Land Rover sia riparata seguendo gli standard più rigorosi.\n\nTROVA UN CONCESSIONARIO\n\nRange Rover Evoque automatic gear box",
+      "sourceUrl": "http://www.landrover.it/ownership/index.html"
     }
   ],
   "latestUpdate": {
-    "id": "2026-12-19T05:10:28.002057+00:00",
-    "updatedAt": "2026-12-19T05:10:28.002057+00:00",
+    "id": "2026-12-19T17:02:42.529979+00:00",
+    "updatedAt": "2026-12-19T17:02:42.529979+00:00",
     "addedCount": 3,
-    "summary": "Trovate 3 nuove fonti ufficiali per Ford Fiesta, in verifica.",
+    "summary": "Trovate 3 nuove fonti ufficiali per Jeep Renegade, Land Rover Range Rover Evoque, in verifica.",
     "details": [
-      "NHTSA: https://static.nhtsa.gov/odi/inv/2025/INRD-PE25020-40192P1.pdf",
-      "NHTSA: https://static.nhtsa.gov/odi/rcl/2017/RCMN-17V209-1444.pdf",
-      "NHTSA: https://static.nhtsa.gov/odi/rcl/2017/RCMN-17V209-7886.pdf"
+      "NHTSA: https://static.nhtsa.gov/odi/tsbs/2022/MC-10226018-9999.pdf",
+      "NHTSA: https://static.nhtsa.gov/odi/rcl/2018/RCMN-18V087-6911.pdf",
+      "Land Rover Italia: Panoramica - Proprietà - Land Rover"
     ],
     "sources": [
-      "https://static.nhtsa.gov/odi/inv/2025/INRD-PE25020-40192P1.pdf",
-      "https://static.nhtsa.gov/odi/rcl/2017/RCMN-17V209-1444.pdf",
-      "https://static.nhtsa.gov/odi/rcl/2017/RCMN-17V209-7886.pdf"
+      "https://static.nhtsa.gov/odi/tsbs/2022/MC-10226018-9999.pdf",
+      "https://static.nhtsa.gov/odi/rcl/2018/RCMN-18V087-6911.pdf",
+      "http://www.landrover.it/ownership/index.html"
     ],
     "vehicles": [
       {
-        "make": "Ford",
-        "model": "Fiesta"
+        "make": "Jeep",
+        "model": "Renegade"
+      },
+      {
+        "make": "Land Rover",
+        "model": "Range Rover Evoque"
       }
     ]
   }
