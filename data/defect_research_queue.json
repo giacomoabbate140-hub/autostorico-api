@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T17:02:42.529979+00:00",
-  "cursor": 17,
+  "updatedAt": "2026-12-19T21:16:40.781931+00:00",
+  "cursor": 20,
   "candidates": [
     {
       "status": "approved",
@@ -8257,6 +8257,48 @@
       "title": "Panoramica - Proprietà - Land Rover",
       "snippet": "# SERVIZI CONNESSI\nIl programma di assistenza in caso di incidente consente di accedere alla nostra rete di centri di riparazione. Gli specialisti di questi centri sono sottoposti a una formazione completa e certificata per poter affrontare qualsiasi problema, dalle imperfezioni minori ai gravi danni da collisione. Ci impegniamo a garantire che la tua Land Rover sia riparata seguendo gli standard più rigorosi.\n\nTROVA UN CONCESSIONARIO\n\nRange Rover Evoque automatic gear box",
       "sourceUrl": "http://www.landrover.it/ownership/index.html"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-19T21:16:40.781931+00:00",
+      "make": "Nissan",
+      "model": "Juke",
+      "year": 2016,
+      "engine": "1.2 DIG-T",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "ADAC Gebrauchtwageninformation",
+      "snippet": "# Gebrauchtwageninfo\n## Nissan Juke (2010-2019)\nDer 1.2 DIG-T mit 115 PS bietet den besten Kompromis aus Leistung und Sparsamkeit und ist deshalb unsere empfohlene Motorisierung. Wer auf Allradantrieb Wert legt, der muss zum 1.6 DIG-T mit mindestens 190 PS greifen. Der kräftige Motor verlangt aber nach einer ordentlichen Menge Kraftstoff. [...] Die Händler richten die Kraftstoffhochdruckpumpe neu aus und überprüfen den Steuerriemen. Die Aktion läuft ab Anfang 2014, dauert etwa eine Stunde und ist für die Kunden kostenlos. Dauer in der Werkstatt: etwa 60 Minuten. Betroffene Fzg. in Deutschland: 1.447 (auch andere Modelle betroffen) 8/2016: Nur mit 1.6 DIG-T-Motor: Im Fall eines Kurzschlusses kann der hintere Sauerstoffsensor der On-Board-Diagnose (OBD) ausfallen. [...] \n(in Euro, inkl. Einbaukosten)\n|TYP|1.6|1.6|1.2 DIG-T|1.6|1.6|1.6 DIG-T|Nismo|1.5 dCi|\n|---|---|---|---|---|---|---|---|---|\n|Bremsscheiben und -beläge vorne|510|510|510|510|510|570|570|510|\n|Bremsscheiben und -beläge hinten|550|550|540|550|550|560|560|500|\n|Auspuffanlage (nach Kat)|280|280|0|280|280|400|400|0|\n|Kupplung|1000|1000|820|1000|-|810|810|940|\n|Generator|320|320|0|320|320|1520|1520|940|\n|Anlasser|640|640|0|640|640|780|780|480|",
+      "sourceUrl": "https://assets.adac.de/Autodatenbank/GWInfo/gw0420-nissan-juke-2010-2019-bericht.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-19T21:16:40.781931+00:00",
+      "make": "Nissan",
+      "model": "Juke",
+      "year": 2016,
+      "engine": "1.2 DIG-T",
+      "sourceName": "What Car? Reliability Survey",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Used Nissan Juke 2010-2019 review | What Car?",
+      "snippet": "# Used Nissan Juke 2010-2019 review\n## Ownership cost\n### How much does cost to run a Nissan Juke?\nThe 1.5-litre diesel engine is reasonably parsimonious, returning about 50mpg in normal driving, but the two 1.6 petrols can be quite thirsty. The range-topping turbocharged DIG-T can go as low as 25mpg if it's paired with four-wheel drive and the CVT gearbox, while a non-turbocharged 1.6 petrol will return high 30s. The later 1.2 DIG-T engine is also a little disappointing in real-world driving conditions; don’t expect to see much more than 35mpg.\n\nRoad tax [...] The 1.2 DIG-T is a bit better than the earlier 1.6 petrols at 126g/km.\n\nIf you're buying a Juke registered after 1 April 2017, it'll be charged at a flat rate yearly fee. This is currently £190 a year. Find out more about road tax costs here.\n\nServicing [...] \n## Our recommendations\n### Which used Nissan Juke should I buy?\nIf you’d prefer a petrol, the 1.2 DIG-T engine that arrived midway through the Juke’s life is quieter and marginally faster than the diesel but considerably thirstier. If you’re tempted to go for the superior performance of the 1.6 DIG-T, consider sticking with the manual gearbox rather than the potentially troublesome CVT automatic.\n\nOur favourite Nissan Juke: 1.5 dCi N-Connecta (2014 onwards)\n\nPage 4 of 5\n\n## Tips & Advice\n\n## Alternatives\n\nUsed Nissan Juke 2010-2019 rear",
+      "sourceUrl": "https://www.whatcar.com/nissan/juke/hatchback/used-review/n785"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-19T21:16:40.781931+00:00",
+      "make": "Nissan",
+      "model": "Qashqai",
+      "year": 2020,
+      "engine": "1.3 DIG-T",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Nissan Qashqai 1.3 DIG-T Akari (10/20 - 06/21): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Technische Daten des Nissan Qashqai 1.3 DIG-T Akari (10/20 - 06/21)\n## Allgemein\n| Kategorie | Herstellerangabe |\n|---|---|\n| Marke | Nissan |\n| Modell | Qashqai 1.3 DIG-T |\n| Typ | Akari |\n| Baureihe | Qashqai (J11) (07/17 - 06/21) |\n| Herstellerinterne Baureihenbezeichnung | J11 |\n| Modellstart | 10/20 |\n| Modellende | 06/21 |\n| Baureihenstart | 07/17 |\n| Baureihenende | 06/21 |\n| HSN/TSN Schlüsselnummern | 1329/ALO |\n| KFZ-Steuer ohne Befreiung/Jahr (kann durch WLTP abweichen) | 105 Euro |\n| CO2-Effizienzklasse | C |\n| Grundpreis | 32470 Euro | [...] \n## Preise und Ausstattung\n| Kategorie | Herstellerangabe |\n|---|---|\n| Grundpreis | 32470 Euro |\n| Klassenübliche Ausstattung nach ADAC-Vorgabe | 600 Euro |\n| Klimaanlage | Serie |\n| Zentralverriegelung | Serie |\n| Fensterheber elektr. vorne | Serie |\n| Fensterheber elektr. hinten | Serie |\n| Einparkhilfe | Serie |\n| Einparkhilfe - Bezeichnung | vo.+hi. mit Rückfahrkamera |\n| Berganfahrassistent | Serie |\n| Radio | Serie | [...] \n| Radio - Bezeichnung | Audio-System und Nissan Connect |\n| Digitaler Radioempfang (DAB) | Serie |\n| Freisprecheinrichtung | Serie |\n| Smartphone-Integration (Android Auto/Apple CarPlay) | Serie |\n| WLAN Hotspot | Serie |\n| Navigation | Serie |\n| Navigation - Bezeichnung | Farbdisplay (Touchscreen) |\n| Alufelgen | Serie |\n| Lederausstattung | Serie |\n| Metallic-Lackierung | 600 Euro |",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/qashqai/j11-facelift/316459"
     }
   ],
   "latestUpdate": {
