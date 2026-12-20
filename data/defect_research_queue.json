@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T21:16:40.781931+00:00",
-  "cursor": 20,
+  "updatedAt": "2026-12-20T04:58:14.893878+00:00",
+  "cursor": 23,
   "candidates": [
     {
       "status": "approved",
@@ -8299,31 +8299,115 @@
       "title": "Nissan Qashqai 1.3 DIG-T Akari (10/20 - 06/21): Technische Daten, Bilder, Preise | ADAC",
       "snippet": "# Technische Daten des Nissan Qashqai 1.3 DIG-T Akari (10/20 - 06/21)\n## Allgemein\n| Kategorie | Herstellerangabe |\n|---|---|\n| Marke | Nissan |\n| Modell | Qashqai 1.3 DIG-T |\n| Typ | Akari |\n| Baureihe | Qashqai (J11) (07/17 - 06/21) |\n| Herstellerinterne Baureihenbezeichnung | J11 |\n| Modellstart | 10/20 |\n| Modellende | 06/21 |\n| Baureihenstart | 07/17 |\n| Baureihenende | 06/21 |\n| HSN/TSN Schlüsselnummern | 1329/ALO |\n| KFZ-Steuer ohne Befreiung/Jahr (kann durch WLTP abweichen) | 105 Euro |\n| CO2-Effizienzklasse | C |\n| Grundpreis | 32470 Euro | [...] \n## Preise und Ausstattung\n| Kategorie | Herstellerangabe |\n|---|---|\n| Grundpreis | 32470 Euro |\n| Klassenübliche Ausstattung nach ADAC-Vorgabe | 600 Euro |\n| Klimaanlage | Serie |\n| Zentralverriegelung | Serie |\n| Fensterheber elektr. vorne | Serie |\n| Fensterheber elektr. hinten | Serie |\n| Einparkhilfe | Serie |\n| Einparkhilfe - Bezeichnung | vo.+hi. mit Rückfahrkamera |\n| Berganfahrassistent | Serie |\n| Radio | Serie | [...] \n| Radio - Bezeichnung | Audio-System und Nissan Connect |\n| Digitaler Radioempfang (DAB) | Serie |\n| Freisprecheinrichtung | Serie |\n| Smartphone-Integration (Android Auto/Apple CarPlay) | Serie |\n| WLAN Hotspot | Serie |\n| Navigation | Serie |\n| Navigation - Bezeichnung | Farbdisplay (Touchscreen) |\n| Alufelgen | Serie |\n| Lederausstattung | Serie |\n| Metallic-Lackierung | 600 Euro |",
       "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/qashqai/j11-facelift/316459"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-20T04:58:14.893878+00:00",
+      "make": "Opel",
+      "model": "Corsa",
+      "year": 2019,
+      "engine": "1.2 benzina",
+      "sourceName": "Forum Auto Caradisiac",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Opel Corsa 1.2 PureTech 130 ch - Casse moteur - distribution - pompe huile - Opel - Mécanique / Électronique - Forum Technique",
+      "snippet": "Après prise en charge par un garage, le diagnostic communiqué est le suivant : absence de compression sur le cylindre n°2, moteur considéré comme hors service, estimation des réparations d’environ 8 900 €, origine probable liée à une défaillance de l’entraînement de la pompe à huile. [...] Selon les éléments qui m’ont été rapportés, cette défaillance pourrait provenir d’une pièce liée à l’entraînement de la pompe à huile (raccordée à la distribution) qui se serait désolidarisée et serait tombée dans le carter. Par ailleurs, le garage indique que le kit de distribution monté ne serait pas adapté au véhicule. Toutefois, après vérification auprès du fournisseur ainsi que de la plateforme Oscaro, la référence utilisée est bien confirmée comme compatible avec ce modèle. [...] Je me retrouve aujourd’hui face à des diagnostics contradictoires et souhaite clarifier précisément l’origine de la panne afin de pouvoir établir les responsabilités (pièce fournie ou intervention réalisée). Je vous remercie par avance pour votre retour. Cordialement, Nota: Je ne requiers aucune leçon de morale sur le fait que je ne sois pas allé au garage s'il vous plait, j'ai bien compris que c'était une erreur que je ne referai plus. Modifié 12 avrilLe 12 avril par adrimanu Titre modifié",
+      "sourceUrl": "https://forum-auto.caradisiac.com/topic/674495-opel-corsa-12-puretech-130-ch-casse-moteur-distribution-pompe-huile"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-20T04:58:14.893878+00:00",
+      "make": "Opel",
+      "model": "Corsa",
+      "year": 2019,
+      "engine": "1.2 benzina",
+      "sourceName": "Ministero delle infrastrutture e dei trasporti",
+      "sourceType": "official_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "https://www.mit.gov.it/sites/default/files/media/documentazione/2017-03/Bollettino%20semestrale%20di%20richiamo%20dei%20veicoli%20difettosi%20n.31.pdf",
+      "snippet": "1 BOLLETTINO SEMESTRALE DI RICHIAMO DEI VEICOLI DIFETTOSI E’ il trentunesimo numero del “Bollettino di richiamo dei veicoli difettosi” che il Ministero delle Infrastrutture e dei Trasporti stampa semestralmente in applicazione degli accordi relativi alle norme di autodisciplina sui difetti degli autoveicoli, motoveicoli e ciclomotori. In esso sono riportate le “campagne” in corso: i dati esposti sono quelli pervenuti dai Costruttori alla data del 30 giugno 2016. In base a tali accordi, i [...] 331948 veicoli Al 30 giugno 2011, risanati 331948 veicoli Al 31 dicembre 2011, risanati 331948 veicoli Al 30 giugno 2012, risanati 331948 veicoli Al 31 dicembre 2012, risanati 331948 veicoli Al 30 giugno 2014, risanati 392438 veicoli Al 30 giugno 2016, campagna conclusa 4 7 OPEL CORSA C diesel Periodo di produzione: anni 2001-2002 Numero veicoli da richiamare: 17966 Difetto: possibile fessurazione dell’involucro della batteria. Inizio campagna di richiamo: febbraio 2002 Al 30 giugno 2003, [...] cintura posteriore centrale Inizio campagna di richiamo: aprile 2006 Al 30 giugno 2007, risanati 15 veicoli Al 30 giugno 2016, risanati 33 veicoli 23 OPEL MOVANO Periodo di produzione: non indicato Numero veicoli da richiamare: 176 Difetto: crepe leva attivazione freno stazionamento Inizio campagna di richiamo: settembre 2006 Al 30 giugno 2007, risanati 71 veicoli Al 30 giugno 2016, risanati 143 veicoli 24 OPEL CORSA Periodo di produzione: non indicato Numero veicoli da richiamare: 31040",
+      "sourceUrl": "https://www.mit.gov.it/sites/default/files/media/documentazione/2017-03/Bollettino%20semestrale%20di%20richiamo%20dei%20veicoli%20difettosi%20n.31.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-20T04:58:14.893878+00:00",
+      "make": "Opel",
+      "model": "Corsa",
+      "year": 2019,
+      "engine": "1.2 benzina",
+      "sourceName": "Ministero delle infrastrutture e dei trasporti",
+      "sourceType": "official_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "https://mit.gov.it/sites/default/files/media/documentazione/2017-03/Bollettino%20semestrale%20di%20richiamo%20dei%20veicoli%20difettosi%20n.30.pdf",
+      "snippet": "1 BOLLETTINO SEMESTRALE DI RICHIAMO DEI VEICOLI DIFETTOSI E’ il trentesimo numero del “Bollettino di richiamo dei veicoli difettosi” che il Ministero dei Trasporti stampa semestralmente in applicazione degli accordi relativi alle norme di autodisciplina sui difetti degli autoveicoli, motoveicoli e ciclomotori. In esso sono riportate le “campagne” in corso: i dati esposti sono quelli pervenuti dai Costruttori alla data del 31 gennaio 2016. In base a tali accordi, i Costruttori e Concessionari di [...] 31 dicembre 2011, risanati 331948 veicoli Al 30 giugno 2012, risanati 331948 veicoli Al 31 dicembre 2012, risanati 331948 veicoli Al 30 giugno 2014, risanati 392438 veicoli 4 7 OPEL CORSA C diesel Periodo di produzione: anni 2001-2002 Numero veicoli da richiamare: 18.107 Difetto: possibile fessurazione dell’involucro della batteria. Inizio campagna di richiamo: febbraio 2002 Al 28 febbraio 2003, risanato il 67% dei veicoli Al 30 giugno 2003, risanati 13805 veicoli Al 30 giugno 2004, risanati [...] 14.600 veicoli Al 31 dicembre 2004, risanati 14645 veicoli Al 30 giugno 2005, risanati 14658 veicoli Al 31 dicembre 2005, risanati 14659 veicoli Al 30 giugno 2007, risanati 14.698 veicoli Al 31 dicembre 2008, risanati 15.000 veicoli Al 30 giugno 2009, risanati 15667 veicoli Al 31 dicembre 2012, risanati 15667 veicoli 8 OPEL CORSA C Periodo di produzione: 2002 Numero veicoli da richiamare: 3600 Difetto: dispositivo di blocco guida sedili anteriori difettoso Inizio campagna di",
+      "sourceUrl": "https://mit.gov.it/sites/default/files/media/documentazione/2017-03/Bollettino%20semestrale%20di%20richiamo%20dei%20veicoli%20difettosi%20n.30.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-20T04:58:14.893878+00:00",
+      "make": "Opel",
+      "model": "Corsa",
+      "year": 2019,
+      "engine": "1.2 benzina",
+      "sourceName": "Ministero delle infrastrutture e dei trasporti",
+      "sourceType": "official_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "https://www.mit.gov.it/nfsmitgov/files/media/documentazione/2022-10/Bollettino_semestrale_di_richiamo_dei_v_tosi___n_17_2009.pdf",
+      "snippet": "OPEL TIGRA-CORSA B-COMBO Periodo di produzione: inizio /settembre 1999 Numero veicoli da richiamare: 558.000 Difetto: possibile deterioramento del supporto inferiore interno dei sedili anteriori (soltanto sedili privi di regolazione d’altezza) Inizio campagna richiamo: febbraio 2001 (comunicazione al Ministero). Al 30 giugno 2007, risanati 275.000 veicoli Al 30 giugno 2009, risanati 331.948 veicoli 3. OPEL CORSA B/COMBO Periodo di produzione: gennaio 1999/aprile 2000 Numero veicoli da [...] richiamare: 87.000 Difetto: indebolimento della molla di ritenuta delle cinture di sicurezza anteriori Inizio campagna di richiamo: febbraio 2001 (comunicazione al Ministero) Al 31 dicembre 2004, risanati 58.000 veicoli Al 30 giugno 2009, risanati 59.000 veicoli 4 7 OPEL CORSA C diesel Periodo di produzione: anni 2001-2002 Numero veicoli da richiamare: 18.000 Difetto: possibile fessurazione dell’involucro della batteria. Inizio campagna di richiamo: febbraio 2002 Al 28 [...] 71 veicoli Al 31 dicembre 2008, risanati 142 veicoli Al 30 giugno 2009, risanati 149 veicoli 24 OPEL CORSA Periodo di produzione: non indicato Numero veicoli da richiamare: 31.055 Difetto: possibile non corretta saldatura braccio trasversale anteriore Inizio campagna di richiamo: maggio 2007 Al 31 dicembre 2008, risanati 28.353 veicoli 25 OPEL ANTARA Periodo di produzione: non indicato Numero veicoli da richiamare: 431 Difetto: possibile non installazione clip di sicurezza asta comando pedale",
+      "sourceUrl": "https://www.mit.gov.it/nfsmitgov/files/media/documentazione/2022-10/Bollettino_semestrale_di_richiamo_dei_v_tosi___n_17_2009.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-20T04:58:14.893878+00:00",
+      "make": "Opel",
+      "model": "Corsa",
+      "year": 2019,
+      "engine": "1.2 benzina",
+      "sourceName": "Ministero delle infrastrutture e dei trasporti",
+      "sourceType": "official_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "https://www.mit.gov.it/nfsmitgov/files/media/documentazione/2022-10/Bollettino_semestrale_di_richiamo_dei_v_tosi___n_20_2011.pdf",
+      "snippet": "OPEL TIGRA-CORSA B-COMBO Periodo di produzione: inizio /settembre 1999 Numero veicoli da richiamare: 558.000 Difetto: possibile deterioramento del supporto inferiore interno dei sedili anteriori (soltanto sedili privi di regolazione d’altezza) Inizio campagna richiamo: febbraio 2001 (comunicazione al Ministero). [...] Al 30 giugno 2007, risanati 275.000 veicoli Al 30 giugno 2009, risanati 331.948 veicoli Al 31 dicembre 2009, risanati 331.948 veicoli Al 30 giugno 2010, risanati 331.948 veicoli Al 31 dicembre 2010, risanati 331948 veicoli 4 7 OPEL CORSA C diesel Periodo di produzione: anni 2001-2002 Numero veicoli da richiamare: 18.000 Difetto: possibile fessurazione dell’involucro della batteria. Inizio campagna di richiamo: febbraio 2002 Al 28 febbraio 2003, risanato il 67% dei veicoli richiamati Al 30 [...] veicoli 8 OPEL CORSA C Periodo di produzione: 2002 Numero veicoli da richiamare: 3600 Difetto: dispositivo di blocco guida sedili anteriori difettoso Inizio campagna di richiamo: febbraio 2002 Al 28 febbraio 2003, risanato il 55% dei veicoli richiamati Al 30 giugno 2003, risanati 2367 veicoli Al 30 giugno 2004, risanati 2566 veicoli Al 31 dicembre 2004, risanati 2580 veicoli Al 30 giugno 2005, risanati 2589 veicoli Al 31 dicembre 2005, risanati 2589 veicoli Al 31 dicembre 2008, risanati 2603",
+      "sourceUrl": "https://www.mit.gov.it/nfsmitgov/files/media/documentazione/2022-10/Bollettino_semestrale_di_richiamo_dei_v_tosi___n_20_2011.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-20T04:58:14.893878+00:00",
+      "make": "Opel",
+      "model": "Corsa",
+      "year": 2019,
+      "engine": "1.2 benzina",
+      "sourceName": "Opel Italia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Assistenza Opel | Garanzia | Opel Italia",
+      "snippet": "* + Auto neopatentati\n  + Pronta Consegna\n  + Valuta il tuo usato\n  + 100% ElettricoBenzinaHybridGSE\n  + 100% ElettricoBenzinaHybridGSE\n  + Nuovo Frontera\n100% ElettricoHybrid\n  + Nuova Astra\n100% ElettricoDieselHybridPlug-in Hybrid\n  + Nuova Astra Sports Tourer\n100% ElettricoDieselPlug-in Hybrid\n  + Nuovo Grandland\n100% ElettricoHybridPlug-in Hybrid\n  + Combo Electric\n100% Elettrico\n  + 100% ElettricoDiesel\n  + GSe\nGSE\n  + Corsa\n100% ElettricoBenzinaHybrid\n  + Corsa GSE\n100% ElettricoGSE [...] Garanzia Opel\n\n## Termini di garanzia Opel\n\nLa presente garanzia del Costruttore non inficia in alcun modo i diritti legali dell'Acquirente nei confronti del Venditore e fornisce indicazioni supplementari a quelle offerte dal Venditore nell'ambito del contratto di vendita. Eventuali richieste in garanzia, in particolare per un difetto riscontrato nel veicolo, avanzate dall'Acquirente al Concessionario Venditore Opel, non vengono invalidate dalla presente garanzia. [...] \n\n## Esclusioni\n1. Manutenzione programmata / non programmata, parti di consumo\nLa presente garanzia non copre gli interventi di manutenzi",
+      "sourceUrl": "https://www.opel.it/owners/flexcare2/termini-di-garanzia-opel/esclusioni.html"
     }
   ],
   "latestUpdate": {
-    "id": "2026-12-19T17:02:42.529979+00:00",
-    "updatedAt": "2026-12-19T17:02:42.529979+00:00",
-    "addedCount": 3,
-    "summary": "Trovate 3 nuove fonti ufficiali per Jeep Renegade, Land Rover Range Rover Evoque, in verifica.",
+    "id": "2026-12-20T04:58:14.893878+00:00",
+    "updatedAt": "2026-12-20T04:58:14.893878+00:00",
+    "addedCount": 5,
+    "summary": "Trovate 5 nuove fonti ufficiali per Opel Corsa, in verifica.",
     "details": [
-      "NHTSA: https://static.nhtsa.gov/odi/tsbs/2022/MC-10226018-9999.pdf",
-      "NHTSA: https://static.nhtsa.gov/odi/rcl/2018/RCMN-18V087-6911.pdf",
-      "Land Rover Italia: Panoramica - Proprietà - Land Rover"
+      "Ministero delle infrastrutture e dei trasporti: https://www.mit.gov.it/sites/default/files/media/documentazione/2017-03/Bollettino%20semestrale%20di%20richiamo%20dei%20veicoli%20difettosi%20n.31.pdf",
+      "Ministero delle infrastrutture e dei trasporti: https://mit.gov.it/sites/default/files/media/documentazione/2017-03/Bollettino%20semestrale%20di%20richiamo%20dei%20veicoli%20difettosi%20n.30.pdf",
+      "Ministero delle infrastrutture e dei trasporti: https://www.mit.gov.it/nfsmitgov/files/media/documentazione/2022-10/Bollettino_semestrale_di_richiamo_dei_v_tosi___n_17_2009.pdf",
+      "Ministero delle infrastrutture e dei trasporti: https://www.mit.gov.it/nfsmitgov/files/media/documentazione/2022-10/Bollettino_semestrale_di_richiamo_dei_v_tosi___n_20_2011.pdf",
+      "Opel Italia: Assistenza Opel | Garanzia | Opel Italia"
     ],
     "sources": [
-      "https://static.nhtsa.gov/odi/tsbs/2022/MC-10226018-9999.pdf",
-      "https://static.nhtsa.gov/odi/rcl/2018/RCMN-18V087-6911.pdf",
-      "http://www.landrover.it/ownership/index.html"
+      "https://www.mit.gov.it/sites/default/files/media/documentazione/2017-03/Bollettino%20semestrale%20di%20richiamo%20dei%20veicoli%20difettosi%20n.31.pdf",
+      "https://mit.gov.it/sites/default/files/media/documentazione/2017-03/Bollettino%20semestrale%20di%20richiamo%20dei%20veicoli%20difettosi%20n.30.pdf",
+      "https://www.mit.gov.it/nfsmitgov/files/media/documentazione/2022-10/Bollettino_semestrale_di_richiamo_dei_v_tosi___n_17_2009.pdf",
+      "https://www.mit.gov.it/nfsmitgov/files/media/documentazione/2022-10/Bollettino_semestrale_di_richiamo_dei_v_tosi___n_20_2011.pdf",
+      "https://www.opel.it/owners/flexcare2/termini-di-garanzia-opel/esclusioni.html"
     ],
     "vehicles": [
       {
-        "make": "Jeep",
-        "model": "Renegade"
-      },
-      {
-        "make": "Land Rover",
-        "model": "Range Rover Evoque"
+        "make": "Opel",
+        "model": "Corsa"
       }
     ]
   }
