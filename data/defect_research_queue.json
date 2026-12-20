@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T12:13:27.711582+00:00",
-  "cursor": 26,
+  "updatedAt": "2026-12-20T17:20:25.001008+00:00",
+  "cursor": 0,
   "candidates": [
     {
       "status": "approved",
@@ -8453,31 +8453,65 @@
       "title": "Used Seat Leon ST 2013-2020 reliability | What Car?",
       "snippet": "# Used Seat Leon ST 2013-2020 reliability review\n## What should I look for in a used SEAT Leon?\nThe only recall for the Leon ST concerns potentially fault child locks on cars built between November 2015 and April 2016.\n\n### What are the most common problems with a used SEAT Leon?\n\nThe VW Group mechanicals are proving robust in the Leon ST, so as long as the car has been serviced to schedule you shouldn't have any problems with the engine, clutch or gearbox. [...] If you're after an automatic it's worth bearing in mind that the VW Group did experience some issues with the seven-speed unit used on the smaller petrol engines at launch. While there aren't a significant number of reports of problems with Seat Leons, for peace of mind it might still be worth opting for the six-speed unit that featured on the larger engines instead (bear in mind this needs an oil change every three years). [...] \n## Used Seat Leon reliability: the owners' view\nSeveral owners reported issues with the infotainment system, dashboard warning lights and electrical faults, some of which required repeated trips to the dealership to resolve. A number of diesel owners mentioned problems with the emissions system and sensors, while a few petrol models suffered from turbocharger and engine management faults.",
       "sourceUrl": "https://www.whatcar.com/seat/leon/estate/used-review/n17410/reliability"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-20T17:20:25.001008+00:00",
+      "make": "Toyota",
+      "model": "Yaris",
+      "year": 2021,
+      "engine": "1.5 Hybrid",
+      "sourceName": "Toyota Italia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Revisione stilistica e ancora più tecnologia per l’iconica Yaris di Toyota",
+      "snippet": "# Revisione stilistica e ancora più tecnologia per l’iconica Yaris di Toyota\nLa gamma Yaris sarà aggiornata per il 2026 per consolidare ulteriormente i suoi principi fondanti di innovazione tecnologica, qualità assoluta e stile unico rafforzando al contempo il suo ruolo di contributore chiave per il successo di vendite di Toyota.\n\nDalla sua introduzione nel 1999, diverse generazioni di clienti di Yaris hanno beneficiato di tecnologie avanzate e di affidabilità assoluta, distinguendosi dalla massa grazie al suo stile distintivo e alle sue caratteristiche tecniche. [...] La quarta generazione della Yaris, in linea con la precedente, offre un approccio dual-hybrid per soddisfare le diverse esigenze dei clienti e garantire un'efficienza eccezionale. Il motore Hybrid 115 offre prestazioni ottimali in termini di consumi ed emissioni, mentre l'opzione Hybrid 130 offre accelerazioni più nette e una guida più coinvolgente. [...] Toyota Yaris 2026 è già ordinabile in tutta la rete ufficiale con inizio di produzione nel mese di marzo.\n* Contatti\n* Informativa Privacy\n* Accessibilità\n* Torna in alto\n* Sito Toyota Italia\n* Newsroom Lexus Italia\n* Newsroom Toyota Global\nCopyright © Toyota 2026\n\nSome modules are disabled because cookies are declined. Accept cookies to experience the full functionality of this page.  Scopri di più\n\n ACCEPT COOKIES",
+      "sourceUrl": "https://newsroom.toyota.it/revisione-stilistica-e-ancora-piu-tecnologia-per-liconica-yaris-di-toyota"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-20T17:20:25.001008+00:00",
+      "make": "Toyota",
+      "model": "Yaris",
+      "year": 2021,
+      "engine": "1.5 Hybrid",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Toyota Yaris 1.5 Hybrid 116 Style CVT (09/20 - 01/24): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Allgemeine Daten zum Toyota Yaris 1.5 Hybrid 116 Style CVT (09/20 - 01/24)\n1von 7\n\n1 von 7Toyota Yaris 1.5 Hybrid 116 Style CVT (09/20 - 01/24) 1© ADAC\n\n## Testergebnis\n\nMärz 2021\n\nKarosserie\n\n3,2\n\nInnenraum\n\n2,9\n\nKomfort\n\n3,1\n\nAntrieb\n\n2,1\n\nFahreigenschaften\n\n2,7\n\nSicherheit\n\n2,0\n\nUmwelt\n\n1,5\n\nADAC Urteil Autotest\n\n2,3\n\nAutokosten\n\n1,6\n\nsehr gut\n\n0,6 - 1,5\n\ngut\n\n1,6 - 2,5\n\nbefriedigend\n\n2,6 - 3,5\n\nausreichend\n\n3,6 - 4,5\n\nmangelhaft\n\n4,6 - 5,5 [...] \n# Fazit zum Toyota Yaris 1.5 Hybrid 116 Style CVT (09/20 - 01/24)\nDieses Verhalten bedeutet, dass beim Beschleunigen öfters ungewohnt hohe Drehzahlen auftreten - der im neuen Yaris werkelnde Dreizylinder dröhnt dann aber zumindest nicht mehr so stark wie der Vierzylinder im Vorgänger. Wirklich leise ist der Yaris aber bei höherer Last und Geschwindigkeiten immer noch nicht. Bei niedrigen Geschwindigkeiten kann man durch die immerhin 1,5 kWh fassende Lithium-Ionen-Batterie kurze Strecken elektrisch zurücklegen. [...] Außen und innen präsentiert sich die neue Yaris-Generation deutlich frischer, auch fahrdynamischer ist der Kleinwagen geworden. Die serienmäßige Ausstattung an Assistenzsystemen ist umfangreich, auch ansonsten ist der Yaris ziemlich gut ausstaffiert - kostet aber als Hybrid Style schon an die 24.500 Euro. Als Schnäppchen geht er so nicht mehr durch, kann es in Sachen Ausstattung und beim Verbrauch aber mit jeder Kleinwagen-Konkurrenz aufnehmen.",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris/xp21/313319"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-20T17:20:25.001008+00:00",
+      "make": "Volkswagen",
+      "model": "Golf",
+      "year": 2018,
+      "engine": "1.5 TSI Evo",
+      "sourceName": "What Car? Reliability Survey",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Used Volkswagen Golf Estate 2020-present review - reliability & common problems | What Car?",
+      "snippet": "# Used Volkswagen Golf Estate 2020-present reliability review\n## What should I look for in a used Volkswagen Golf?\nMost of the Mk8 Golf’s issues relate to the touchscreen infotainment system, which can fail to respond quickly or even fail completely. It's worth checking with your local dealer if any remedial work has been carried out on the Golf you are thinking of buying.\n\n### What are the most common problems with a used Volkswagen Golf?\n\nThere have been two recall notices so far:\n\nReason for recall\n\nOn affected vehicles the e-call service may not function [...] How the manufacturer will repair: Update the Online Control Unit software on the affected vehicle.\n\nNumber of affected vehicles: 4630\n\nReason for recall\n\nFaulty crash sensors for airbag and restraint systems may have been fitted in the front doors.\n\nHow the manufacturer will repair: The crash sensors in the front doors are to be checked and if necessary replaced.\n\nNumber of affected vehicles: 124\n\nReason for recall [...] How the manufacturer will repair: A check of the installation of the heat protection mat on affected vehicles will be conducted. If necessary the correct heat shield condition will be restored and the damaged components will be replaced.\n\nNumber of affected vehicles: 26,721\n\nReason for recall\n\nThe bolted connection of the pull rod between the electromechanical brake servo and brake pedal may come loose resulting in a loss of all service braking ability.",
+      "sourceUrl": "https://www.whatcar.com/volkswagen/golf/estate/used-review/n25936/reliability"
     }
   ],
   "latestUpdate": {
-    "id": "2026-12-20T04:58:14.893878+00:00",
-    "updatedAt": "2026-12-20T04:58:14.893878+00:00",
-    "addedCount": 5,
-    "summary": "Trovate 5 nuove fonti ufficiali per Opel Corsa, in verifica.",
+    "id": "2026-12-20T17:20:25.001008+00:00",
+    "updatedAt": "2026-12-20T17:20:25.001008+00:00",
+    "addedCount": 1,
+    "summary": "Trovate 1 nuove fonti ufficiali per Toyota Yaris, in verifica.",
     "details": [
-      "Ministero delle infrastrutture e dei trasporti: https://www.mit.gov.it/sites/default/files/media/documentazione/2017-03/Bollettino%20semestrale%20di%20richiamo%20dei%20veicoli%20difettosi%20n.31.pdf",
-      "Ministero delle infrastrutture e dei trasporti: https://mit.gov.it/sites/default/files/media/documentazione/2017-03/Bollettino%20semestrale%20di%20richiamo%20dei%20veicoli%20difettosi%20n.30.pdf",
-      "Ministero delle infrastrutture e dei trasporti: https://www.mit.gov.it/nfsmitgov/files/media/documentazione/2022-10/Bollettino_semestrale_di_richiamo_dei_v_tosi___n_17_2009.pdf",
-      "Ministero delle infrastrutture e dei trasporti: https://www.mit.gov.it/nfsmitgov/files/media/documentazione/2022-10/Bollettino_semestrale_di_richiamo_dei_v_tosi___n_20_2011.pdf",
-      "Opel Italia: Assistenza Opel | Garanzia | Opel Italia"
+      "Toyota Italia: Revisione stilistica e ancora più tecnologia per l’iconica Yaris di Toyota"
     ],
     "sources": [
-      "https://www.mit.gov.it/sites/default/files/media/documentazione/2017-03/Bollettino%20semestrale%20di%20richiamo%20dei%20veicoli%20difettosi%20n.31.pdf",
-      "https://mit.gov.it/sites/default/files/media/documentazione/2017-03/Bollettino%20semestrale%20di%20richiamo%20dei%20veicoli%20difettosi%20n.30.pdf",
-      "https://www.mit.gov.it/nfsmitgov/files/media/documentazione/2022-10/Bollettino_semestrale_di_richiamo_dei_v_tosi___n_17_2009.pdf",
-      "https://www.mit.gov.it/nfsmitgov/files/media/documentazione/2022-10/Bollettino_semestrale_di_richiamo_dei_v_tosi___n_20_2011.pdf",
-      "https://www.opel.it/owners/flexcare2/termini-di-garanzia-opel/esclusioni.html"
+      "https://newsroom.toyota.it/revisione-stilistica-e-ancora-piu-tecnologia-per-liconica-yaris-di-toyota"
     ],
     "vehicles": [
       {
-        "make": "Opel",
-        "model": "Corsa"
+        "make": "Toyota",
+        "model": "Yaris"
       }
     ]
   }
