@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T04:58:14.893878+00:00",
-  "cursor": 23,
+  "updatedAt": "2026-12-20T12:13:27.711582+00:00",
+  "cursor": 26,
   "candidates": [
     {
       "status": "approved",
@@ -8383,6 +8383,76 @@
       "title": "Assistenza Opel | Garanzia | Opel Italia",
       "snippet": "* + Auto neopatentati\n  + Pronta Consegna\n  + Valuta il tuo usato\n  + 100% ElettricoBenzinaHybridGSE\n  + 100% ElettricoBenzinaHybridGSE\n  + Nuovo Frontera\n100% ElettricoHybrid\n  + Nuova Astra\n100% ElettricoDieselHybridPlug-in Hybrid\n  + Nuova Astra Sports Tourer\n100% ElettricoDieselPlug-in Hybrid\n  + Nuovo Grandland\n100% ElettricoHybridPlug-in Hybrid\n  + Combo Electric\n100% Elettrico\n  + 100% ElettricoDiesel\n  + GSe\nGSE\n  + Corsa\n100% ElettricoBenzinaHybrid\n  + Corsa GSE\n100% ElettricoGSE [...] Garanzia Opel\n\n## Termini di garanzia Opel\n\nLa presente garanzia del Costruttore non inficia in alcun modo i diritti legali dell'Acquirente nei confronti del Venditore e fornisce indicazioni supplementari a quelle offerte dal Venditore nell'ambito del contratto di vendita. Eventuali richieste in garanzia, in particolare per un difetto riscontrato nel veicolo, avanzate dall'Acquirente al Concessionario Venditore Opel, non vengono invalidate dalla presente garanzia. [...] \n\n## Esclusioni\n1. Manutenzione programmata / non programmata, parti di consumo\nLa presente garanzia non copre gli interventi di manutenzi",
       "sourceUrl": "https://www.opel.it/owners/flexcare2/termini-di-garanzia-opel/esclusioni.html"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-20T12:13:27.711582+00:00",
+      "make": "Renault",
+      "model": "Captur",
+      "year": 2015,
+      "engine": "1.2 TCe",
+      "sourceName": "Forum Auto Caradisiac",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Problème Boite de vitesse EDC sur Renault Captur 1.2 tce 2014.",
+      "snippet": "# populaires\nImage 5\nPour la future génération de son ludospace Citroën Berlingo, la marque aux chevrons pourrait s’inspirer librement du concept-car Citroën ELO.\n\nEssais\n\nTous les essaisTous les comparatifs\n\n### Essais par catégories\n\nCitadinesMoyennes berlinesGrandes berlinesBreaksMonospaces4x4, SUV et crossoversCoupésCabrioletsVoitures hybridesVoitures électriquesPick-upUtilitairesMotos\n\n### a la une\n\nImage 6\nLa Renault 4 E-Tech met le cap Plein Sud [...] Image 7\nEssai Polestar 5 : l'alternative crédible à la Porsche Taycan ?\n\nImage 8\nMais comment la Ferrari Amalfi peut-elle devenir aussi sauvage?\n\nImage 9\nPourquoi le nouveau pick-up Toyota Hilux se vendra beaucoup plus en diesel qu’en électrique\n\nGuide d'achat\n\n### Tous les guides d'achat\n\nAccueilGuide d'achat neufAvis de propriétairesFiches techniquesFiches fiabilitéPromos des constructeursVoitures de fonction [...] \n\n# fiabilité\nImage 10\nPeut-on accorder une confiance aveugle à un Hyundai Tucson d’occasion?\n\n### guide d'achat\n\nImage 11\nLa troisième génération du Jeep Compass change du tout au tout et devient encore plus désirable. Pour tout connaître de ce modèle, voici son guide d’achat.\n\nImage 12\n[Vous cherchez un SUV familial, performa",
+      "sourceUrl": "https://forum-auto.caradisiac.com/topic/659735-probl%C3%A8me-boite-de-vitesse-edc-sur-renault-captur-12-tce-2014"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-20T12:13:27.711582+00:00",
+      "make": "Renault",
+      "model": "Captur",
+      "year": 2015,
+      "engine": "1.2 TCe",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Renault Captur ENERGY TCe 130 GPF Intens (01/19 - 12/19): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Technische Daten des Renault Captur ENERGY TCe 130 GPF Intens (01/19 - 12/19)\n## Allgemein\n| Kategorie | Herstellerangabe |\n|---|---|\n| Marke | Renault |\n| Modell | Captur ENERGY TCe 130 GPF |\n| Typ | Intens |\n| Baureihe | Captur (R) (03/17 - 12/19) |\n| Herstellerinterne Baureihenbezeichnung | R |\n| Modellstart | 01/19 |\n| Modellende | 12/19 |\n| Baureihenstart | 03/17 |\n| Baureihenende | 12/19 |\n| HSN/TSN Schlüsselnummern | 3333/BJP |\n| KFZ-Steuer ohne Befreiung/Jahr (kann durch WLTP abweichen) | 128 Euro |\n| CO2-Effizienzklasse | C |\n| Grundpreis | 22200 Euro | [...] \n## Messwerte Hersteller\n| Kategorie | Herstellerangabe |\n|---|---|\n| Beschleunigung 0-100km/h | 10,2 s |\n| Höchstgeschwindigkeit | 200 km/h |\n| Fahrgeräusch | 68 dB |\n| Verbrauch Innerorts (NEFZ) | 7,1 l/100 km |\n| Verbrauch Außerorts (NEFZ) | 4,8 l/100 km |\n| Verbrauch Gesamt (NEFZ) | 5,6 l/100 km |\n| CO2-Wert (NEFZ) | 128 g/km |\n| CO2-Wert kombiniert (WLTP) | 145 g/km |\n| Tankgröße | 45,0 l | [...] \n## Sicherheitsausstattung\n| Kategorie | Herstellerangabe |\n|---|---|\n| Isofix - Bezeichnung | Vorn und hinten |\n| ABS | Serie |\n| Bremsassistent | Serie |\n| Bremsassistent - Bezeichnung | Bremsassistent |\n| Antriebsschlupfregelung | Serie |\n| Antriebsschlupfregelung - Bezeichnung | Antriebsschlupfregelung |\n| Fahrdynamikregelung | Serie |\n| Fahrdynamikregelung - Bezeichnung | Elektronisches Stabilitätsprogramm |",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/captur/i-facelift/297219"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-20T12:13:27.711582+00:00",
+      "make": "Renault",
+      "model": "Captur",
+      "year": 2015,
+      "engine": "1.2 TCe",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Renault Captur TCe 140 GPF Zen EDC (01/21 - 05/22): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Technische Daten des Renault Captur TCe 140 GPF Zen EDC (01/21 - 05/22)\n## Allgemein\n| Kategorie | Herstellerangabe |\n|---|---|\n| Marke | Renault |\n| Modell | Captur TCe 140 GPF |\n| Typ | Zen EDC |\n| Baureihe | Captur (RJB) (01/20 - 04/24) |\n| Herstellerinterne Baureihenbezeichnung | RJB |\n| Modellstart | 01/21 |\n| Modellende | 05/22 |\n| Baureihenstart | 01/20 |\n| Baureihenende | 04/24 |\n| HSN/TSN Schlüsselnummern | 3333/BOK |\n| KFZ-Steuer ohne Befreiung/Jahr (kann durch WLTP abweichen) | 103 Euro |\n| CO2-Effizienzklasse | B |\n| Grundpreis | 26150 Euro | [...] \n## Motor und Antrieb\n| Kategorie | Herstellerangabe |\n|---|---|\n| Anzahl Ventile (Verbrennungsmotor) | 4 |\n| Hubraum (Verbrennungsmotor) | 1332 ccm |\n| Leistung / Drehmoment (Verbrennungsmotor) | 103 kW (140 PS) / 260 Nm |\n| Leistung maximal bei U/min. (Verbrennungsmotor) | 4500 U/min |\n| Drehmoment maximal bei U/min. (Verbrennungsmotor) | 1750 U/min |\n| Start-/Stopp-Automatik (Verbrennungsmotor) | Serie | [...] \n## Messwerte Hersteller\n| Kategorie | Herstellerangabe |\n|---|---|\n| Beschleunigung 0-100km/h | 9,2 s |\n| Höchstgeschwindigkeit | 196 km/h |\n| Fahrgeräusch | 68 dB |\n| Verbrauch Innerorts (NEFZ) | 6,5 l/100 km |\n| Verbrauch Außerorts (NEFZ) | 4,6 l/100 km |\n| Verbrauch Gesamt (NEFZ) | 5,3 l/100 km |\n| CO2-Wert (NEFZ) | 121 g/km |\n| CO2-Wert kombiniert (WLTP) | 131 g/km |\n| Tankgröße | 48,0 l |",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/captur/ii/319416"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-20T12:13:27.711582+00:00",
+      "make": "Renault",
+      "model": "Clio",
+      "year": 2018,
+      "engine": "0.9 TCe",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Renault Clio Grandtour dCi 85 FAP Luxe (05/09 - 10/10): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Technische Daten des Renault Clio Grandtour dCi 85 FAP Luxe (05/09 - 10/10)\n## Messwerte Hersteller\n| Kategorie | Herstellerangabe |\n|---|---|\n| Beschleunigung 0-100km/h | 13,4 s |\n| Höchstgeschwindigkeit | 174 km/h |\n| Fahrgeräusch | 72 dB |\n| Verbrauch Innerorts (NEFZ) | 5,7 l/100 km |\n| Verbrauch Außerorts (NEFZ) | 4,2 l/100 km |\n| Verbrauch Gesamt (NEFZ) | 4,7 l/100 km |\n| CO2-Wert (NEFZ) | 124 g/km |\n| Tankgröße | 55,0 l | [...] \n## Herstellergarantien\n| Kategorie | Herstellerangabe |\n|---|---|\n| Garantie (Fahrzeug) | 2 Jahre |\n| Lackgarantie | 3 Jahre |\n| Durchrostung | 12 Jahre |\n| Zusätzliche Garantien | Mobilitätsgarantie: lebenslang europaweit unter Einhaltung aller Inspektionen; |\n| Sonstiges | Mögliche Zusatzgarantien: Renault Plus Garantie (RPG) und Renault Komfort Service Vertrag (RKS) | [...] \n# Testergebnisse von ähnlichen Autos\nHier finden Sie eine Übersicht aller Autotests aus derselben Baureihengeneration wie das ausgewählte Fahrzeug.\n\nRenault Clio TCe 100 Luxe (5-Türer)\n\nRenault Clio Grandtour dCi 85 FAP Luxe\n\n2 ähnliche Fahrzeugeim ADAC Autotest\n\nADAC Urteil Autotest\n\nAutokosten\n\nRenault Clio TCe 100 Luxe (5-Türer)\n\nRenault Clio Grandtour dCi 85 FAP Luxe\n\nsehr gut\n\n0,6 - 1,5\n\ngut\n\n1,6 - 2,5\n\nbefriedigend\n\n2,6 - 3,5\n\nausreichend\n\n3,6 - 4,5\n\nmangelhaft\n\n4,6 - 5,5",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/iii-facelift/218771"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-20T12:13:27.711582+00:00",
+      "make": "SEAT",
+      "model": "Leon",
+      "year": 2017,
+      "engine": "1.4 TSI",
+      "sourceName": "What Car? Reliability Survey",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Used Seat Leon ST 2013-2020 reliability | What Car?",
+      "snippet": "# Used Seat Leon ST 2013-2020 reliability review\n## What should I look for in a used SEAT Leon?\nThe only recall for the Leon ST concerns potentially fault child locks on cars built between November 2015 and April 2016.\n\n### What are the most common problems with a used SEAT Leon?\n\nThe VW Group mechanicals are proving robust in the Leon ST, so as long as the car has been serviced to schedule you shouldn't have any problems with the engine, clutch or gearbox. [...] If you're after an automatic it's worth bearing in mind that the VW Group did experience some issues with the seven-speed unit used on the smaller petrol engines at launch. While there aren't a significant number of reports of problems with Seat Leons, for peace of mind it might still be worth opting for the six-speed unit that featured on the larger engines instead (bear in mind this needs an oil change every three years). [...] \n## Used Seat Leon reliability: the owners' view\nSeveral owners reported issues with the infotainment system, dashboard warning lights and electrical faults, some of which required repeated trips to the dealership to resolve. A number of diesel owners mentioned problems with the emissions system and sensors, while a few petrol models suffered from turbocharger and engine management faults.",
+      "sourceUrl": "https://www.whatcar.com/seat/leon/estate/used-review/n17410/reliability"
     }
   ],
   "latestUpdate": {
