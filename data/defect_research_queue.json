@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T17:20:25.001008+00:00",
-  "cursor": 0,
+  "updatedAt": "2026-12-20T21:35:48.126002+00:00",
+  "cursor": 3,
   "candidates": [
     {
       "status": "approved",
@@ -8495,6 +8495,48 @@
       "title": "Used Volkswagen Golf Estate 2020-present review - reliability & common problems | What Car?",
       "snippet": "# Used Volkswagen Golf Estate 2020-present reliability review\n## What should I look for in a used Volkswagen Golf?\nMost of the Mk8 Golf’s issues relate to the touchscreen infotainment system, which can fail to respond quickly or even fail completely. It's worth checking with your local dealer if any remedial work has been carried out on the Golf you are thinking of buying.\n\n### What are the most common problems with a used Volkswagen Golf?\n\nThere have been two recall notices so far:\n\nReason for recall\n\nOn affected vehicles the e-call service may not function [...] How the manufacturer will repair: Update the Online Control Unit software on the affected vehicle.\n\nNumber of affected vehicles: 4630\n\nReason for recall\n\nFaulty crash sensors for airbag and restraint systems may have been fitted in the front doors.\n\nHow the manufacturer will repair: The crash sensors in the front doors are to be checked and if necessary replaced.\n\nNumber of affected vehicles: 124\n\nReason for recall [...] How the manufacturer will repair: A check of the installation of the heat protection mat on affected vehicles will be conducted. If necessary the correct heat shield condition will be restored and the damaged components will be replaced.\n\nNumber of affected vehicles: 26,721\n\nReason for recall\n\nThe bolted connection of the pull rod between the electromechanical brake servo and brake pedal may come loose resulting in a loss of all service braking ability.",
       "sourceUrl": "https://www.whatcar.com/volkswagen/golf/estate/used-review/n25936/reliability"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-20T21:35:48.126002+00:00",
+      "make": "Audi",
+      "model": "A1",
+      "year": 2011,
+      "engine": "1.6 TDI CAYB",
+      "sourceName": "What Car? Reliability Survey",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Used Audi A1 2010-2018 reliability | What Car?",
+      "snippet": "# Used Audi A1 2010-2018 reliability review\n## What should I look for in a used Audi A1?\n### What are the most common problems with a used Audi A1?\nThe A1 is offered with a 1.6-litre diesel engine that is fitted with a diesel particulate filter (DPF). As the A1 is primarily designed as a town car, it is unlikely that many owners will have taken their cars on frequent motorway journeys to ensure the DPF can regenerate, as this process is only triggered at high speed. Check how the previous owner has used the car if you are unsure, as a clogged-up DPF can be costly to replace. [...] \n### Bluetooth glitches\nSome owner have also reported that the Bluetooth system misbehaves from time to time, which means you are not able to connect your phone to the car. There have been some niggly electrical faults, but nothing truly major.\n\nClick here for more information. Contact your local Audi dealer if you believe your vehicle is involved in a recall.\n\n### Is a used Audi A1 reliable?\n\nAudi A1 rear seats [...] The 2010-2018 Audi A1 is generally reliable. It didn't appear in our latest What Car?, but, in previous ones, it tended to place either mid-table or towards the top. It should be similarly reliable to the rival Ford Fiesta and Mini Hatch.\n\nHowever, this A1's replacement, the 2018-present Audi A1, has had some reliability issues over the years. However, in our 2026 What Car? Reliability Survey. it scored an excellent 96.4% and finished in 10th place out of 31 cars in the small car class.",
+      "sourceUrl": "https://www.whatcar.com/audi/a1/hatchback/used-review/n223/reliability"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-20T21:35:48.126002+00:00",
+      "make": "Audi",
+      "model": "A1",
+      "year": 2011,
+      "engine": "1.6 TDI CAYB",
+      "sourceName": "Forum Audi",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Les problèmes de consommation d'huile sur l'Audi A1 (Page 1) / A1 / Forum-audi.com",
+      "snippet": "# #1 26-02-2021 12:47:05\n## Les problèmes de consommation d'huile sur l'Audi A1\nCe genre de défaillance est récurrent sur des moteurs gés, mais ce modèle en phase 1 commercialisé en 2010, a connu des problèmes arrivés prématurément.\n\nL’huile moteur : pourquoi est-elle indispensable ? [...] Peu de temps après sa commercialisation au début de la décennie précédente, la phase 1 de la petite A1 a fait parler d’elle pour ses problèmes de consommation d’huile moteur. En effet, de nombreux propriétaires se sont plaints après avoir effectué leur rodage alors que le témoin d’alerte du niveau d’huile se soit allumé prématurément. Il s’est vite avéré que faire l’appoint d’huile n’était pas suffisant et que le problème se répétait 2 000 km après. [...] \n- Le joint de culasse : S’il y a un défaut d’étanchéité, l’huile peut passer dans la chambre de combustion. Les signes avant-coureurs sont marqués par des pertes de puissance et d’une épaisse fumée blanche qui s’évacue du pot d’échappement.",
+      "sourceUrl": "https://www.forum-audi.com/topic-4827-les-problemes-de-consommation-d-huile-sur-l-audi-a1.html"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-20T21:35:48.126002+00:00",
+      "make": "Audi",
+      "model": "A1",
+      "year": 2011,
+      "engine": "1.6 TDI CAYB",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "ADAC Gebrauchtwageninformation",
+      "snippet": "# Gebrauchtwageninfo\n## Audi A1 (2010-2018) Benziner\nAußerdem erfreuen beim Fahren die problemlose Bedienung, die rückmeldungsfreudige Lenkung und die präzise Schaltung. Der beschwerte Zustieg in den Fond ist ein Nachteil dieses Konzepts – der etwas praktischere Fünftürer kam erst 2012 auf den Markt. Das Platzangebot hinten und im Kofferraum bleibt aber auch mit fünf Türen überschaubar. Im TÜV-Mängelreport schneidet der Audi A1 weit überdurchschnittlich als eines der besten Autos der Kleinwagenklasse ab. [...] \n||Mängel und Allgemein||<sub>De</sub>R ü<sub>udiA</sub>c kr A|r u<sub>chn</sub>f e1 s unter den Kleinwagen. Problematisch sind lediglich vereinzelter Ölverlust sowie oft verschlisse-ne Bremsbauteilen. In der ADAC Pannenstatistik kommt der A1 ebenfalls auf sehr gute Werte und gilt damit als zuverlässig. Pannenschwerpunkte waren:|eidet im TÜV-Mängelreport sehr gut ab und erreicht eines der besten Ergebnise|||\n|---|---|---|---|---|---|---|---|\n [...] \n| Häufige |  |  | Zündkabel (Hochspannungskabel, 2011) |\n| Bauteilfehler Rückrufe |  | 3/2017 Weitere und neuere Rückrufe finden Sie unter | : Zündpillen für Airbags und Gurtstraffer wurden nicht richtig befüllt und könnten daher beim Auslösen nicht richtig zünden, was die Verletzungsgefahr bei einem Unfall erhöht. Die be- troffenen Airbags und Gurtstraffer werden ausgetauscht. Die Aktion ist für die Kunden kosten- los. Dauer in der Werkstatt: Stark variierend, abhängig davon, was am Fzg.",
+      "sourceUrl": "https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0182-audi-a1-2010-2018-benziner-bericht.pdf"
     }
   ],
   "latestUpdate": {
