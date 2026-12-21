@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T05:39:03.239911+00:00",
-  "cursor": 6,
+  "updatedAt": "2026-12-21T15:17:20.864702+00:00",
+  "cursor": 9,
   "candidates": [
     {
       "status": "approved",
@@ -8621,23 +8621,205 @@
       "title": "BMW Serie 1 F20/F21 - Consiglio Problemi DPF | BMWpassion forum e blog",
       "snippet": "Buongiorno a tutti, Apro questa discussione per raccontarvi il mio problema e chiedervi cortesemente un parere. Ad Agosto 2017 ho acquistato una 118Diesel F20 immatricolata 08/2016 km zero a un prezzo molto conveniente per le dotazioni offerte. Purtroppo è stato un grosso errore dato dalla mia ignoranza, in quanto percorro circa 15.000 km all'anno (principalmente urbani) e, da un po' di tempo, sto avendo problemi con le rigenerazioni DPF fallite e con la conseguente contaminazione dell'olio con [...] Le macchine conviene sempre rivenderle a privati in genere, con i concessionari e commercianti ci si rimette quasi sempre qualcosa.\n\nB47 e' il motore (2000cc diesel), 26g sono i grammi di particolato raccolti dopo i quali la centralina avvia la rigenerazione, 26.5g per l'esattezza. Il B47 rigenera anche in citta' al semaforo, basta che una volta in temperatura (75 gradi) l'auto rimanga in moto il tempo sufficiente per rigenerare (10 minuti o poco piu'). [...] Il problema nel mio caso non è solo la rigenerazione parzialmente fallita in sé, ma il fatto che del gasolio incombusto finisca nell'olio, contaminandolo. Questo mi costringerebbe comunque ad un cambio olio + filtro con una periodicità follemente breve per evitare di buttare la macchina...",
       "sourceUrl": "https://www.bmwpassion.com/forum/threads/consiglio-problemi-dpf.376670"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-21T15:17:20.864702+00:00",
+      "make": "Citroen",
+      "model": "C3",
+      "year": 2019,
+      "engine": "1.2 PureTech",
+      "sourceName": "Citroën-Club Italia",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Citroën-Club e DS Forum • Leggi argomento - Richiamo 220.000 motori PureTech - codice richiamo: HFC",
+      "snippet": "# Richiamo 220.000 motori PureTech - codice richiamo: HFC\n| Autore | Messaggio |\n| --- | --- |\nil link dell'articolo tradotto in italiano. Parte delle problematiche, come quelle della cinghia di trasmissione, mi erano già note, ma l'articolo che indico sviscera il tutto con molti dettagli.  Sarebbe interessante avere l'elenco completo delle auto richiamate che includono, chiaramente, vari modelli PSA.   ... 04390.html  Insomma, c'è da discuterne, il PureTech è un motore incredibile in termini di elasticità, consumi e prestazioni, ma non sembra esente [...] \n|  |  |  |\n| --- | --- | --- |\n|  |  |  | --- |  | Average Member |  | Iscritto il: 7 novembre 2013, 21:53 Messaggi: 113  Provincia: PI - Pisa  La mia auto: C3 Puretech 110cv EAT6 Shine (2019)  Altre: 2Cv6 Charleston (1983)                 Non connesso |  |  |  |  | --- | --- |  | Il richiamo è relativo ai primi Puretech, speriamo che dalle euro6d temp i problemi siano stati risolti.   Inviato dal mio iPad utilizzando Tapatalk |  |  | --- |\n| Top | Profilo | [...] \ndue pagine. Sulla prima, ben evidente, è il messaggio che la campagna di richiamo è stata comunicata al Ministero dei Trasporti, il codice è HFC.  Sempre sulla prima pagina è specificato che è necessario aggiornare il software del sistema di assistenza in frenata e che devono essere |",
+      "sourceUrl": "https://www.citroen-club.it/forum/viewtopic.php?p=532538"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-21T15:17:20.864702+00:00",
+      "make": "Citroen",
+      "model": "C3",
+      "year": 2019,
+      "engine": "1.2 PureTech",
+      "sourceName": "Citroen Italia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Campagna di Richiamo Citroen Airbag Takata | Citroen IT",
+      "snippet": "* + Configura e ordina\n  + Pronta consegna\n  + Valuta il tuo usato\n  + Auto usate Spoticar\n  + Nuova Ami\n  + ElettricaBenzinaIbrida\n  + Nuovo Suv C3 Aircross\nElettricaBenzinaIbrida\n  + ElettricaBenzinaIbrida\n  + C4 X\nElettricaBenzinaIbrida\n  + Nuovo SUV C5 Aircross\nElettricaPlug-in HybridIbrida\n  + C5 X\n  + Nuovo Berlingo\nElettricaDiesel\n  + Nuovo Spacetourer\nElettricaDiesel\n  + CONCEPT CAR\n  + Ami Buggy Vision\nCONCEPT CAR\n  + Formula E\nCITROËN RACING\n  + Ami Buggy Rip Curl Vision\nElettrica [...] Elettrica\n* + - Offerte Privati\n    - Offerte Business\n  + Offerte Veicoli commerciali\n  + Servizi\n  + Auto usate Spoticar\n  + - Soluzioni Privati\n    - Soluzioni Business\n  + Servizi Assicurativi\n  + - Soluzioni Privati\n    - Soluzioni Business\n  + MyCitroën [...] \n    - Garanzia estesa per motori Puretech 1.0 e 1.2\n    - Garanzia estesa per motori Diesel 1.5 Blue HDI\n  + Garanzia estesa We Care\n  + Compra accessori\n  + - Pezzi di ricambio\n    - Aggiornamento Mappe\n    - Richiedi un preventivo online\n    - Trova un riparatore autorizzato\n    - Richiedi un certificato di conformità (COC)\n    - App MyCitroën\n    - Campagne di richiamo\n    - Campagna di richiamo motori 1.5 BlueHDI\n    - Takata Airbags\n  + Appuntamento online",
+      "sourceUrl": "http://citroen.it/post-vendita/garanzia/campagna-di-richiamo-takata-airbags.html"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-21T15:17:20.864702+00:00",
+      "make": "Citroen",
+      "model": "C3",
+      "year": 2019,
+      "engine": "1.2 PureTech",
+      "sourceName": "Citroën-Club Italia",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Citroën-Club e DS Forum • Leggi argomento - Difetti nuova citroen c3 aircross",
+      "snippet": "Portale    Forum    Chi siamo    Notizie ed articoli    Ricordi    Utilitá e svago    Iscrizione\n\n#\n\n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n\n--- | --- | Indice | Login\n\nOggi è 27 gennaio 2026, 4:18\n\nMessaggi senza risposta | Argomenti attivi\n\n  \n\nIndice » DISCUSSIONI E AREA TECNICA » Vetture Citroën » C3 Aircross » C3 Aircross | Argomenti a Carattere Tecnico  Tutti gli orari sono UTC + 1 ora [ ora legale ] [...] \n# Difetti nuova citroen c3 aircross\n| Autore | Messaggio |\n| --- | --- |\nauto non ha problemi nell inserimento delle marce e fila via liscia. Da un primo contatto con l officina citroen mi hanno parlato di un problema o difetto che non comporta nessun calo di prestazioni, ho preso comunque appuntamento perché l auto per un mese era perfetta, quel rumore è come un pugno allo stomaco. |  |  | --- | [...] \n|  |  |  |\n| --- | --- | --- |\nprima è rivolgersi ad un altra officina autorizzata, perché le assistenze non sono tutte uguali (o meglio le persone non sono tutte competenti o disponibili ugualmente).  La seconda, nel caso di ulteriore insuccesso, è coinvolgere il servizio clienti invitandolo a trovare una soluzione, descrivendo loro dettagliatamente la questione con date e nomi, allegando foto della documentazione cartacea che testimonia che ti sei mosso seguendo i canali ufficiali, in modo",
+      "sourceUrl": "https://www.citroen-club.it/forum/viewtopic.php?t=39488"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-21T15:17:20.864702+00:00",
+      "make": "Citroen",
+      "model": "C3",
+      "year": 2019,
+      "engine": "1.2 PureTech",
+      "sourceName": "Passione Peugeot Auto Club Italia",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Campagna Richiamo KGH - Pagina 3 - Passione Peugeot Auto Club Italia - FORUM",
+      "snippet": "# Passione Peugeot Auto Club Italia - FORUM\n## Campagna Richiamo KGH\n### Re: Campagna Richiamo KGH\nPartner 1,6 Hdi 90hp 263k km :10/2008  \n C3 Aircross 1,2 Puretech 110hp EAT6 121k km :05/2018 Immagine  \n Ex Citroen C3 Elegance 1,1 60hp 47k km :10/2006  \n Ex Citroen C3 Picasso Exclusive 1,6 Hdi 92hp 72k km : 08/2014 Immagine  \n Ex Fiat scudo JLX 1.9TD 90hp :12/1996 149k km  \n App MyCitroen r. 1.51.1 associata a Samsung A51 con Android 13 e NAC WAVE2\n\nTop\n\nnaga\n:   Peugeottista curioso\n:   Messaggi: 4\n:   Iscritto il: 15/02/2023, 16:13\n\nMessaggio da naga »",
+      "sourceUrl": "https://www.forumpassionepeugeot.it/viewtopic.php?t=123331&start=30"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-21T15:17:20.864702+00:00",
+      "make": "Dacia",
+      "model": "Duster",
+      "year": 2018,
+      "engine": "1.5 dCi",
+      "sourceName": "Comunita Dacia",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Forum DACIA : Panne de la direction - Forum DACIA 5542987",
+      "snippet": "Pilote de la participationljon26543465\n\nLe Dacia Duster 2020, équipé du moteur 1.5 dCi (Phase 2), peut présenter des problèmes liés à la direction assistée, notamment des anomalies comme l'allumage du témoin rouge de direction ou du voyant orange de l'ESP, une perte de fonction ESP, un choc lorsque la direction atteint sa butée, ou une perte d'assistance en manœuvre. [...] Ces dysfonctionnements sont attribués à un défaut dans la mémoire du calculateur de direction assistée, corrigé par une reprogrammation. Cette campagne de rappel concernait environ 33 172 exemplaires du Duster II produits jusqu'au 5 janvier 2018. Bien que cette action ait été lancée en 2019, elle reste pertinente pour les véhicules de cette période, y compris certains modèles 2020, selon leur date de fabrication. [...] En poursuivant votre navigation, vous acceptez l'utilisation des cookies pour vous proposer des services et des offres adaptés à vos centres d'intérêts et réaliser des statistiques. Pour en savoir plus,\n\ncliquez ici.Dacia\n\n###### Questions/Réponses\n\nDacia Duster\n\n### Dacia Duster - L'authentique SUV\n\nRejoindre\n\n# Panne de la direction\n\nAide précieuseJoffrey\n\nBonjour à tous\n\nJ'ai un duster 2020 1.5 dci phase 2\n\nAlors que j'étais en train de rouler la voiture s'est coupée.",
+      "sourceUrl": "https://communaute.dacia.fr/forum/DACIA/DACIA-DUSTER/PANNE-DE-LA-DIRECTION/5542987/188999"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-21T15:17:20.864702+00:00",
+      "make": "Dacia",
+      "model": "Duster",
+      "year": 2018,
+      "engine": "1.5 dCi",
+      "sourceName": "Comunita Dacia",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "https://communaute.dacia.fr/forum/DACIA/DACIA-DUSTER/PROBLEME-PUISSANCE--ACCELERATION-DCI-115/3981047/188999",
+      "snippet": "# Consulter les 14 réponses à la question Problème puissance, accélération dci 115\nLa réponse de ces techniciens bureaucrates bien installé dans leur fauteuil est la suivante : Si ces problèmes sont sur les autres Duster vendus c'est que c'est normal.\n\nEn schématisant la réponse on arrive à : [...] Durant toute une année Renautl vends des Duster avec sur chacun d'eux une porte Blanche malgré la couleur du véhicule . Les propriétaires des Duster demande le changement de couleur pour uniformisé le véhicule. Ces « techniciens » répondent que ce défaut est normal car il se trouve sur tous les Duster vendus. [...] isOwnerTag.helperTextisOwnerTag.helperLinkToFaq    Le 17 septembre 2024 à 16:21     Bonjour, problème identique avec un duster 1.5DCI de 2018. Gros trou à l'accélération et grosse accélération dans les seconde qui suivent.\n\nPassage balise chez réparateur -> RAS\n\nChgt filtre à air et filtre à gasoil -> Idem\n\nQuelqu'un à une idée (EGR / Turbo, AdBlue...) ?\n\nJuste pour info, j'ai ma pompe de gavage qui tourne quasi tout le temps. Avez-vous aussi ce symptôme ? Répondre  0",
+      "sourceUrl": "https://communaute.dacia.fr/forum/DACIA/DACIA-DUSTER/PROBLEME-PUISSANCE--ACCELERATION-DCI-115/3981047/188999"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-21T15:17:20.864702+00:00",
+      "make": "Dacia",
+      "model": "Duster",
+      "year": 2018,
+      "engine": "1.5 dCi",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "ADAC Gebrauchtwageninformation",
+      "snippet": "# Gebrauchtwageninfo\n## Dacia Duster (2018-2024)\nDieser ist als einzige Benziner-Version auch mit Automatik zu haben.\n\nViele gebrauchte Duster haben einen 1.5 dCi Dieselmotor in unterschiedlichen Leistungsstufen an Bord. Die Basisversionen mit 90 bzw. 95 PS spielen auf dem Gebrauchtwagenmarkt so gut wie keine Rolle. Die stärkeren Versionen mit 109 oder 116 PS bringen den Duster ausreichend kräftig Schwung, sind sparsam und gelten als langlebig. [...] \n### Mängel und Rückrufe\n|Allgemein|Die Zuverlässigkeit des Dacia Duster liegt auf hohem Niveau. Das bescheinigt ihm die ADAC Pan‐ nenstatistik, in der fast alle Baujahre mit unterdurchschnittlichem Pannenaufkommen punk‐ ten. Anders sieht die Lage jedoch bei der Langzeitqualität aus. Laut TÜV-Report schaffen deut‐ lich weniger Duster als im Durchschnitt die HU ohne Mängel. Das liegt jedoch auch häufig an mangelhafter oder ausgebliebener Wartung und Pflege. [...] \nDarauf deuten hohe Fehlerquten bei der Beleuchtung hin. Für ausgeschlagene Lenkgelenke können die Besitzer dagegen nichts. Ähnlich sieht es bei häufigem Ölverlust aus.|\n|---|---|\n|Häufige|Starterbatterie (2018)|\n|Bauteilfehler Rückrufe|2/2019: Die Schweißverbindung des Pluspols ist im Fertigungsprozess des Zulieferers fehlerhaft ausgeführt worden. Auswirkung: Der Motor kann nicht gestartet werden. Abhilfe: Als vorbeugen‐ de Maßnahme wird die Batterie kontrolliert und ggf. ausgetauscht.",
+      "sourceUrl": "https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0543-dacia-duster-2018-2024-bericht.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-21T15:17:20.864702+00:00",
+      "make": "Dacia",
+      "model": "Duster",
+      "year": 2018,
+      "engine": "1.5 dCi",
+      "sourceName": "Comunita Dacia",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Forum DACIA : Voyant rouge stop allumé et problème démarrage - Forum DACIA 5478379",
+      "snippet": "###### Accueil\n\n###### Communauté Dacia Duster\n\n###### Questions/Réponses\n\nDacia Duster\n\n# Dacia Duster\n\n## Suv\n\n## DACIA\n\n-\n\n37917 membres\n\nVoir la description\n\n### Dacia Duster - L'authentique SUV\n\nRejoindre\n* Les questions de la communauté\n* Consultez la brochure\n* En savoir plus [...] \n# Voyant rouge stop allumé et problème démarrage\n## Consulter les 4 réponses à la question Voyant rouge stop allumé et problème démarrage\nProblème de démarreur (mais en général le voyant STOP n'apparaît pas en lien direct).\n\n    \n\n  Fusibles ou relais liés au démarrage/charge.\n\n    \n    \n    \n    \n\n  ?? Ce que tu peux faire toi-même rapidement :\n\n    \n\n  Vérifier l'état et la date de la batterie.\n\n    \n\n  Contrôler et nettoyer les cosses.\n\n    \n\n  Si tu as un multimètre : mesurer la tension de la batterie à l'arrêt (doit être autour de 12,5 V) et moteur allumé (13,8 à 14,5 V si l'alternateur charge bien). [...] \n##### isOwnerTag.helperTitle\n\n    isOwnerTag.helperTextisOwnerTag.helperLinkToFaq\n\n    Auteur(e)\n\n    Le à\n\n    @lyon21325262 La batterie est d'origine le véhicule est de 2019 c'est un Duster blue DCI 1.5 115 4X4 le démarreur fonctionne bien avec le booster mais sans à des faiblesses et se met à cliqueter\n* 1",
+      "sourceUrl": "https://communaute.dacia.fr/forum/DACIA/DACIA-DUSTER/VOYANT-ROUGE-STOP-ALLUME-ET-PROBLEME-DEMARRAGE/5478379/188999"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-21T15:17:20.864702+00:00",
+      "make": "Dacia",
+      "model": "Duster",
+      "year": 2018,
+      "engine": "1.5 dCi",
+      "sourceName": "Comunita Dacia",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Forum DACIA : Problème moteur 1,3 TCE 130 - Forum DACIA 3849811",
+      "snippet": "# Problème moteur 1,3 TCE 130\nJe suis un nouveau membre et propriétaire d'un Duster 1,3 TCE 130.\n\nLe jour de la livraison, après 50 km de route et après avoir coupé\n\nle stop and start, un message apparaît \" Faites vérifier le stop and start\" suivi de l'allumage du voyant moteur avec un nouveau message \"défaillance du système anti pollution\".\n\nLe lendemain de la livraison un samedi matin, une dépanneuse est venue récupérer le véhicule.\n\nVerdict, une pièce à remplacer ainsi qu'une reprogrammation à effectuer. [...] Milieu de semaine suivante la concession me rappelle en l'informant que véhicule était prêt.\n\nAprès 10 km de route il m'arrive à nouveau la même panne.\n\nRetour à la concession et nouveau diagnostic, il faut remplacer une nouvelle pièce.\n\nDepuis j'attends toujours le retour de mon Duster.\n\nJe ne sais plus quoi faire, avez-vous eu ce genre de problèmes ???\n\nSi vous avez des conseils ou des idées n'hésitez pas.\n\nMerci d'avance.\n\nCordialement Christophe. [...] \n## Consulter les 5 réponses à la question Problème moteur 1,3 TCE 130\nQu'est ce que ça a donné de ton côté?\n\n##### isOwnerTag.helperTitle\n\nisOwnerTag.helperText isOwnerTag.helperLinkToFaq\n\nBonjour , je suis propriétaire d'un Duster 4x4 tce 125 depuis 5 ans .",
+      "sourceUrl": "https://communaute.dacia.fr/forum/DACIA/DACIA-DUSTER/PROBLEME-MOTEUR-1-3-TCE-130/3849811/188999"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-21T15:17:20.864702+00:00",
+      "make": "Dacia",
+      "model": "Duster",
+      "year": 2018,
+      "engine": "1.5 dCi",
+      "sourceName": "Comunita Dacia",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Forum Dacia Duster - Dacia",
+      "snippet": "# Dacia Duster\n## DACIA\n### Découvrez les 13146 questions sur Dacia Duster - Suv - DACIA\ncaro44556204\n\n0 likeLe\n\n#### Antipollution, Sandero Stepway\n\nBonjour Je possède un Sandero Stepway 1,05 l DCI Blue, 95 chevaux de 2021 Hier lors d'un trajet en roulant un premier témoin, adiblue est apparu un moment après un autre témoin défaillance électronique est apparu à son tour( rectangle avec petit zigzague... voir la suite\n\nAide précieuserobi33311436\n\n0 likeLe [...] 21 likesLe\n\n#### Problème ventilation réservoir sur dusterII\n\nBonjour à tous, Est-ce que certains d'entre vous, propriétaires de Duster2 1.3 TCe (130 ou 150 ch), ont déjà rencontré des problèmes avec la soupape de ventilation du réservoir ? Merci d'avance pour vos retours !\n\nAide précieusemaxpanda\n\n1 likeLe [...] Aide précieuseglor52446165\n\n21 likesLe\n\nQuestion résolue\n\n#### Problème réservoir à carburant duster2 2019 tce 130\n\nBonjour à tous, Lorsque je dévisse le bouchon du réservoir, j'entends un souffle d'air qui semble sortir du réservoir (mise en pression). Le pistolet de la station-service se déclenche parfois prématurément, avant que le réservoir soit plein. Si j'insiste... voir la suite\n\nAide précieusedomi44235715\n\n12 likesLe",
+      "sourceUrl": "https://communaute.dacia.fr/forum/DACIA/DUSTER/188999"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-21T15:17:20.864702+00:00",
+      "make": "Fiat",
+      "model": "Panda",
+      "year": 2018,
+      "engine": "1.3 Multijet",
+      "sourceName": "Forum Quattroruote",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Guasti gravi Grande Panda Hybrid non conforme: avaria in superstrada, anomalie, difetti ricorrenti, oltre 150 giorni di fermo e risoluzione contratto | Il Forum di Quattroruote",
+      "snippet": "I motori son stati soggetti a un &quot;<strong>richiamo</strong>&quot; della casa per sistemare il <strong>problema</strong>. La mia Grande Panda Hybrid, poche settimane dopo che l&#x27;avevo acquistata nuova presso… Ho già avviato una richiesta formale di risoluzione del contratto tramite PEC e ho coinvolto Altroconsumo (il caso è pubblicato sulla loro bacheca in forma visibile al pubblico col titolo: \"difetto di conformità non risolto: reclamo e opinione su Fiat - 10/02/2026\"), ma credo che la questione possa avere un interesse più ampio, soprattutto se altri proprietari stanno vivendo situazioni simili. La mia Grande Panda Hybrid, poche settimane dopo che l'avevo acquistata nuova, ha manifestato due guasti gravi al sistema ibrido: il primo ha provocato un'avaria con l’arresto improvviso dell’auto in superstrada, quindi in una situazione potenzialmente molto pericolosa, e in seguito l'auto è stata ferma presso l'officina della concessionaria per quasi 3 mesi; il secondo è comparso subito dopo il precedente intervento, con un rumore meccanico anomalo e la spia “anomalia motore”. Ho già avviato una richiesta formale di risoluzione del contratto tramite PEC e ho coinvolto Altroconsumo, ma credo che la questione possa avere un interesse più ampio, soprattutto se altri proprietari stanno vivendo situazioni simili. La Casa Madre non ha fornito alcuna risposta formale ai reclami inviati tramite PEC e form ufficiale e alla mia richiesta di risoluzione del contratto. --------- Nuovo aggiornamento: --------- Lunedì 16/3 l’auto ha nuovamente manifestato il difetto già noto, con accensione della spia “anomalia motore, riparazione necessaria”. L’ho riconsegnata in officina Martedì 17/3 alle 17. Il problema più rilevante ha riguardato il serraggio o il posizionamento errato delle viti che fissano i pignoni dell'albero a camme. Questo difetto può causare la perdita di fase del motore, con sintomi quali accensione della spia \"check engine\", rumori metallici e perdita di potenza. I motori son stati soggetti a un \"richiamo\" della casa per sistemare il problema.",
+      "sourceUrl": "https://forum.quattroruote.it/threads/guasti-gravi-grande-panda-hybrid-non-conforme-avaria-in-superstrada-anomalie-difetti-ricorrenti-oltre-150-giorni-di-fermo-e-risoluzione-contratto.151188/"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-21T15:17:20.864702+00:00",
+      "make": "Fiat",
+      "model": "Panda",
+      "year": 2018,
+      "engine": "1.3 Multijet",
+      "sourceName": "FIAT Forum",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Panda multijet 1.3 sluggish and hesitant ongoing issue | FIAT Panda (Mk3) | The FIAT Forum",
+      "snippet": "#### Dave169white\n\n##### New member\n\nMultijet 1.3 panda issues.\n\nIm having some issues with my panda and was wondering if anyone can help.\n\nThe car started juddering and was hesitant about 8-10 months. Considerably worse at low revs. Most prominent at 1200/1500/1800rpm.\n\nAbove 2000rpm it ran fine and pulled well.\n\nI changed the EGR valve for a new one 3/4 months ago. No difference. I looked at all the correction values on the injectors with Delphi. Cylinder 1 appearing to be the worst. [...] C2 0.0\n\nC3 0.0\n\nC4 0.0\n\nAs i have now had 3 different injectors in cylinder 1 all with very similar readings at idle and 2000rpm, does this point to a cracked cylinder, piston ring etc.\n\nI gave up after swapping the injectors with the above fault and lived with the “mis-firing” and reduced mpgs.\n\nBut now i have noticed in the last few weeks its getting more and more sluggish the lower the revs. [...] Upon starting the car on Monday morning, it was absolutely as sick as pig, no power, wont rev. Dangerously slow.\n\nNo warning or dash lights. Just absolutely gutless.\n\nSlightly better when warmer. However it will rev freely and is boosting above 3000rpm.\n\nIve had about a royal c\\\\tfull of it now, so any suggestions on what to try next before i concede defeat and book it into a garage for diagnosing.\n\nThanks everyone in advance",
+      "sourceUrl": "https://www.fiatforum.com/threads/panda-multijet-1-3-sluggish-and-hesitant-ongoing-issue.495961"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-21T15:17:20.864702+00:00",
+      "make": "Fiat",
+      "model": "Panda",
+      "year": 2018,
+      "engine": "1.3 Multijet",
+      "sourceName": "FIAT Forum",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Multijet no start. | FIAT Panda (Mk3) | Page 3 | The FIAT Forum",
+      "snippet": "# Currently reading: Technical Multijet no start.\n>  So either dirt or a sticking valve in regulator most likely. I would have said a possible issue with return pipes but it does seem to be intermittent , where as that would be constant.\n>\n> Click to expand... [...] >    \n>  Seeing as this was the original fault, it likely to have been introduced since\n>\n> Click to expand...\n\nI am not disputing any of the above , my point was that once the signal to the ECU to activate the injectors is disconnected, then in normal circumstances the fuel pressure within the Common Rail progressively falls to zero via leak off past injectors etc. Where as in this case the drop was instant. Which I suspected to be a fault in the pressure regulator on the Common Rail. [...] 1.3d cdti combo, this vehicle had a faulty EGR valve, nothing to do with fuel  \n   \n Lift pump  \n   \n   \n  \n   \n At the pumps output  \n   \n  \n   \n   \n At the common rail  \n   \n  \n   \n No PWM signal at the pressure regulator solenoid it's going to drop quickly ?\n\nB\n\n#### bugsymike\n\n##### Patron member\n\nJoined\n:   Jul 2, 2022\n\nMessages\n:   15,374\n\nPoints\n:   6,141\n\nLocation\n:   Torbay\n* #46",
+      "sourceUrl": "https://www.fiatforum.com/threads/multijet-no-start.509736/page-3"
     }
   ],
   "latestUpdate": {
-    "id": "2026-12-21T05:39:03.239911+00:00",
-    "updatedAt": "2026-12-21T05:39:03.239911+00:00",
+    "id": "2026-12-21T15:17:20.864702+00:00",
+    "updatedAt": "2026-12-21T15:17:20.864702+00:00",
     "addedCount": 1,
-    "summary": "Trovate 1 nuove fonti ufficiali per Audi A3, in verifica.",
+    "summary": "Trovate 1 nuove fonti ufficiali per Citroen C3, in verifica.",
     "details": [
-      "Audi Italia: Audi A3"
+      "Citroen Italia: Campagna di Richiamo Citroen Airbag Takata | Citroen IT"
     ],
     "sources": [
-      "https://www.audi.it/it/ricerca-auto-usate/dettagli/:/2025-audi-a3-launch-edition-s-line-mythos-35-tfsi-110-kw-150-cv-s-tronic/idSVRBMDA1NTM4NjUwMjY0="
+      "http://citroen.it/post-vendita/garanzia/campagna-di-richiamo-takata-airbags.html"
     ],
     "vehicles": [
       {
-        "make": "Audi",
-        "model": "A3"
+        "make": "Citroen",
+        "model": "C3"
       }
     ]
   }
