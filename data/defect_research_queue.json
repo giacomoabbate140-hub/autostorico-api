@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T21:35:48.126002+00:00",
-  "cursor": 3,
+  "updatedAt": "2026-12-21T05:39:03.239911+00:00",
+  "cursor": 6,
   "candidates": [
     {
       "status": "approved",
@@ -8537,23 +8537,107 @@
       "title": "ADAC Gebrauchtwageninformation",
       "snippet": "# Gebrauchtwageninfo\n## Audi A1 (2010-2018) Benziner\nAußerdem erfreuen beim Fahren die problemlose Bedienung, die rückmeldungsfreudige Lenkung und die präzise Schaltung. Der beschwerte Zustieg in den Fond ist ein Nachteil dieses Konzepts – der etwas praktischere Fünftürer kam erst 2012 auf den Markt. Das Platzangebot hinten und im Kofferraum bleibt aber auch mit fünf Türen überschaubar. Im TÜV-Mängelreport schneidet der Audi A1 weit überdurchschnittlich als eines der besten Autos der Kleinwagenklasse ab. [...] \n||Mängel und Allgemein||<sub>De</sub>R ü<sub>udiA</sub>c kr A|r u<sub>chn</sub>f e1 s unter den Kleinwagen. Problematisch sind lediglich vereinzelter Ölverlust sowie oft verschlisse-ne Bremsbauteilen. In der ADAC Pannenstatistik kommt der A1 ebenfalls auf sehr gute Werte und gilt damit als zuverlässig. Pannenschwerpunkte waren:|eidet im TÜV-Mängelreport sehr gut ab und erreicht eines der besten Ergebnise|||\n|---|---|---|---|---|---|---|---|\n [...] \n| Häufige |  |  | Zündkabel (Hochspannungskabel, 2011) |\n| Bauteilfehler Rückrufe |  | 3/2017 Weitere und neuere Rückrufe finden Sie unter | : Zündpillen für Airbags und Gurtstraffer wurden nicht richtig befüllt und könnten daher beim Auslösen nicht richtig zünden, was die Verletzungsgefahr bei einem Unfall erhöht. Die be- troffenen Airbags und Gurtstraffer werden ausgetauscht. Die Aktion ist für die Kunden kosten- los. Dauer in der Werkstatt: Stark variierend, abhängig davon, was am Fzg.",
       "sourceUrl": "https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0182-audi-a1-2010-2018-benziner-bericht.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-21T05:39:03.239911+00:00",
+      "make": "Audi",
+      "model": "A3",
+      "year": 2017,
+      "engine": "1.6 TDI",
+      "sourceName": "Forum Audi",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "A3 8V (Page 1) / Forum-audi.com",
+      "snippet": "# A3 8V\n| Discussion | Réponses | Vues | Dernier message |\n| --- | --- | --- | --- |\n| 9  Épinglée : [[Audi A3 8V] Votre Revue technique auto ETAI](topic-518-audi-a3-8v-votre-revue-technique-auto-etai.html) par DaddyKool | 0 | 11 547 | 17-06-2016 14:24:24 par DaddyKool |\n| 10  probleme eau qui rentre dans mon hayon par seboxo | 4 | 154 | 31-12-2025 12:13:24 par DaddyKool |\n| 11  Problème chauffage… par Fredgp159 | 5 | 2 312 | 24-12-2025 10:50:18 par DaddyKool | [...] \n| 12  question sur vidange de boite manuelle 16tdi par bob911 | 0 | 47 | 20-12-2025 17:05:37 par bob911 |\n| 13  probleme vibration moteur par drosshorne | 5 | 132 | 10-12-2025 11:24:54 par Audi-Tech |\n| 14  Tuto intégration Apple Carplay / Android Auto sur A3 8V par Audi-Tech  [1 2 ] | 25 | 103 222 | 01-12-2025 14:43:43 par Audi-Tech | [...] \n| 15  Bruit suspect Audi A3 1.6 TDI 2015 par Menda | 2 | 94 | 01-12-2025 14:28:21 par Audi-Tech |\n| 16  Distribution A3 30 TDI 2019 par Pat06tiger | 3 | 181 | 21-11-2025 11:14:45 par Audi-Tech |\n| 17  Problème électrique sur a3 8V berline par Tilu26 | 3 | 310 | 15-11-2025 09:04:26 par Tilu26 |\n| 18  Audi A3 e-tron problème Hybride par Citroenvallet | 3 | 552 | 14-11-2025 10:47:19 par Audi-Tech |",
+      "sourceUrl": "https://www.forum-audi.com/forum-8-a3-8v.html"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-21T05:39:03.239911+00:00",
+      "make": "Audi",
+      "model": "A3",
+      "year": 2017,
+      "engine": "1.6 TDI",
+      "sourceName": "Audi Owners Club",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Audi A3 1.6 TDI (2010) Idle/Stall problem - Audi A3 (8P) Forum - Audi Owners Club (UK)",
+      "snippet": "New Members - please read before posting\n\n## Welcome to the Audi Owners' Club - An Independent community!\n\nMembership is completely free, and our community is built by enthusiasts, for enthusiasts. We’re a proudly independent, non-official club, so all the help and opinions you’ll find here come directly from members with real experience of Audi ownership.  \n  \nJoin the club now!\n* Sign Up\n* Sign In [...] \n\n# Audi A3 1.6 TDI (2010) Idle/Stall problem\n* + Share on X\n  + Share on Facebook\n  + {lang=\"reddit\\_text\"\n  + Share on Pinterest\nmusculus1 \n\nin Audi A3 (8P) Forum\n\n## Featured Replies\n\n## Create an account or sign in to comment\n\nRegister a new account\n\nSign In Now\n* Share on X\n* Share on Facebook\n* {lang=\"reddit\\_text\"\n* Share on Pinterest\nFollowers\n\nGo to topic listing\n#### Account\n* Existing user? Sign In\n* Sign Up [...] \n##### Edge (Desktop)\n1. Click the padlock icon in the address bar.\n2. Click Permissions for this site.\n3. Find Notifications and adjust your preference.\n##### Firefox (Android)\n1. Go to Settings → Site permissions.\n2. Tap Notifications.\n3. Find this site in the list and adjust your preference.\n##### Firefox (Desktop)\n1. Open Firefox Settings.\n2. Search for Notifications.\n3. Find this site in the list and adjust your preference.",
+      "sourceUrl": "https://www.audiownersclub.com/forums/topic/24964-audi-a3-16-tdi-2010-idlestall-problem"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-21T05:39:03.239911+00:00",
+      "make": "Audi",
+      "model": "A3",
+      "year": 2017,
+      "engine": "1.6 TDI",
+      "sourceName": "Audi RS Club Italia",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "2.0 TDI 140cv - problema temperatura acqua [Archivio] - Forum dell'Audi RS Club",
+      "snippet": "Forum dell'Audi RS Club > AUDI > A3 > 8P/8PA (2003 ->2013) > 2.0 TDI 140cv - problema temperatura acqua\n\nVisualizza Versione Completa : 2.0 TDI 140cv - problema temperatura acqua\n\n28-07-2017, 11:25\n\nCiao a tutti,  \n dopo avere fatto il richiamo dieselgate, la mia vettura si  messa a rigenerare molto di pi (e anche appena spenta)  \n A parte questo, dopo un mese circa la temperatura acqua faceva molta fatica a salire a 90 gradi.",
+      "sourceUrl": "https://forum.audirsclub.it/archive/index.php/t-73799.html"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-21T05:39:03.239911+00:00",
+      "make": "Audi",
+      "model": "A3",
+      "year": 2017,
+      "engine": "1.6 TDI",
+      "sourceName": "Audi Italia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Audi A3",
+      "snippet": "# Audi A3\n## Altri equipaggiamenti di serie\nPacchetti luce\n\n### Dati tecnici\n\nMotorizzazione\n:   Motore a ciclo Otto a 4 cilindri in linea con iniezione diretta di benzina, turbocompressore a gas di scarico e tecnologia Audi cylinder on demand, Mild Hybrid Electric Vehicle (MHEV)\n\nCilindrata (ccm)\n:   1498 ccm\n\nPotenza max\n:   110 (150) / 5.000 - 6.000 kW/CV a giri/min\n\nCoppia max\n:   250 / 1.500 - 3.500 Nm a giri/min\n\nVelocità massima\n:   231 km/h\n\nAccelerazione 0-100 km/h\n:   8,1 secondi\n\nTipo carburante\n:   Benzina [...] Normativa antinquinamento\n:   Euro 6e\n\nIstruzioni di sicurezza del prodotto\n\nTrazione\n:   anteriore\n\nCambio\n:   S tronic 7 rapporti\n\nMassa a vuoto\n:   1395 kg\n\nMassa ammessa sul tetto/gancio traino\n:   7/5 kg\n\nCon pendenza del 12%\n:   1500 kg\n\nVolume vano bagagli\n:   425 Litri\n\nCapacità serbatoio carburante\n:   50 Litri (circa)\n\n### Consumi\n\n#### Consumo (WLTP)\n\nEtichetta basso WLTP\n\n7,2l/100km\n\nEtichetta medio WLTP\n\n5,4l/100km\n\nEtichetta alto WLTP\n\n4,8l/100km\n\nEtichetta Extra alto WLTP [...] \n# Catalogo online di Accessori Originali Audi\n  + Promozioni\n  + Servizi e Manutenzione\n  + Accessori Originali Audi\n  + Servizi di assistenza\n  + Guida per il consumatore sulle garanzie\n  + Restituzione e riciclo\n  + Contributo AdBlue®\n  + Campagna d'intervento\n  + Azioni di richiamo\n  + Schede di Soccorso\n  + Servizi digitali\n  + Functions on Demand\n  + Audi connect\n  + Temi\n  + myAudi\n  + Accedi a myAudi\n  + Partner Audi\n  + Richiesta assistenza\n  + Contatti\n© 2025 Volkswagen Group Italia S.p.A.",
+      "sourceUrl": "https://www.audi.it/it/ricerca-auto-usate/dettagli/:/2025-audi-a3-launch-edition-s-line-mythos-35-tfsi-110-kw-150-cv-s-tronic/idSVRBMDA1NTM4NjUwMjY0="
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-21T05:39:03.239911+00:00",
+      "make": "Audi",
+      "model": "Q3",
+      "year": 2020,
+      "engine": "2.0 TDI",
+      "sourceName": "What Car? Reliability Survey",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Used Audi Q3 2011-2018 review - reliability & common problems | What Car?",
+      "snippet": "# Used Audi Q3 2011-2018 reliability review\n## What should I look for in a used Audi Q3?\n### DPFs\n### What are the most common problems with a used Audi Q3?\n\nApart from minor rattles, the Audi Q3 is largely fault free. However, on diesel models, check that the previous owner has taken the car on frequent motorway journeys to ensure that the diesel particulate filter (DPF) can regenerate, as this process is only triggered at high speed. A clogged-up DPF can be costly to replace. [...] \n### Recalls\nA recall was issued in July 2017 due to possible brake light failure when the parking brake is operated. This affects Q3s built between 02/10/2014 and 01/10/2016. If you are in any doubt, check with your local Audi dealer or use the DVSA website as this lists the range of vehicle identification numbers (VIN) affected.\n\nClick here for more information. Contact your local Audi dealer if you believe your vehicle is involved in a recall.\n\n### Is a used Audi Q3 reliable?\n\nAudi Q3 [...] This version of the Audi Q3 always finished mid to upper-mid table in our past reliability surveys. In the most recent one in which this generation appeared it came near the top in the family SUV class in petrol form, but near the bottom in diesel form.",
+      "sourceUrl": "https://www.whatcar.com/audi/q3/estate/used-review/n843/reliability"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-21T05:39:03.239911+00:00",
+      "make": "BMW",
+      "model": "Serie 1",
+      "year": 2015,
+      "engine": "2.0 diesel N47",
+      "sourceName": "BMW Passion Forum",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "BMW Serie 1 F20/F21 - Consiglio Problemi DPF | BMWpassion forum e blog",
+      "snippet": "Buongiorno a tutti, Apro questa discussione per raccontarvi il mio problema e chiedervi cortesemente un parere. Ad Agosto 2017 ho acquistato una 118Diesel F20 immatricolata 08/2016 km zero a un prezzo molto conveniente per le dotazioni offerte. Purtroppo è stato un grosso errore dato dalla mia ignoranza, in quanto percorro circa 15.000 km all'anno (principalmente urbani) e, da un po' di tempo, sto avendo problemi con le rigenerazioni DPF fallite e con la conseguente contaminazione dell'olio con [...] Le macchine conviene sempre rivenderle a privati in genere, con i concessionari e commercianti ci si rimette quasi sempre qualcosa.\n\nB47 e' il motore (2000cc diesel), 26g sono i grammi di particolato raccolti dopo i quali la centralina avvia la rigenerazione, 26.5g per l'esattezza. Il B47 rigenera anche in citta' al semaforo, basta che una volta in temperatura (75 gradi) l'auto rimanga in moto il tempo sufficiente per rigenerare (10 minuti o poco piu'). [...] Il problema nel mio caso non è solo la rigenerazione parzialmente fallita in sé, ma il fatto che del gasolio incombusto finisca nell'olio, contaminandolo. Questo mi costringerebbe comunque ad un cambio olio + filtro con una periodicità follemente breve per evitare di buttare la macchina...",
+      "sourceUrl": "https://www.bmwpassion.com/forum/threads/consiglio-problemi-dpf.376670"
     }
   ],
   "latestUpdate": {
-    "id": "2026-12-20T17:20:25.001008+00:00",
-    "updatedAt": "2026-12-20T17:20:25.001008+00:00",
+    "id": "2026-12-21T05:39:03.239911+00:00",
+    "updatedAt": "2026-12-21T05:39:03.239911+00:00",
     "addedCount": 1,
-    "summary": "Trovate 1 nuove fonti ufficiali per Toyota Yaris, in verifica.",
+    "summary": "Trovate 1 nuove fonti ufficiali per Audi A3, in verifica.",
     "details": [
-      "Toyota Italia: Revisione stilistica e ancora più tecnologia per l’iconica Yaris di Toyota"
+      "Audi Italia: Audi A3"
     ],
     "sources": [
-      "https://newsroom.toyota.it/revisione-stilistica-e-ancora-piu-tecnologia-per-liconica-yaris-di-toyota"
+      "https://www.audi.it/it/ricerca-auto-usate/dettagli/:/2025-audi-a3-launch-edition-s-line-mythos-35-tfsi-110-kw-150-cv-s-tronic/idSVRBMDA1NTM4NjUwMjY0="
     ],
     "vehicles": [
       {
-        "make": "Toyota",
-        "model": "Yaris"
+        "make": "Audi",
+        "model": "A3"
       }
     ]
   }
