@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T13:59:02.138187+00:00",
-  "cursor": 15,
+  "updatedAt": "2026-12-22T23:05:28.427609+00:00",
+  "cursor": 18,
   "candidates": [
     {
       "status": "approved",
@@ -8971,23 +8971,97 @@
       "title": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10236888-9999.pdf",
       "snippet": "application. Part Number Description CEZGU906AA Upstream O2 Sensor (Except PF) • (UF) Chrysler 200 • (KL) Jeep Cherokee • (VM) Ram ProMaster City • (FB) Fiat 500X • (BU) Jeep Renegade Part Number Description CEZGU907AA Upstream O2 Sensor (PF Only) • (PF) Dodge Dart Parts Information [Continued] Emissions Recall U90 – Catalyst Efficiency Page 4 NOTE: ONLY ONE Gasket and Heat Shield Campaign Kit below will be required depending on vehicle model. Part Number Description CEZGU905AA Campaign Kit [...] [Continued] Emissions Recall U90 – Catalyst Efficiency Page 5 NOTE: ONLY ONE Maniverter Campaign Kit below will be required. Either FED or PZEV depending on vehicle emissions. Part Number Description CEZGU902AB Campaign Kit (Maniverter) Equipped with: Federal (FED) emissions • (UF) Chrysler 200 • (KL) Jeep Cherokee • (PF) Dodge Dart • (VM) Ram ProMaster City • (FB) Fiat 500X • (BU) Jeep Renegade Each package contains the following components: Quantity Description 1 Maniverter 2 Bolts, [...] Service Procedure [Continued] Figure 13 – Oxygen Sensors Electrical (UF) Chrysler 200, (BU) Jeep Renegade, (KL) Jeep Cherokee, (FB) Fiat 500X, (VM) Ram Promaster City Figure 14 – Oxygen Sensors Electrical (PF) Dodge Dart WIRE HARNESS CONNECTORS WIRE HARNESS RETAINER WIRE HARNESS RETAINERS WIRE HARNESS CONNECTORS Emissions Recall U90 – Catalyst Efficiency Page 15 23.",
       "sourceUrl": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10236888-9999.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-22T23:05:28.427609+00:00",
+      "make": "Kia",
+      "model": "Sportage",
+      "year": 2017,
+      "engine": "1.7 CRDi",
+      "sourceName": "Kia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Recall Carens",
+      "snippet": "Todos los vehículos\n  - msg_vehicle_new-sportage  \n    \\\n    PRECIO DESDE:  \n    \\\n    US$ 26,990 / S/ 97,164  \n    \\\n    New Sportage\n  - msg_vehicle_sportage-hev  \n    \\\n    PRECIO DESDE:  \n    \\\n    US$ 43,990 / S/ 158,364  \n    \\\n    New Sportage HEV\n  - msg_vehicle_new-carens  \n    \\\n    PRECIO DESDE:  \n    \\\n    US$ 23,990 / S/ 86,364  \n    \\\n    New Carens\n  - msg_vehicle_new-sorento  \n    \\\n    PRECIO DESDE:  \n    \\\n    US$ 43,990 / S/ 158,364  \n    \\\n    New Sorento [...] \n  - msg_vehicle_all-new-seltos  \n    \\\n    PRECIO DESDE:  \n    \\\n    US$ 22,490 / S/ 80,964  \n    \\\n    All-new Seltos\n  - msg_vehicle_new-sportage  \n    \\\n    PRECIO DESDE:  \n    \\\n    US$ 26,990 / S/ 97,164  \n    \\\n    New Sportage\n  - msg_vehicle_new-carens  \n    \\\n    PRECIO DESDE:  \n    \\\n    US$ 23,990 / S/ 86,364  \n    \\\n    New Carens [...] \n  - msg_vehicle_sportage-hev  \n    \\\n    PRECIO DESDE:  \n    \\\n    US$ 43,990 / S/ 158,364  \n    \\\n    New Sportage HEV\n  - msg_vehicle_sorento-hev  \n    \\\n    PRECIO DESDE:  \n    \\\n    US$ 57,990 / S/ 208,764  \n    \\\n    New Sorento HEV\n  - msg_vehicle_carnival-hev  \n    \\\n    PRECIO DESDE:  \n    \\\n    US$ 57,990 / S/ 208,764  \n    \\\n    New Carnival HEV\nPickup\n  - msg_vehicle_tasman  \n    \\\n    PRECIO DESDE:  \n    \\\n    US$ 35,990 / S/ 129,564  \n    \\\n    Tasman\n<!--THE END-->",
+      "sourceUrl": "https://www.kia.com/pe/service/recall-lista/recall-carens.html"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-22T23:05:28.427609+00:00",
+      "make": "Kia",
+      "model": "Sportage",
+      "year": 2017,
+      "engine": "1.7 CRDi",
+      "sourceName": "NHTSA",
+      "sourceType": "official_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V703-6415.PDF",
+      "snippet": "Customers seeking information about their specific vehicle will be referred to Kia’s Customer Care Center or their Kia dealer. Production Dates : JUN 29, 2021 - AUG 30, 2022 VIN Range 1 : Begin : NR End : NR Not sequential Page 3 Part 573 Safety Recall Report 22V-703 The information contained in this report was submitted pursuant to 49 CFR §573 Vehicle 4 : 2017-2022 Kia Sportage Vehicle Type : LIGHT VEHICLES Body Style : ALL Power Train : GAS Descriptive Information : Certain 2017-2022 Sportage [...] vehicles manufactured from December 10, 2015 to December 7, 2021 equipped with a Genuine Kia tow hitch harness accessory supplied by Mobis Parts America. The recall population was determined by a review of vehicle production and part sales records. A total of 22,052 of the subject vehicles are equipped with a tow hitch harness as a port-installed option (PIO). [...] Based on parts sales data, a total of 48,835 tow hitch harnesses were sold to Kia dealers for potential installation as a dealer installed option (DIO). The vehicles subject to this recall were not produced in VIN order. Customers seeking information about their specific vehicle will be referred to Kia’s Customer Care Center or their Kia dealer.",
+      "sourceUrl": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V703-6415.PDF"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-22T23:05:28.427609+00:00",
+      "make": "Kia",
+      "model": "Sportage",
+      "year": 2017,
+      "engine": "1.7 CRDi",
+      "sourceName": "NHTSA",
+      "sourceType": "official_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Part 573 Safety Recall Report 22V-703",
+      "snippet": "# Part 573 Safety Recall Report 22V-703\n## Vehicle Information :\nA total of 22,052 of the subject vehicles are equipped with a tow hitch harness as a port-installed option (PIO). Based on parts sales data, a total of 48,835 tow hitch harnesses were sold to Kia dealers for potential installation as a dealer installed option (DIO). The vehicles subject to this recall were not produced in VIN order. Customers seeking information about their specific vehicle will be referred to Kia’s Customer Care Center or their Kia dealer. [...] \n# Part 573 Safety Recall Report 22V-703Page 2\nVehicle 2 : 2017-2022 Kia Sportage Vehicle Type : LIGHT VEHICLES Body Style : ALL Power Train : GAS Descriptive Information : Certain 2017-2022 Sportage vehicles manufactured from December 10, 2015 to December 7, 2021 equipped with a Genuine Kia tow hitch harness accessory supplied by Mobis Parts America.\n\nThe recall population was determined by a review of vehicle production and part sales records. [...] \n## Chronology :\nSee attached document titled “2016-2022MY Sorento, 2021-2023MY Sorento HEV, 2022-2023MY Sorento PHEV and 2017-2022MY Sportage Tow Hitch Harness Chronology”\n\n## Description of Remedy :\n\nDescription of Remedy Program : All owners of the subject vehicles will be notified by first class mail with instructions to bring their vehicles to a Kia dealer.",
+      "sourceUrl": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V703-8322.PDF"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-22T23:05:28.427609+00:00",
+      "make": "Land Rover",
+      "model": "Range Rover Evoque",
+      "year": 2017,
+      "engine": "2.0 Ingenium diesel",
+      "sourceName": "What Car? Reliability Survey",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "land-rover Range Rover Evoque Models and Specifications | What Car?",
+      "snippet": "# land-rover Range Rover Evoque review\nFrom\n\n£30,595\n\nadvertisement\n\n### Full list of options available\n\nShowing 14\n\nIn partnership with AutoTrader logo\n\nland-rover Range Rover Evoque 2026-08-01\n\n2.0 D165 MHEV Dynamic S Auto 4WD Euro 6 (s/s) 5dr\n\nEngine:\n\n2L\n\n2L\n\nTrim:\n\nDynamic S\n\nDynamic S\n- Diesel\n- Automatic\n- 5 Doors\nRRP\n\n£44,855\n\nPCP\n\nN/A\n\nper month\n\nland-rover Range Rover Evoque 2026-08-01\n\n1.5 P160 MHEV Dynamic S Auto FWD Euro 6 (s/s) 5dr\n\nEngine:\n\n1.5L\n\n1.5L\n\nTrim:\n\nDynamic S\n\nDynamic S\n- Petrol\n- Automatic\n- 5 Doors [...] \nRRP\n\n£45,260\n\nPCP\n\nN/A\n\nper month\n\nland-rover Range Rover Evoque 2026-08-01\n\n2.0 D200 MHEV Dynamic S Auto 4WD Euro 6 (s/s) 5dr\n\nEngine:\n\n2L\n\n2L\n\nTrim:\n\nDynamic S\n\nDynamic S\n- Diesel\n- Automatic\n- 5 Doors\nRRP\n\n£45,910\n\nPCP\n\nN/A\n\nper month\n\nland-rover Range Rover Evoque 2025-11-01\n\n1.5 P160 MHEV Hoxton Edition Auto Euro 6 (s/s) 5dr\n\nEngine:\n\n1.5L\n\n1.5L\n\nTrim:\n\nHoxton Edition\n\nHoxton Edition\n- Petrol\n- Automatic\n- 5 Doors [...] \nRRP\n\n£48,965\n\nPCP\n\nN/A\n\nper month\n\nland-rover Range Rover Evoque 2026-08-01\n\n2.0 D165 MHEV Hoxton Edition Black Auto 4WD Euro 6 (s/s) 5dr\n\nEngine:\n\n2L\n\n2L\n\nTrim:\n\nHoxton Edition Black\n\nHoxton Edition Black\n- Diesel\n- Automatic\n- 5 Doors\nRRP\n\n£49,480\n\nPCP\n\nN/A\n\nper month\n\nland-rover Range Rover Evoque 2026-08-01\n\n1.5 P270e 12.17kWh Dynamic S Auto 4WD Euro 6 (s/s) 5dr\n\nEngine:\n\n1.5L\n\n1.5L\n\nTrim:\n\nDynamic S\n\nDynamic S\n- Petrol Plug-in Hybrid\n- Automatic\n- 5 Doors",
+      "sourceUrl": "https://www.whatcar.com/new-car-deals/land-rover/range-rover-evoque/suv/versions"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-22T23:05:28.427609+00:00",
+      "make": "Land Rover",
+      "model": "Range Rover Evoque",
+      "year": 2017,
+      "engine": "2.0 Ingenium diesel",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Land Rover Range Rover Velar D300 R-Dynamic HSE Automatik (01/21 - 02/23): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Rückrufe & Mängel des Land Rover Range Rover Velar\n|  |  |\n|---|---|\n| Rückrufdatum | November 2021 |\n| Anlass | Kraftstoffaustritt an der Rücklaufleitung |\n| Betroffene Modelle | Discovery Sport 1. Generation (ab 09/19), Range Rover Evoque II (04/19 - 06/23), Range Rover Velar 1. Generation (07/17 - 02/23) |\n| Variante | mit 2.0 l I4 Dieselmotor |\n| Bauzeitraum betroffener Fahrzeuge | Baujahr 2020 bis 2021 |",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/land-rover/range-rover-velar/1generation/316240"
     }
   ],
   "latestUpdate": {
-    "id": "2026-12-22T13:59:02.138187+00:00",
-    "updatedAt": "2026-12-22T13:59:02.138187+00:00",
-    "addedCount": 1,
-    "summary": "Trovate 1 nuove fonti ufficiali per Jeep Renegade, in verifica.",
+    "id": "2026-12-22T23:05:28.427609+00:00",
+    "updatedAt": "2026-12-22T23:05:28.427609+00:00",
+    "addedCount": 3,
+    "summary": "Trovate 3 nuove fonti ufficiali per Kia Sportage, in verifica.",
     "details": [
-      "NHTSA: https://static.nhtsa.gov/odi/tsbs/2023/MC-10236888-9999.pdf"
+      "Kia: Recall Carens",
+      "NHTSA: https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V703-6415.PDF",
+      "NHTSA: Part 573 Safety Recall Report 22V-703"
     ],
     "sources": [
-      "https://static.nhtsa.gov/odi/tsbs/2023/MC-10236888-9999.pdf"
+      "https://www.kia.com/pe/service/recall-lista/recall-carens.html",
+      "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V703-6415.PDF",
+      "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V703-8322.PDF"
     ],
     "vehicles": [
       {
-        "make": "Jeep",
-        "model": "Renegade"
+        "make": "Kia",
+        "model": "Sportage"
       }
     ]
   }
