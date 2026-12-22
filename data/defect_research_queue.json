@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T00:33:56.736674+00:00",
-  "cursor": 12,
+  "updatedAt": "2026-12-22T13:59:02.138187+00:00",
+  "cursor": 15,
   "candidates": [
     {
       "status": "approved",
@@ -8915,23 +8915,79 @@
       "title": "Ford Focus 1.0 EcoBoost Cool & Connect (03/22 - 09/22): Technische Daten, Bilder, Preise | ADAC",
       "snippet": "# Technische Daten des Ford Focus 1.0 EcoBoost Cool & Connect (03/22 - 09/22)\n## Allgemein\n| Kategorie | Herstellerangabe |\n|---|---|\n| Marke | Ford |\n| Modell | Focus 1.0 EcoBoost |\n| Typ | Cool & Connect |\n| Baureihe | Focus (DEH) (02/22 - 11/25) |\n| Herstellerinterne Baureihenbezeichnung | DEH |\n| Modellstart | 03/22 |\n| Modellende | 09/22 |\n| Baureihenstart | 02/22 |\n| Baureihenende | 11/25 |\n| HSN/TSN Schlüsselnummern | 8566/BPO |\n| KFZ-Steuer ohne Befreiung/Jahr (kann durch WLTP abweichen) | 73 Euro |\n| Grundpreis | 26650 Euro | [...] \n## Messwerte Hersteller\n| Kategorie | Herstellerangabe |\n|---|---|\n| Beschleunigung 0-100km/h | 10,2 s |\n| Höchstgeschwindigkeit | 200 km/h |\n| Fahrgeräusch | 70 dB |\n| Verbrauch Kurzstrecke (WLTP) | 6,6 l/100 km |\n| Verbrauch Stadtrand (WLTP) | 5,2 l/100 km |\n| Verbrauch Landstraße (WLTP) | 4,6 l/100 km |\n| Verbrauch Autobahn (WLTP) | 5,6 l/100 km |\n| Verbrauch kombiniert (WLTP) | 5,4 l/100 km |\n| CO2-Wert kombiniert (WLTP) | 121 g/km |\n| Tankgröße | 52,0 l | [...] \n## Herstellergarantien\n| Kategorie | Herstellerangabe |\n|---|---|\n| Garantie (Fahrzeug) | 2 Jahre |\n| Lackgarantie | keine |\n| Durchrostung | 12 Jahre |\n| Zusätzliche Garantien | Mobilitätsgarantie: 2 Jahre europaweit; |",
       "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/iv-facelift/322012"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-22T13:59:02.138187+00:00",
+      "make": "Ford",
+      "model": "Puma",
+      "year": 2021,
+      "engine": "1.0 EcoBoost mild hybrid",
+      "sourceName": "What Car? Reliability Survey",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Used Ford Puma 2019-present reliability | What Car?",
+      "snippet": "# Used Ford Puma 2019-present reliability review\n## What should I look for in a used Ford Puma?\n### What are the most common problems with a used Ford Puma?\nReason for recall: It is possible that the hybrid battery connections may not have been torqued to Ford specification. How to check if the vehicle is recalled: Contact the local FORD dealership or manufacturer. You will not need to pay for anything involving the recall. How the manufacturer will repair: The MHEV battery connections need to be checked and torqued to the correct value. Number of affected vehicles: 428 [...] Reason for recall: The driver’s airbag retention springs may be outside of manufacturing specification and may not lock the module to the steering wheel. How to check if the vehicle is recalled: Contact the local FORD dealership or manufacturer. You will not need to pay for anything involving the recall. How the manufacturer will repair: Install a replacement airbag retention spring. Number of affected vehicles: 24,249 [...] Reason for recall: Vehicles may have an issue with the current software that controls the functionality of the eCall system. How to check if the vehicle is recalled: Contact the local FORD dealership or manufacturer. You will not need to pay for anything involving the recall. How the manufacturer will repair: Carry out a software update. Number of affected vehicle: 100",
+      "sourceUrl": "https://www.whatcar.com/ford/puma/hatchback/used-review/n22465/reliability"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-22T13:59:02.138187+00:00",
+      "make": "Ford",
+      "model": "Puma",
+      "year": 2021,
+      "engine": "1.0 EcoBoost mild hybrid",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Ford Puma 1.0 EcoBoost ST-Line Vignale Automatik (07/20 - 03/21): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Technische Daten des Ford Puma 1.0 EcoBoost ST-Line Vignale Automatik (07/20 - 03/21)\n## Messwerte Hersteller\n| Kategorie | Herstellerangabe |\n|---|---|\n| Beschleunigung 0-100km/h | 10,2 s |\n| Höchstgeschwindigkeit | 187 km/h |\n| Fahrgeräusch | 66 dB |\n| Verbrauch kombiniert (WLTP) | 6,2 l/100 km |\n| CO2-Wert kombiniert (WLTP) | 140 g/km |\n| Tankgröße | 42,0 l | [...] \n## Sicherheitsausstattung\n| Kategorie | Herstellerangabe |\n|---|---|\n| Autom. Abstandsregelung | Paket |\n| Stauassistent | Paket |\n| Fußgängererkennung | Serie |\n| Müdigkeitserkennung | Serie |\n| Spurhalteassistent | Serie |\n| Ausweichassistent | Paket |\n| Spurwechselassistent | Paket |\n| Querverkehrassistent hinten | Paket |\n| Verkehrsschild-Erkennung | Serie |\n| Speed-Limiter | Serie |\n| Intelligenter Geschwindigkeitsassistent | Serie |\n| Fernlichtassistent | Serie | [...] \n# Testergebnisse von ähnlichen Autos\nHier finden Sie eine Übersicht aller Autotests aus derselben Baureihengeneration wie das ausgewählte Fahrzeug.\n\nFord Puma 1.0 EcoBoost Hybrid ST-Line X\n\n1 ähnliche Fahrzeugeim ADAC Autotest\n\nADAC Urteil Autotest\n\nAutokosten\n\nFord Puma 1.0 EcoBoost Hybrid ST-Line X\n\nsehr gut\n\n0,6 - 1,5\n\ngut\n\n1,6 - 2,5\n\nbefriedigend\n\n2,6 - 3,5\n\nausreichend\n\n3,6 - 4,5\n\nmangelhaft\n\n4,6 - 5,5\n\nKarosserie gesamt\n\n#### Karosserie\n\n2,8\n\nVerarbeitung\n\n#### Verarbeitung\n\n2,9",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/puma/ii/313627"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-22T13:59:02.138187+00:00",
+      "make": "Hyundai",
+      "model": "Tucson",
+      "year": 2017,
+      "engine": "1.7 CRDi",
+      "sourceName": "Hyundai Club",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Problemi alla frizione 1.7 DCT 141cv | Pagina 2 | Forum Hyundai Club Italia",
+      "snippet": "…dove l avevo acquistata <strong>se ci fosse stato qualche richiamo o segnalazione di malfunzionamento</strong> ma mi rispose che per quanto ne… Buongiorno a tutti ho ritirato la mia Tucson a gennaio 2017 e dopo 2 mesi ho cominciato ad avere problemi. Il cambio ha cominciato a tentennare specie quando lasciavo l acceleratore e poi riprendevo col gas. Il problema si manifestava sempre di piu' tanto che chiesi al capo officina della concessionaria dove l avevo acquistata se ci fosse stato qualche richiamo o segnalazione di malfunzionamento ma mi rispose che per quanto ne sapesse, non c'era niente di anomalo. Potrei sbagliarmi, ma quello che sospetto è che non avendo toccato il freno, il cambio robotizzato non si fosse preparato alla scalata della marcia, e che sia entrato in crisi. Se così fosse, il \"difetto\" non credo sia imputabile al cambio, ma alla mia inesperienza con il cambio robotizzato. ... La Divina: i20 1.4 CRDi 90 cv Comfort+Login pack col. Buonasera a tutti. Anch'io ho da Aprile del 2017 una Tucson 1.7 DCT 141cv. Km 21000. Da qualche tempo anch'io riscontro il saltellamento della frizione a freddo. Inoltre se a freddo faccio una salita la frizione slitta (come se avessi un cambio manuale con il pedale premuto a metà). Buongiorno a tutti,segnalo problemi alla frizione anche nella mia tucson con 18000km. Strappi in partenza sia a freddo che a caldo e proprio ieri in autostrada mi sono accorto che a 130km con cruise control inserito,ogni tanto il cambio ”sfriziona” passando da 2000 a 2100giri....",
+      "sourceUrl": "https://www.hyundai-club.eu/threads/problemi-alla-frizione-1-7-dct-141cv.24447/page-2"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-22T13:59:02.138187+00:00",
+      "make": "Jeep",
+      "model": "Renegade",
+      "year": 2021,
+      "engine": "1.6 Multijet",
+      "sourceName": "NHTSA",
+      "sourceType": "official_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10236888-9999.pdf",
+      "snippet": "application. Part Number Description CEZGU906AA Upstream O2 Sensor (Except PF) • (UF) Chrysler 200 • (KL) Jeep Cherokee • (VM) Ram ProMaster City • (FB) Fiat 500X • (BU) Jeep Renegade Part Number Description CEZGU907AA Upstream O2 Sensor (PF Only) • (PF) Dodge Dart Parts Information [Continued] Emissions Recall U90 – Catalyst Efficiency Page 4 NOTE: ONLY ONE Gasket and Heat Shield Campaign Kit below will be required depending on vehicle model. Part Number Description CEZGU905AA Campaign Kit [...] [Continued] Emissions Recall U90 – Catalyst Efficiency Page 5 NOTE: ONLY ONE Maniverter Campaign Kit below will be required. Either FED or PZEV depending on vehicle emissions. Part Number Description CEZGU902AB Campaign Kit (Maniverter) Equipped with: Federal (FED) emissions • (UF) Chrysler 200 • (KL) Jeep Cherokee • (PF) Dodge Dart • (VM) Ram ProMaster City • (FB) Fiat 500X • (BU) Jeep Renegade Each package contains the following components: Quantity Description 1 Maniverter 2 Bolts, [...] Service Procedure [Continued] Figure 13 – Oxygen Sensors Electrical (UF) Chrysler 200, (BU) Jeep Renegade, (KL) Jeep Cherokee, (FB) Fiat 500X, (VM) Ram Promaster City Figure 14 – Oxygen Sensors Electrical (PF) Dodge Dart WIRE HARNESS CONNECTORS WIRE HARNESS RETAINER WIRE HARNESS RETAINERS WIRE HARNESS CONNECTORS Emissions Recall U90 – Catalyst Efficiency Page 15 23.",
+      "sourceUrl": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10236888-9999.pdf"
     }
   ],
   "latestUpdate": {
-    "id": "2026-12-21T15:17:20.864702+00:00",
-    "updatedAt": "2026-12-21T15:17:20.864702+00:00",
+    "id": "2026-12-22T13:59:02.138187+00:00",
+    "updatedAt": "2026-12-22T13:59:02.138187+00:00",
     "addedCount": 1,
-    "summary": "Trovate 1 nuove fonti ufficiali per Citroen C3, in verifica.",
+    "summary": "Trovate 1 nuove fonti ufficiali per Jeep Renegade, in verifica.",
     "details": [
-      "Citroen Italia: Campagna di Richiamo Citroen Airbag Takata | Citroen IT"
+      "NHTSA: https://static.nhtsa.gov/odi/tsbs/2023/MC-10236888-9999.pdf"
     ],
     "sources": [
-      "http://citroen.it/post-vendita/garanzia/campagna-di-richiamo-takata-airbags.html"
+      "https://static.nhtsa.gov/odi/tsbs/2023/MC-10236888-9999.pdf"
     ],
     "vehicles": [
       {
-        "make": "Citroen",
-        "model": "C3"
+        "make": "Jeep",
+        "model": "Renegade"
       }
     ]
   }
