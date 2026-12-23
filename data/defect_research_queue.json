@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T23:05:28.427609+00:00",
-  "cursor": 18,
+  "updatedAt": "2026-12-23T05:59:06.711972+00:00",
+  "cursor": 21,
   "candidates": [
     {
       "status": "approved",
@@ -9041,27 +9041,57 @@
       "title": "Land Rover Range Rover Velar D300 R-Dynamic HSE Automatik (01/21 - 02/23): Technische Daten, Bilder, Preise | ADAC",
       "snippet": "# Rückrufe & Mängel des Land Rover Range Rover Velar\n|  |  |\n|---|---|\n| Rückrufdatum | November 2021 |\n| Anlass | Kraftstoffaustritt an der Rücklaufleitung |\n| Betroffene Modelle | Discovery Sport 1. Generation (ab 09/19), Range Rover Evoque II (04/19 - 06/23), Range Rover Velar 1. Generation (07/17 - 02/23) |\n| Variante | mit 2.0 l I4 Dieselmotor |\n| Bauzeitraum betroffener Fahrzeuge | Baujahr 2020 bis 2021 |",
       "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/land-rover/range-rover-velar/1generation/316240"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-23T05:59:06.711972+00:00",
+      "make": "Nissan",
+      "model": "Juke",
+      "year": 2016,
+      "engine": "1.2 DIG-T",
+      "sourceName": "NHTSA",
+      "sourceType": "official_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Vehicle Detail Search - 2015 NISSAN JUKE SUV FWD | NHTSA",
+      "snippet": "# Vehicle Detail Search - 2015 NISSAN JUKE SUV FWD / NHTSA\nNational Highway Traffic Safety Administration, part of the U.S. Department of TransportationImage 4: An icon that symbolizes the United States Department of Transportation logo.\n\nSearch the site \n\nReport a Safety Problem\n\nImage 5: National Highway Traffic Safety AdministrationHomepageToggle navigation Menu\n\nReport a Safety Problem\n*   Ratings\n*   Recalls\n*   Risky Driving\n    *   Drunk Driving\n    *   Drug-Impaired Driving\n    *   Distracted Driving\n    *   Speeding\n    *   Drowsy Driving [...] \n*   Vehicle Safety\n    *   Car Seats & Boosters\n    *   Seat Belts\n    *   Tires\n    *   Air Bags\n    *   Takata Recall Spotlight\n    *   Driver Assistance Technologies\n    *   Electric & Hybrid Vehicles\n    *   Automated Vehicles\n    *   Vehicle Theft Prevention\n    *   Odometer Fraud\n    *   Adapted Vehicles\n    *   15-Passenger Vans\n*   More\n    *   Briefing Room\n    *   Importing a Vehicle\n*  \n    *   Data\n    *   Research\n    *   Laws & Regulations\n* [...] \n# Lane Departure Warning\nImage 25: Icon representing  No \n\nNo\n\nThis technology either is not available on this vehicle or it did not meet NHTSA's performance criteria.\n\n## Recalls & Safety Issues\n\nThis is a record of safety issues for vehicles of this year, make, model and trim. If you are a vehicle owner, search for recalls by your Vehicle Identification Number",
+      "sourceUrl": "https://www.nhtsa.gov/vehicle/2015/NISSAN/JUKE/SUV/FWD"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-23T05:59:06.711972+00:00",
+      "make": "Nissan",
+      "model": "Qashqai",
+      "year": 2020,
+      "engine": "1.3 DIG-T",
+      "sourceName": "Nissan Italia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "2024 Nissan Qashqai Intelligent Driver Alertness (Se In Dotazione)| Nissan UK",
+      "snippet": "Nissan Juke   Nissan Townstar Combi   Nissan Townstar Van   Nissan Primastar Bus   Nissan Primastar   Nissan Interstar   Nissan Interstar Chassis\n\nNano\n* manuali \nmanuali\n  + Assistenza Nissan\n  + Manutenzione e riparazione\n  + Accessori\n  + Garanzia\n  + Nissan More\n  + Sistemi in auto NissanConnect\n  + Campagne di richiamo\n  + Manuali per i proprietari\n  + Promessa Nissan\n  + Entra in You+\n  + Pagina di manutenzione [...] \n# 7.30. Intelligent Driver Alertness (se in dotazione)\n* Il sistema Intelligent Driver Alertness serve solo ad avvertire il conducente di un eventuale rallentamento dei suoi riflessi o di una possibile insorgenza di sonnolenza. Non è in grado di sterzare il veicolo né di prevenire una perdita di controllo.\n* Il sistema Intelligent Driver Alertness non rileva e non segnala la mancanza di attenzione o la stanchezza del conducente in ogni situazione.\n* È responsabilità del conducente: [...] \nIl sistema Intelligent Driver Alertness avvisa il conducente se rileva mancanza di attenzione o stanchezza alla guida.\n\nIl sistema tiene sotto controllo lo stile di guida e il comportamento in caso di sterzata per un certo periodo di tempo e rileva i cambiamenti rispetto al modello normale. Se il sistema rileva che l'attenzione del conducente sta diminuendo nel corso di un certo periodo di tempo, avverte il conducente mediante un segnale acustico e visivo e gli suggerisce di fare una pausa.",
+      "sourceUrl": "https://www.nissan.it/servizi/manuali-per-il-proprietario-nissan/manuali/iom/qashqai/0j12/e1/2024/intelligent-driver-alertness-se-in-dotazione-1.shtml"
     }
   ],
   "latestUpdate": {
-    "id": "2026-12-22T23:05:28.427609+00:00",
-    "updatedAt": "2026-12-22T23:05:28.427609+00:00",
-    "addedCount": 3,
-    "summary": "Trovate 3 nuove fonti ufficiali per Kia Sportage, in verifica.",
+    "id": "2026-12-23T05:59:06.711972+00:00",
+    "updatedAt": "2026-12-23T05:59:06.711972+00:00",
+    "addedCount": 2,
+    "summary": "Trovate 2 nuove fonti ufficiali per Nissan Juke, Nissan Qashqai, in verifica.",
     "details": [
-      "Kia: Recall Carens",
-      "NHTSA: https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V703-6415.PDF",
-      "NHTSA: Part 573 Safety Recall Report 22V-703"
+      "NHTSA: Vehicle Detail Search - 2015 NISSAN JUKE SUV FWD | NHTSA",
+      "Nissan Italia: 2024 Nissan Qashqai Intelligent Driver Alertness (Se In Dotazione)| Nissan UK"
     ],
     "sources": [
-      "https://www.kia.com/pe/service/recall-lista/recall-carens.html",
-      "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V703-6415.PDF",
-      "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V703-8322.PDF"
+      "https://www.nhtsa.gov/vehicle/2015/NISSAN/JUKE/SUV/FWD",
+      "https://www.nissan.it/servizi/manuali-per-il-proprietario-nissan/manuali/iom/qashqai/0j12/e1/2024/intelligent-driver-alertness-se-in-dotazione-1.shtml"
     ],
     "vehicles": [
       {
-        "make": "Kia",
-        "model": "Sportage"
+        "make": "Nissan",
+        "model": "Juke"
+      },
+      {
+        "make": "Nissan",
+        "model": "Qashqai"
       }
     ]
   }
