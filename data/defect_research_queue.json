@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T13:47:08.576797+00:00",
-  "cursor": 24,
+  "updatedAt": "2026-12-23T22:55:13.830412+00:00",
+  "cursor": 27,
   "candidates": [
     {
       "status": "approved",
@@ -9111,29 +9111,93 @@
       "title": "Renault Captur ENERGY TCe 90 Intens (05/18 - 12/19): Technische Daten, Bilder, Preise | ADAC",
       "snippet": "# Technische Daten des Renault Captur ENERGY TCe 90 Intens (05/18 - 12/19)\n## Allgemein\n| Kategorie | Herstellerangabe |\n|---|---|\n| Marke | Renault |\n| Modell | Captur ENERGY TCe 90 |\n| Typ | Intens |\n| Baureihe | Captur (R) (03/17 - 12/19) |\n| Herstellerinterne Baureihenbezeichnung | R |\n| Modellstart | 05/18 |\n| Modellende | 12/19 |\n| Baureihenstart | 03/17 |\n| Baureihenende | 12/19 |\n| HSN/TSN Schlüsselnummern | 3333/BAD |\n| KFZ-Steuer ohne Befreiung/Jahr (kann durch WLTP abweichen) | 106 Euro |\n| CO2-Effizienzklasse | C |\n| Grundpreis | 20400 Euro | [...] \n## Messwerte Hersteller\n| Kategorie | Herstellerangabe |\n|---|---|\n| Beschleunigung 0-100km/h | 13,1 s |\n| Höchstgeschwindigkeit | 171 km/h |\n| Fahrgeräusch | 73 dB |\n| Verbrauch Innerorts (NEFZ) | 6,4 l/100 km |\n| Verbrauch Außerorts (NEFZ) | 4,8 l/100 km |\n| Verbrauch Gesamt (NEFZ) | 5,4 l/100 km |\n| CO2-Wert (NEFZ) | 123 g/km |\n| CO2-Wert kombiniert (WLTP) | 139 g/km |\n| Tankgröße | 45,0 l | [...] \n## Herstellergarantien\n| Kategorie | Herstellerangabe |\n|---|---|\n| Garantie (Fahrzeug) | 2 Jahre |\n| Lackgarantie | 3 Jahre |\n| Durchrostung | 12 Jahre |\n| Zusätzliche Garantien | Mobilitätsgarantie: lebenslang europaweit unter Einhaltung aller Inspektionen; |\n| Sonstiges | Mögliche Zusatzgarantien: Renault Plus Garantie (RPG) und Renault Komfort Service Vertrag (RKS) |",
       "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/captur/i-facelift/289598"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-23T22:55:13.830412+00:00",
+      "make": "Renault",
+      "model": "Clio",
+      "year": 2018,
+      "engine": "0.9 TCe",
+      "sourceName": "Forum Auto Caradisiac",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "chaîne de distribution sur 1.0 SCE et 1.0 TCE - Renault - Mécanique / Électronique - Forum Technique",
+      "snippet": "19 févrierLe 19 févr. Bonjour, Je souhaiterais avoir quelques renseignements. Etant à la recherche d'une éventuelle voiture de tout les jours, je m'oriente \"toujours\" vers la clio 5 essence équipée du moteur SCE ou TCE. Je cherche des avis de propriétaires de ces moteurs, je cherche à savoir si oui ou non la chaîne de distribution sur ces blocs moteur est réellement fragile. D'après ce que l'on me dit le TCE en dehors du turbo aurait des soucis de chaîne qui ce détend et devient bruyante. [...] Je souhaiterais aussi savoir si le SCE \"atmo donc\" a également ce souci. Si quelque'un peu me renseigner. Merci de m'avoir lu.\n\n22 févrierLe 22 févr. Le 21/02/2026 à 20:58, Scroll a dit : Salut, si tu parles du problème de chaîne du 0,9 TCE, tu obtiendras plein d'information dans la section Dacia. Pour faire un résumé (très schématique): il faut faire une vidange tous les ans avec l'huile qui va bien et prévoir de changer la distri aux alentours de 70 000 - 100 000 km. [...] Après l'obsolescence programmée, ils ont développé le concept de sabotage généralisé: une voiture sans problème, c'est pas bon pour leurs affaires. Le 22/02/2026 à 14:02, rq3zqtb a dit : Oui, on a le sentiment de marcher sur la tête... C'est ça le progrès ??... Je précise quand même que 70 000/100 000 km est plutôt une fourchette basse. Je dirais plutôt 100 000/130 000 km. Bien que certaines chaînes tiennent bien plus longtemps, 170 000 voire au delà de 200 000 km.",
+      "sourceUrl": "https://forum-auto.caradisiac.com/topic/671299-cha%C3%AEne-de-distribution-sur-10-sce-et-10-tce"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-23T22:55:13.830412+00:00",
+      "make": "SEAT",
+      "model": "Leon",
+      "year": 2017,
+      "engine": "1.4 TSI",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "ADAC Gebrauchtwageninformation",
+      "snippet": "# Gebrauchtwageninfo\n## SEAT Leon (2012 - 2020) Benziner\nEmpfehlung: Für den Leon gibt es eine breite Auswahl an verschiedenen Benzinmotoren. Alle Triebwerke haben Turboauf- ladung. Die Basisversion mit 86 PS bringt den Leon grundsätzlich ausreichend in Schwung, für den Alltag wünscht man sich außerhalb von Städten aber oft mehr Leistung. Die stärkeren Varianten mit 105 bis 150 PS sind daher deutlich souveräner. Eine klare Empfehlung stellen die laufruhigen 1.4 TSI mit 122 bis 150 PS dar. [...] \n|2012 12,3|2013 10,7|2014 9,0|2015 7,0|2016 4,9|2017 3,4|2018 2,4|2019 1,4|\n|---|---|---|---|---|---|---|---|\n|18,5|16,3|16,5|13,8|11,9|10,1|6,6|4,0|\n|24,6|21,8|24,1|20,5|18,8|16,8|10,7|6,6|\n|30,8|27,4|31,6|27,3|25,8|23,5|14,9|9,2|\n|>30,8|>27,4|>31,6|>27,3|>25,8|>23,5|>14,9|>9,2| [...] \n|Mängel und Allgemein|<sub>InderADACPan</sub>R ü c k r u f enenstatistik 2021 schneidet der Seat Leon im vorderen Mittelfeld ab. Im TÜV-Report fallen nur Federung und Dämpfung etwas schlechter aus als im Durchschnitt über alle Modelle.|\n|---|---|\n(auch andere Modelle betroffen) 8/2019: Mit EA211 Motor: Ein Ausfall des Nockenwellenverstellers kann zu Öl- und Spritverlust führen. Der Hersteller ruft daher das Produkt zurück, stellt jedoch auch auf Nachfrage keine wei- teren Informationen bereit.",
+      "sourceUrl": "https://assets.adac.de/Autodatenbank/GWInfo/gw0268-seat-leon-2012---2020-benziner-bericht.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-23T22:55:13.830412+00:00",
+      "make": "Toyota",
+      "model": "Yaris",
+      "year": 2021,
+      "engine": "1.5 Hybrid",
+      "sourceName": "Forum Quattroruote",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Toyota Yaris Hybrid 2020-2021 | Pagina 61 - Forum di Quattroruote",
+      "snippet": "Mai un problema( venivo da una yaris Diesel , <strong>stesso discorso sull’affidabilità</strong> ). Cerca tra gli annunci di auto usate, km 0, auto nuove e aziendali su Quattroruote, il sito con annunci gratuiti di auto e veicoli commerciali",
+      "sourceUrl": "https://forum.quattroruote.it/threads/toyota-yaris-hybrid-2020-2021.133921/page-61"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-23T22:55:13.830412+00:00",
+      "make": "Toyota",
+      "model": "Yaris",
+      "year": 2021,
+      "engine": "1.5 Hybrid",
+      "sourceName": "Toyota Italia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Nuovo Yaris Cross Full Hybrid | Toyota",
+      "snippet": "ZERO EMISSIONI, SOLO GOCCE D'ACQUA\n\nSCOPRI LA VERSIONE LIGHTWEIGHT EVO\n\nRichiedi appuntamento\n\nPrenota test drive\n\nScarica brochure\n\nTrova concessionario\n\nI prezzi mostrati sono prezzi promozionali validi con Bonus Toyota.\n\nPrezzi promozionali validi fino al 31/12/2026 validi in caso di permuta o rottamazione di un autoveicolo posseduto da almeno 5 mesi, presso i concessionari che aderiscono all'iniziativa. Per maggiori dettagli sulle offerte in corso clicca qui. [...] Prenota test drive\n\nScarica brochure\n\nTrova concessionario\n\nRichiedi appuntamento\n\nPrenota test drive\n\nScarica brochure\n\nTrova concessionario\n\nPrenota intervento\n\nAccedi a MyToyota\n\nVerifica campagne di richiamo\n\nTrova concessionario\n\nPrenota intervento\n\nAccedi a MyToyota\n\nVerifica campagne di richiamo\n\nTrova concessionario\n\nRichiedi appuntamento\n\nPrenota test drive\n\nScarica brochure\n\nTrova concessionario\n\nRichiedi appuntamento\n\nPrenota test drive\n\nScarica brochure\n\nTrova concessionario",
+      "sourceUrl": "https://www.toyota.it/gamma/yaris-cross/ready-for-whats-next"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-23T22:55:13.830412+00:00",
+      "make": "Toyota",
+      "model": "Yaris",
+      "year": 2021,
+      "engine": "1.5 Hybrid",
+      "sourceName": "Forum Quattroruote",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Toyota Yaris Hybrid , anomalia gestione motore termico / elettrico | Il Forum di Quattroruote",
+      "snippet": "QUOTAZIONE AUTO A € 3.99!  \n la più aggiornata. la più precisa.\n\nQUOTAZIONE AUTO A € 3.99!  \n la più aggiornata. la più precisa.\n\nOFFERTE AUTO NOLEGGIO LUNGO TERMINE\n\nHow to\n\nseguici con\n\nNEWS\n* Cronaca\n* .\nCuriosità\n* .\nEco news\n* .\nEventi\n* .\nIndustria e Finanza\n* .\nMercato\n* .\nNovità\n* .\nProve\n* .\nSport\n* .\nTecnologia\n* .\nViabilità\n\nseguici con\n\nLISTINO\n* .\nNuovo\n* .\nArchivio del Nuovo\n* .\nVCL\n* .\nArchivio VCL\n* .\nVIN\n\nseguici con\n\nUSATO\n* .\nInserisci Annuncio\n* .\nAuto usate\n* . [...] \nTermini e Condizioni d'Uso  -  Privacy  -  Cookie\n    - NOLEGGIO A LUNGO TERMINE [...] \n* UTILITÀ\n  + Assicurazioni\n  + Burocrazia\n  + Sicurezza\n  + Guide\n    - Assicurazioni\n    - Burocrazia\n    - Sicurezza\n    - AUTO USATE\n    - SCUOLA GUIDA\n    - ASSICURAZIONI\n    - FINANZIAMENTI\n    - PNEUMATICI\n    - TASSE AUTOMOBILISTICHE\n* FLEET&BUSINESS\n  + Noleggio\n  + Aziende\n  +",
+      "sourceUrl": "https://forum.quattroruote.it/threads/toyota-yaris-hybrid-anomalia-gestione-motore-termico-elettrico.144995"
     }
   ],
   "latestUpdate": {
-    "id": "2026-12-23T05:59:06.711972+00:00",
-    "updatedAt": "2026-12-23T05:59:06.711972+00:00",
-    "addedCount": 2,
-    "summary": "Trovate 2 nuove fonti ufficiali per Nissan Juke, Nissan Qashqai, in verifica.",
+    "id": "2026-12-23T22:55:13.830412+00:00",
+    "updatedAt": "2026-12-23T22:55:13.830412+00:00",
+    "addedCount": 1,
+    "summary": "Trovate 1 nuove fonti ufficiali per Toyota Yaris, in verifica.",
     "details": [
-      "NHTSA: Vehicle Detail Search - 2015 NISSAN JUKE SUV FWD | NHTSA",
-      "Nissan Italia: 2024 Nissan Qashqai Intelligent Driver Alertness (Se In Dotazione)| Nissan UK"
+      "Toyota Italia: Nuovo Yaris Cross Full Hybrid | Toyota"
     ],
     "sources": [
-      "https://www.nhtsa.gov/vehicle/2015/NISSAN/JUKE/SUV/FWD",
-      "https://www.nissan.it/servizi/manuali-per-il-proprietario-nissan/manuali/iom/qashqai/0j12/e1/2024/intelligent-driver-alertness-se-in-dotazione-1.shtml"
+      "https://www.toyota.it/gamma/yaris-cross/ready-for-whats-next"
     ],
     "vehicles": [
       {
-        "make": "Nissan",
-        "model": "Juke"
-      },
-      {
-        "make": "Nissan",
-        "model": "Qashqai"
+        "make": "Toyota",
+        "model": "Yaris"
       }
     ]
   }
