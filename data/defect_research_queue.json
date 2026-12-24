@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T22:55:13.830412+00:00",
-  "cursor": 27,
+  "updatedAt": "2026-12-24T06:01:34.047009+00:00",
+  "cursor": 1,
   "candidates": [
     {
       "status": "approved",
@@ -9181,23 +9181,81 @@
       "title": "Toyota Yaris Hybrid , anomalia gestione motore termico / elettrico | Il Forum di Quattroruote",
       "snippet": "QUOTAZIONE AUTO A € 3.99!  \n la più aggiornata. la più precisa.\n\nQUOTAZIONE AUTO A € 3.99!  \n la più aggiornata. la più precisa.\n\nOFFERTE AUTO NOLEGGIO LUNGO TERMINE\n\nHow to\n\nseguici con\n\nNEWS\n* Cronaca\n* .\nCuriosità\n* .\nEco news\n* .\nEventi\n* .\nIndustria e Finanza\n* .\nMercato\n* .\nNovità\n* .\nProve\n* .\nSport\n* .\nTecnologia\n* .\nViabilità\n\nseguici con\n\nLISTINO\n* .\nNuovo\n* .\nArchivio del Nuovo\n* .\nVCL\n* .\nArchivio VCL\n* .\nVIN\n\nseguici con\n\nUSATO\n* .\nInserisci Annuncio\n* .\nAuto usate\n* . [...] \nTermini e Condizioni d'Uso  -  Privacy  -  Cookie\n    - NOLEGGIO A LUNGO TERMINE [...] \n* UTILITÀ\n  + Assicurazioni\n  + Burocrazia\n  + Sicurezza\n  + Guide\n    - Assicurazioni\n    - Burocrazia\n    - Sicurezza\n    - AUTO USATE\n    - SCUOLA GUIDA\n    - ASSICURAZIONI\n    - FINANZIAMENTI\n    - PNEUMATICI\n    - TASSE AUTOMOBILISTICHE\n* FLEET&BUSINESS\n  + Noleggio\n  + Aziende\n  +",
       "sourceUrl": "https://forum.quattroruote.it/threads/toyota-yaris-hybrid-anomalia-gestione-motore-termico-elettrico.144995"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-24T06:01:34.047009+00:00",
+      "make": "Volkswagen",
+      "model": "Golf",
+      "year": 2018,
+      "engine": "1.5 TSI Evo",
+      "sourceName": "What Car? Reliability Survey",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Used Volkswagen Golf GTI 2020-present reliability | What Car?",
+      "snippet": "# Used Volkswagen Golf GTI 2020-present reliability review\n## What should I look for in a used Volkswagen Golf?\n### What are the most common problems with a used Volkswagen Golf?\nThere have been issues with the touchscreen infotainment system failing to respond quickly or even failing completely. It's worth checking with your local dealer if any remedial work has been carried out on the Golf you are thinking of buying.\n\nThere have been two recall notices so far:\n\nReason for recall\n\nOn affected vehicles the e-call service may not function\n\nHow the manufacturer will repair: Update the Online Control Unit software on the affected vehicle. [...] Number of affected vehicles: 4630\n\nReason for recall\n\nFaulty crash sensors for airbag and restraint systems may have been fitted in the front doors.\n\nHow the manufacturer will repair: The crash sensors in the front doors are to be checked and if necessary replaced.\n\nNumber of affected vehicles: 124\n\nGearbox issues [...] \n### Is a used Volkswagen Golf reliable?\nIn many ways, the Golf is a highly recommendable family car: it has tidy handling, a range of strong and frugal engines, and the latest cars have an upgraded interior that is better than many rivals.\n\nHowever, the Golf has been plagued by issues with infotainment and other electrical systems, with diesels also suffering gearbox glitches. 30% went wrong, a third taking at least a week to fix. Only 41% were fixed for free; 11% of owners faced bills of £1000 or more.",
+      "sourceUrl": "https://www.whatcar.com/volkswagen/golf-gti/hatchback/used-review/n25552/reliability"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-24T06:01:34.047009+00:00",
+      "make": "Volkswagen",
+      "model": "Golf",
+      "year": 2018,
+      "engine": "1.5 TSI Evo",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "VW Golf 1.5 TSI Life (ab 07/24): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Allgemeine Daten zum VW Golf 1.5 TSI Life (ab 07/24)\n1 von 7\n\n## Testergebnis\n\nDezember 2024\n\nKarosserie\n\n2,7\n\nInnenraum\n\n2,3\n\nKomfort\n\n2,6\n\nAntrieb\n\n2,1\n\nFahreigenschaften\n\n2,4\n\nSicherheit\n\n1,5\n\nUmwelt\n\n1,8\n\nADAC Urteil Autotest\n\n2,1\n\nAutokosten\n\n2,3\n\nsehr gut\n\n0,6 - 1,5\n\ngut\n\n1,6 - 2,5\n\nbefriedigend\n\n2,6 - 3,5\n\nausreichend\n\n3,6 - 4,5\n\nmangelhaft\n\n4,6 - 5,5 [...] \n# Fazit zum VW Golf 1.5 TSI Life (ab 07/24)\nDas eigentlich Besondere ist die Ausgewogenheit des Golfs, denn neben einigen wirklich guten Eigenschaften wie das Angebot an Assistenten auf dem neuesten Stand gibt es vor allem keine echten Schwächen beim Wolfsburger Kompakten. Wie bei vielen Modellen sind auch die Golf-Preise in den letzten Jahren praktisch durch die Decke gegangen. Grund genug, sich diesmal die noch einigermaßen bezahlbare Basismotorisierung anzusehen. [...] Das manuelle Getriebe schaltet sich gut, nur an der Kupplung braucht man etwas Routine, um möglichst geschmeidig die sechs Gänge zu wechseln. Wer engagiert zum Schalthebel greift, kann sehr günstige Verbräuche einfahren, die sogar eine vier vor dem Komma haben - auch ohne aufwendige Mildhybridtechnik. Wunderbar unaufgeregt und sicher sind die Lenkung und das Standardfahrwerk, letzteres lässt sich für die Genießer mit adaptiven Dämpfern (DCC) aufrüsten.",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/tests/ecotest/details/4532/vw-golf-1-5-tgi-life-dsg"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-24T06:01:34.047009+00:00",
+      "make": "Volkswagen",
+      "model": "T-Roc",
+      "year": 2020,
+      "engine": "1.0 TSI",
+      "sourceName": "Volkswagen Italia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Volkswagen Italia: auto nuove, manutenzione e assistenza",
+      "snippet": "# Nuovo T‑Roc Ready to Rock again?\n## Scopri le promozioni di dicembre\n### Polo tua da 99 € al mese\nTAN 4,99% - TAEG 6,71%  \n24 mesi, anticipo 5.500 € e 20.000 Km. Al termine puoi restituirla, sostituirla o saldarla a 16.600 €\n\n### Taigo tua da 109 € al mese\n\nTAN 4,99% - TAEG 6,67%  \n24 mesi, anticipo 5.000 € e 20.000 Km. Al termine puoi restituirla, sostituirla o saldarla a 16.900 €\n\n### T‑Roc tuo da 159 € al mese\n\nTAN 5,99% - TAEG 7,20%  \n36 mesi, anticipo 4.500 € e 30.000 Km. Al termine puoi restituirlo, sostituirlo o saldarlo a 18.741 € [...] \n\n### Nuova Tiguan eHybrid tua da 199 € al mese\nTAN 5,99% - TAEG 7,01%  \n24 mesi, anticipo 7.700 € e 20.000 Km. Al termine puoi restituirla, sostituirla o saldarla a 35.100 €\n\n### Nuova Golf eHybrid tua da 149 € al mese\n\nTAN 4,99% - TAEG 6,09%  \n24 mesi, anticipo 8.100 € e 20.000 Km. Al termine puoi restituirla, sostituirla o saldarla a 29.000 € [...] \n## Area Clienti\n### Promozioni per la tua Volkswagen\nAuto Usate\n\n### Usato Certificato\n\nUsato Certificato, il programma usato Volkswagen, sottopone ogni auto a 110 controlli tecnici per darti la massima efficienza e qualità, oltre a una gamma completa di servizi. Tocca con mano l’affidabilità e il piacere di guidare un'auto Volkswagen Usato Certificato.\n\nScopri Usato Certificato\n\n### Configura la tua Volkswagen\n\nVai al configuratore\n\n### Scegli la tua Volkswagen e richiedi un preventivo\n\nRichiedi Preventivo",
+      "sourceUrl": "https://www.volkswagen.it"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-24T06:01:34.047009+00:00",
+      "make": "Volkswagen",
+      "model": "T-Roc",
+      "year": 2020,
+      "engine": "1.0 TSI",
+      "sourceName": "Volkswagen Italia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "REGGINI",
+      "snippet": "# REGGINI\n## Scopri le promozioni di settembre\n### Nuovo T‑Roc tuo da 189 € al mese\nTAN 5,99% - TAEG 6,99%  \n48 mesi, anticipo 6.000 € e 40.000 Km, con permuta o rottamazione. Al termine puoi restituirlo, sostituirlo o saldarlo a 19.532 €\n\n### Taigo tua da 169 € al mese\n\nTAN 5,99% - TAEG 7,26%  \n48 mesi, anticipo 5.000 € e 40.000 Km, con permuta o rottamazione. Al termine puoi restituirla, sostituirla o saldarla a 13.671 € [...] \n## Tagliandi e Revisione\nAcquistando unaVolkswagen hai fatto una scelta di qualità e sicurezza, anche per la sua manutenzione e controlli periodici non scendere a compromessi: affidati alla professionalità ed alla competenza del nostro Service. Oltre ad interventi effettuati in base a scadenze e specifiche definite dal costruttore, ti garantiamo una revisione senza problemi conformemente alle condizioni previste dalla legge.\n\nRichiedi appuntamento [...] \n## Servizio Pneumatici\nRichiedi appuntamento\n\n## Servizio Carrozzeria, Riparazioni e Controlli\n\nVerifica la funzionalitàdella tua vettura e ripara i componenti danneggiati affidandoti ai professionisti del nostro Service.",
+      "sourceUrl": "https://www.volkswagen.it/it/rete/reggini.html"
     }
   ],
   "latestUpdate": {
-    "id": "2026-12-23T22:55:13.830412+00:00",
-    "updatedAt": "2026-12-23T22:55:13.830412+00:00",
-    "addedCount": 1,
-    "summary": "Trovate 1 nuove fonti ufficiali per Toyota Yaris, in verifica.",
+    "id": "2026-12-24T06:01:34.047009+00:00",
+    "updatedAt": "2026-12-24T06:01:34.047009+00:00",
+    "addedCount": 2,
+    "summary": "Trovate 2 nuove fonti ufficiali per Volkswagen T-Roc, in verifica.",
     "details": [
-      "Toyota Italia: Nuovo Yaris Cross Full Hybrid | Toyota"
+      "Volkswagen Italia: Volkswagen Italia: auto nuove, manutenzione e assistenza",
+      "Volkswagen Italia: REGGINI"
     ],
     "sources": [
-      "https://www.toyota.it/gamma/yaris-cross/ready-for-whats-next"
+      "https://www.volkswagen.it",
+      "https://www.volkswagen.it/it/rete/reggini.html"
     ],
     "vehicles": [
       {
-        "make": "Toyota",
-        "model": "Yaris"
+        "make": "Volkswagen",
+        "model": "T-Roc"
       }
     ]
   }
