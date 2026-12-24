@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T13:51:16.092142+00:00",
-  "cursor": 4,
+  "updatedAt": "2026-12-24T22:53:15.667923+00:00",
+  "cursor": 7,
   "candidates": [
     {
       "status": "approved",
@@ -9279,6 +9279,48 @@
       "title": "Autotest",
       "snippet": "# Autotest\n## Audi A3 Sportback 1.6 TDI ultra Attraction\n##### Fünftürige Schräghecklimousine der unteren\n\n##### Mittelklasse (81 kW / 110 PS)\n\n##### ADAC-URTEIL\n\nudi bietet nun den A3 Sportback 1.6 TDI auch mit dem Namenszusatz „ultra“ an, der das verbrauchsgünstigste Serienmodell aus dem Hause\n\n#### 1,9 AUTOTEST\n\n# Akennzeichnet. Der Kompakte wurde zur Verbesserung der Aerodynamik\n\num 15 mm tiefergelegt und besitzt S line-Seitenschweller. Darüber hinaus ist der [...] 2,4\n\n#### Alltagstauglichkeit\n\nBei der Alltagstauglichkeit schneidet der A3 Sportback 1.6 TDI Ultra mit vier vollwertigen Plätzen und einem schmalen Mittelsitz sowie einer maximalen Zuladung von 460 kg noch gut ab. Auf dem Dach dürfen Lasten bis 75 kg transportiert werden, eine Dachreling gibt es gegen Aufpreis. Mit einer Tankfüllung (50 l) sind Reichweiten von bis zu 1.250 km möglich. Im A3 Sportback sind Bordwerkzeug und ein Wagenheber serienmäßig verbaut. [...] Für den Fall einer Reifenpanne findet man lediglich ein Reifenreparaturset an Bord, das sich im Notfall als unbrauchbar erweisen kann. Für den 1.6 TDI Ultra sind ein platzsparendes Reserverad sowie Reifen mit Notlaufeigenschaften nicht erhältlich. Die gebremste Anhängelast beträgt lediglich 1.000 kg, ungebremst sind es 650 kg.\n\n2,4\n\n#### Sicht\n\nIm A3 Sportback sitzt man insgesamt recht niedrig, wodurch der Fahrer das Verkehrsgeschehen nur zufriedenstellend überblicken kann.",
       "sourceUrl": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT5104_Audi_A3_Sportback_1_6_TDI_ultra_Attraction/Audi_A3_Sportback_1_6_TDI_ultra_Attraction.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-24T22:53:15.667923+00:00",
+      "make": "Audi",
+      "model": "Q3",
+      "year": 2020,
+      "engine": "2.0 TDI",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Audi Q3 2.0 TDI quattro S tronic (ab 09/26): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Technische Daten des Audi Q3 2.0 TDI quattro S tronic (ab 09/26)\n## Allgemein\n| Kategorie | Herstellerangabe |\n|---|---|\n| Marke | Audi |\n| Modell | Q3 2.0 TDI |\n| Typ | quattro S tronic |\n| Baureihe | Q3 (FJ) (ab 10/25) |\n| Herstellerinterne Baureihenbezeichnung | FJ |\n| Modellstart | 09/26 |\n| Baureihenstart | 10/25 |\n| HSN/TSN Schlüsselnummern | 0588/CFP |\n| KFZ-Steuer ohne Befreiung/Jahr (kann durch WLTP abweichen) | 367 Euro |\n| CO2-Effizienzklasse | F |\n| Grundpreis | 53400 Euro | [...] \n## Motor und Antrieb\n| Kategorie | Herstellerangabe |\n|---|---|\n| Anzahl Ventile (Verbrennungsmotor) | 4 |\n| Hubraum (Verbrennungsmotor) | 1968 ccm |\n| Leistung / Drehmoment (Verbrennungsmotor) | 142 kW (193 PS) / 400 Nm |\n| Leistung maximal bei U/min. (Verbrennungsmotor) | 3500 U/min |\n| Drehmoment maximal bei U/min. (Verbrennungsmotor) | 1750 U/min |\n| Start-/Stopp-Automatik (Verbrennungsmotor) | Serie | [...] \n## Sicherheitsausstattung\n| Kategorie | Herstellerangabe |\n|---|---|\n| Bremsassistent - Bezeichnung | Bremsassistent |\n| City-Notbremsassistent | Serie |\n| Notbremsassistent | Paket |\n| Kollisionswarnung | Serie |\n| Antriebsschlupfregelung | Serie |\n| Antriebsschlupfregelung - Bezeichnung | Antriebsschlupfregelung |\n| Fahrdynamikregelung | Serie |\n| Fahrdynamikregelung - Bezeichnung | Elektronische Stabilitätskontrolle |",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/audi/q3/fj/351815"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-24T22:53:15.667923+00:00",
+      "make": "Audi",
+      "model": "Q3",
+      "year": 2020,
+      "engine": "2.0 TDI",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Audi Q3 2.0 TFSI quattro S tronic (7-Gang) (10/11 - 11/14): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Technische Daten des Audi Q3 2.0 TFSI quattro S tronic (7-Gang) (10/11 - 11/14)\n## Allgemein\n| Kategorie | Herstellerangabe |\n|---|---|\n| Marke | Audi |\n| Modell | Q3 2.0 TFSI |\n| Typ | quattro S tronic (7-Gang) |\n| Baureihe | Q3 (8U) (10/11 - 11/14) |\n| Herstellerinterne Baureihenbezeichnung | 8U |\n| Modellstart | 10/11 |\n| Modellende | 11/14 |\n| Baureihenstart | 10/11 |\n| Baureihenende | 11/14 |\n| HSN/TSN Schlüsselnummern | 0588/ASM |\n| KFZ-Steuer ohne Befreiung/Jahr (kann durch WLTP abweichen) | 208 Euro |\n| CO2-Effizienzklasse | D |\n| Grundpreis | 37450 Euro | [...] \n## Sicherheitsausstattung\n| Kategorie | Herstellerangabe |\n|---|---|\n| Fahrdynamikregelung | Serie |\n| Fahrdynamikregelung - Bezeichnung | Elektronisches Stabilitätsprogramm |\n| Fahrdynamikregelung - Anhänger | Paket |\n| Nebelscheinwerfer | Serie |\n| Kurvenlicht | 350 Euro |\n| Xenon-Scheinwerfer | 990 Euro |\n| Lichtsensor | Paket |\n| Regensensor | Paket |\n| Spurhalteassistent | 600 Euro |\n| Spurwechselassistent | 500 Euro |\n| Fernlichtassistent | 135 Euro | [...] \n# Testergebnisse von ähnlichen Autos\nHier finden Sie eine Übersicht aller Autotests aus derselben Baureihengeneration wie das ausgewählte Fahrzeug.\n\nAudi Q3 2.0 TFSI quattro S tronic (7-Gang)\n\nAudi Q3 2.0 TDI quattro S tronic (7-Gang)\n\nAudi Q3 1.4 TFSI\n\n3 ähnliche Fahrzeugeim ADAC Autotest\n\nADAC Urteil Autotest\n\nAutokosten\n\nAudi Q3 2.0 TFSI quattro S tronic (7-Gang)\n\nAudi Q3 2.0 TDI quattro S tronic (7-Gang)\n\n\\-\n\nAudi Q3 1.4 TFSI\n\nsehr gut\n\n0,6 - 1,5\n\ngut\n\n1,6 - 2,5\n\nbefriedigend",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/audi/q3/8u/227908"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-24T22:53:15.667923+00:00",
+      "make": "BMW",
+      "model": "Serie 1",
+      "year": 2015,
+      "engine": "2.0 diesel N47",
+      "sourceName": "BMW Passion Forum",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "BMW Serie 1 F20/F21 - Problemi accensione bmw116d | BMWpassion forum e blog",
+      "snippet": "ho portato l'auto in bmw dove mi hanno sostituito il collettore di aspirazione(secondo loro il problema era quello) e per 5 giorni dal ritiro non ha dato alcun problema poi da lunedì continui problemi di avviamento. [...] qualcuno ha avuto un problema simile o sa cosa potrebbe essere considerando che ora è un mese che ho questo problema e non si capisce cosa abbia la macchina? grazie mille [...] Ad oggi, ancora non ho la macchina, é sempre in officina da loro, hanno detto che la stanno tenendo sotto controllo per verificare che sia tutto ok e il problema non si ripresenti. A quanto hanno detto il problema relativo all’accensione era un relé diffettoso… non so altro, quando mi chiameranno per la consegna cercherò di indagare meglio e capirci d",
+      "sourceUrl": "https://www.bmwpassion.com/forum/threads/problemi-accensione-bmw116d.389263"
     }
   ],
   "latestUpdate": {
