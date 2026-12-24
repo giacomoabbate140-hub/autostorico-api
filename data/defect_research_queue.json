@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T06:01:34.047009+00:00",
-  "cursor": 1,
+  "updatedAt": "2026-12-24T13:51:16.092142+00:00",
+  "cursor": 4,
   "candidates": [
     {
       "status": "approved",
@@ -9237,6 +9237,48 @@
       "title": "REGGINI",
       "snippet": "# REGGINI\n## Scopri le promozioni di settembre\n### Nuovo T‑Roc tuo da 189 € al mese\nTAN 5,99% - TAEG 6,99%  \n48 mesi, anticipo 6.000 € e 40.000 Km, con permuta o rottamazione. Al termine puoi restituirlo, sostituirlo o saldarlo a 19.532 €\n\n### Taigo tua da 169 € al mese\n\nTAN 5,99% - TAEG 7,26%  \n48 mesi, anticipo 5.000 € e 40.000 Km, con permuta o rottamazione. Al termine puoi restituirla, sostituirla o saldarla a 13.671 € [...] \n## Tagliandi e Revisione\nAcquistando unaVolkswagen hai fatto una scelta di qualità e sicurezza, anche per la sua manutenzione e controlli periodici non scendere a compromessi: affidati alla professionalità ed alla competenza del nostro Service. Oltre ad interventi effettuati in base a scadenze e specifiche definite dal costruttore, ti garantiamo una revisione senza problemi conformemente alle condizioni previste dalla legge.\n\nRichiedi appuntamento [...] \n## Servizio Pneumatici\nRichiedi appuntamento\n\n## Servizio Carrozzeria, Riparazioni e Controlli\n\nVerifica la funzionalitàdella tua vettura e ripara i componenti danneggiati affidandoti ai professionisti del nostro Service.",
       "sourceUrl": "https://www.volkswagen.it/it/rete/reggini.html"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-24T13:51:16.092142+00:00",
+      "make": "Audi",
+      "model": "A1",
+      "year": 2011,
+      "engine": "1.6 TDI CAYB",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "ADAC Gebrauchtwageninfos Audi A1 (2010-2018) Benziner | ADAC",
+      "snippet": "# Nobel-Polo\nDer beschwerte Zustieg in den Fond ist ein Nachteil dieses Konzepts – der etwas praktischere Fünftürer kam erst 2012 auf den Markt. Das Platzangebot hinten und im Kofferraum bleibt aber auch mit fünf Türen überschaubar. Im TÜV-Mängelreport schneidet der Audi A1 weit überdurchschnittlich als eines der besten Autos der Kleinwagenklasse ab. Lediglich Ölverlust und die Bremsen bereiten hin und wieder Probleme. [...] \n## Modellgeschichte AudiA1\nDa sich aus dieser Baureihe der populäre Polo entwickelte, konnte auf dessen fünfter Plattform der A1 aufgebaut werden; Motoren: 1.2 TFSI (63 kW/86 PS), 1.4 TFSI (90 kW/122 PS) und 1.6 TDI (77 kW/105 PS); alle Motoren erfüllen Schadstoffklasse Euro 5; Alle Modelle serienmäßig mit Start-Stopp- und Rekuperationssystem, mit denen der Verbrauch reduziert werden kann.\n\nEinführung Topvariante mit 1.4 TFSI (136 kW/185 PS) ohne Start-Stopp- und Rekuperationssystem [...] neuer zusätzlicher Dieselmotor 1.6 TDI (66 kW/90 PS)\n\nneuer zusätzlicher Dieselmotor 2.0 TDI (105 kW/143 PS)\n\nModelleinführung der fünftürigen Karosserievariante A1 Sportback; Die Sportback-Variante ist etwas breiter, die Dachlinie wurde zugunsten der Kopffreiheit im Fond leicht nach hinten geschoben, die Länge und das Motorenangebot bleiben unverändert.",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/auto-kaufen-verkaufen/gebrauchtwagenkauf/gebrauchtwageninfos/audi-a1-182"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-24T13:51:16.092142+00:00",
+      "make": "Audi",
+      "model": "A3",
+      "year": 2017,
+      "engine": "1.6 TDI",
+      "sourceName": "Forum Audi",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Fiche occasion Audi A3 8V: Fiabilité et guide d'achat (Page 1) / A3 8V / Forum-audi.com",
+      "snippet": "# #1 28-03-2017 12:29:01\n## Fiche occasion Audi A3 8V: Fiabilité et guide d'achat\nSi l'on a d’ailleurs de nombreuses choses à reprocher à la ligne extérieure, l’intérieur, lui aussi, semble en avoir pour son compte. Un peu trop simpliste pour une voiture dont les enchères commencent à 23.500€ en version attraction. Dans la 1.6 TDI de 105 chevaux Finition Business Line de 2012 par exemple, la qualité du revêtement des sièges laisse énormément à désirer. [...] Feu vert\n\nL’Audi A3 8V est disponible avec :  \nUne version  hybride e-tron de 204 ch,  \n4 moteurs diesel :  \n     •    1.6 TDI 105 ch  \n,    •    1.6 TDI 110 ch  \n     •    2.0 TDI 150 ch  \n     •    2.0 TDI 184 ch\n\n7 versions à essence :  \n     •    1.2 TFSI 105 ch  \n     •    1.2 TFSI 110 ch  \n     •    1.4 TFSI 122 ch  \n     •    1.4 TFSI 125 ch  \n     •    1.4 TFSI 140 ch  \n     •    1.4 TFSI 150 ch  \n     •    1.8 TFSI 180 ch [...] Fiabilité\n\nLes problèmes de fiabilité de l’Audi A3 8V se résument en ces quelques lignes. De manière générale, la 1.6 TDI 105 ch Ambiante présente  des problèmes d’injection provoquant des tremblements et de la perte de puissance à l’immobilisation. De même, la boite à vitesse, le turbo et la pompe à eau tombent régulièrement en panne sur cette motorisation, sur la 2.0 TDI 150 ch. La 1.4 TDI 110 ch et la 2.0 TDI 184 ch connaissent aussi quelques rares problèmes de climatisation.",
+      "sourceUrl": "https://www.forum-audi.com/topic-1144-fiche-occasion-audi-a3-8v-fiabilite-et-guide-d-achat.html"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-24T13:51:16.092142+00:00",
+      "make": "Audi",
+      "model": "A3",
+      "year": 2017,
+      "engine": "1.6 TDI",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Autotest",
+      "snippet": "# Autotest\n## Audi A3 Sportback 1.6 TDI ultra Attraction\n##### Fünftürige Schräghecklimousine der unteren\n\n##### Mittelklasse (81 kW / 110 PS)\n\n##### ADAC-URTEIL\n\nudi bietet nun den A3 Sportback 1.6 TDI auch mit dem Namenszusatz „ultra“ an, der das verbrauchsgünstigste Serienmodell aus dem Hause\n\n#### 1,9 AUTOTEST\n\n# Akennzeichnet. Der Kompakte wurde zur Verbesserung der Aerodynamik\n\num 15 mm tiefergelegt und besitzt S line-Seitenschweller. Darüber hinaus ist der [...] 2,4\n\n#### Alltagstauglichkeit\n\nBei der Alltagstauglichkeit schneidet der A3 Sportback 1.6 TDI Ultra mit vier vollwertigen Plätzen und einem schmalen Mittelsitz sowie einer maximalen Zuladung von 460 kg noch gut ab. Auf dem Dach dürfen Lasten bis 75 kg transportiert werden, eine Dachreling gibt es gegen Aufpreis. Mit einer Tankfüllung (50 l) sind Reichweiten von bis zu 1.250 km möglich. Im A3 Sportback sind Bordwerkzeug und ein Wagenheber serienmäßig verbaut. [...] Für den Fall einer Reifenpanne findet man lediglich ein Reifenreparaturset an Bord, das sich im Notfall als unbrauchbar erweisen kann. Für den 1.6 TDI Ultra sind ein platzsparendes Reserverad sowie Reifen mit Notlaufeigenschaften nicht erhältlich. Die gebremste Anhängelast beträgt lediglich 1.000 kg, ungebremst sind es 650 kg.\n\n2,4\n\n#### Sicht\n\nIm A3 Sportback sitzt man insgesamt recht niedrig, wodurch der Fahrer das Verkehrsgeschehen nur zufriedenstellend überblicken kann.",
+      "sourceUrl": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT5104_Audi_A3_Sportback_1_6_TDI_ultra_Attraction/Audi_A3_Sportback_1_6_TDI_ultra_Attraction.pdf"
     }
   ],
   "latestUpdate": {
