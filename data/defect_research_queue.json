@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T22:53:15.667923+00:00",
-  "cursor": 7,
+  "updatedAt": "2026-12-25T05:58:24.352383+00:00",
+  "cursor": 10,
   "candidates": [
     {
       "status": "approved",
@@ -9321,25 +9321,107 @@
       "title": "BMW Serie 1 F20/F21 - Problemi accensione bmw116d | BMWpassion forum e blog",
       "snippet": "ho portato l'auto in bmw dove mi hanno sostituito il collettore di aspirazione(secondo loro il problema era quello) e per 5 giorni dal ritiro non ha dato alcun problema poi da lunedì continui problemi di avviamento. [...] qualcuno ha avuto un problema simile o sa cosa potrebbe essere considerando che ora è un mese che ho questo problema e non si capisce cosa abbia la macchina? grazie mille [...] Ad oggi, ancora non ho la macchina, é sempre in officina da loro, hanno detto che la stanno tenendo sotto controllo per verificare che sia tutto ok e il problema non si ripresenti. A quanto hanno detto il problema relativo all’accensione era un relé diffettoso… non so altro, quando mi chiameranno per la consegna cercherò di indagare meglio e capirci d",
       "sourceUrl": "https://www.bmwpassion.com/forum/threads/problemi-accensione-bmw116d.389263"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-25T05:58:24.352383+00:00",
+      "make": "Dacia",
+      "model": "Duster",
+      "year": 2018,
+      "engine": "1.5 dCi",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "ADAC Gebrauchtwageninformation",
+      "snippet": "# Gebrauchtwageninfo\n## Dacia Duster (2018-2024)\nDieser ist als einzige Benziner-Version auch mit Automatik zu haben.\n\nViele gebrauchte Duster haben einen 1.5 dCi Dieselmotor in unterschiedlichen Leistungsstufen an Bord. Die Basisversionen mit 90 bzw. 95 PS spielen auf dem Gebrauchtwagenmarkt so gut wie keine Rolle. Die stärkeren Versionen mit 109 oder 116 PS bringen den Duster ausreichend kräftig Schwung, sind sparsam und gelten als langlebig. [...] \n### Mängel und Rückrufe\n|Allgemein|Die Zuverlässigkeit des Dacia Duster liegt auf hohem Niveau. Das bescheinigt ihm die ADAC Pan‐ nenstatistik, in der fast alle Baujahre mit unterdurchschnittlichem Pannenaufkommen punk‐ ten. Anders sieht die Lage jedoch bei der Langzeitqualität aus. Laut TÜV-Report schaffen deut‐ lich weniger Duster als im Durchschnitt die HU ohne Mängel. Das liegt jedoch auch häufig an mangelhafter oder ausgebliebener Wartung und Pflege. [...] \nDarauf deuten hohe Fehlerquten bei der Beleuchtung hin. Für ausgeschlagene Lenkgelenke können die Besitzer dagegen nichts. Ähnlich sieht es bei häufigem Ölverlust aus.|\n|---|---|\n|Häufige|Starterbatterie (2018)|\n|Bauteilfehler Rückrufe|2/2019: Die Schweißverbindung des Pluspols ist im Fertigungsprozess des Zulieferers fehlerhaft ausgeführt worden. Auswirkung: Der Motor kann nicht gestartet werden. Abhilfe: Als vorbeugen‐ de Maßnahme wird die Batterie kontrolliert und ggf. ausgetauscht.",
+      "sourceUrl": "https://assets.adac.de/Autodatenbank/GWInfo/gw0543-dacia-duster-2018-2024-bericht.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-25T05:58:24.352383+00:00",
+      "make": "Dacia",
+      "model": "Duster",
+      "year": 2018,
+      "engine": "1.5 dCi",
+      "sourceName": "What Car? Reliability Survey",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Used Dacia Duster 2013-2018 review | What Car?",
+      "snippet": "# Used Dacia Duster 2013-2018 review\n## Reliability\nThe Dacia Duster emerges as a generally dependable car, based on real-world owner reviews from our annual What Car? Reliability Survey. Most owners encounter minimal issues in the early years, though older models sometimes show electrical faults, affecting the dashboard and lights. The dealer service experience, however, is hit or miss. Positive feedback includes quick, cost-effective repairs and great customer service, but some owners face slow service and poor communication. [...] \n## Our recommendations\n### Which used Dacia Duster should I buy?\nWe would probably dismiss the two petrol-engined options, unless you are very against the idea of a diesel-powered car. They aren’t very economical and they certainly don’t offer the Dacia Duster much in the way of performance or refinement. We’d go for the 1.5 dCi 110 diesel, which is frugal but does make a lot of noise and can send vibrations through the wheel and pedals.\n\nTrims [...] Laureate was the only version to get air-conditioning as standard from launch. It also gives you electrically adjustable and heated door mirrors, cruise control, trip computer, height adjustable driver’s seat and rear electric windows. Alloys were an option, as was the 7.0in touchscreen navigation system. Unless you really want a Duster with all this stuff, you might as well stick with Ambiance.\n\nOur favourite Dacia Duster: 1.5 dCi Ambiance",
+      "sourceUrl": "https://www.whatcar.com/dacia/duster/4x4/used-review/n864/advice"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-25T05:58:24.352383+00:00",
+      "make": "Dacia",
+      "model": "Duster",
+      "year": 2018,
+      "engine": "1.5 dCi",
+      "sourceName": "Dacia Italia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "DACIA DUSTER HYBRID 155: TECNOLOGIA VOTATA ALL’ EFFICIENZA - Dacia media website Italia",
+      "snippet": "# DACIA DUSTER HYBRID 155: TECNOLOGIA VOTATA ALL' EFFICIENZA\n* Un successo commerciale che continua: Duster resta il SUV più venduto a privati in Europa dal 2018, confermandosi un riferimento per valore e affidabilità. Il rinnovamento costante e la capacità di rispondere alle esigenze reali dei clienti hanno consolidato la sua leadership.",
+      "sourceUrl": "https://media.dacia.it/dacia-duster-hybrid-155-tecnologia-votata-all-efficienza?lang=ita"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-25T05:58:24.352383+00:00",
+      "make": "Fiat",
+      "model": "Panda",
+      "year": 2018,
+      "engine": "1.3 Multijet",
+      "sourceName": "Forum Quattroruote",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Disastro Grande Panda | Il Forum di Quattroruote",
+      "snippet": "Ho acquistato la Grande Panda ad agosto 2025. <strong>Tra richiami Fiat e problemi all&#x27;auto</strong>, ho portato 6 volte l&#x27;auto in officina. I problemi non vengono risolti. Tra richiami Fiat e problemi all'auto, ho portato 6 volte l'auto in officina. I problemi non vengono risolti. Sto valutando l'idea di venderla e acquistare un'altra auto ovviamente non Fiat e nessun marchio del Gruppo Stellantis. Suggerisco caldamente di non acquistare la Grande Panda. Clicca per allargare... Sarebbe bene spiegare i vari difetti. Può capitare una vettura che abbia dei difetti (riparabili), di qualunque gruppo/casa, soprattutto se prima serie. ... Clicca per allargare... Secondo me, invece, è tutto vero. Certo che avrebbe dovuto specificare i problemi che ha avuto.... ... Io l’ ho acquistata e per ora fortunatamente zero problemi, se proprio va trovato il pelo nell uovo ci sono problematiche all’ infoteinment ... Ho acquistato la Grande Panda ad agosto 2025. Tra richiami Fiat e problemi all'auto, ho portato 6 volte l'auto in officina. Sarebbe bene spiegare i vari difetti. Aprire un topic così, sembra fatto solo per denigrare una casa automobilistica gratuitamente. Clicca per allargare... Non proprio, ci sono marchi e modelli più o meno affidabili.",
+      "sourceUrl": "https://forum.quattroruote.it/threads/disastro-grande-panda.152129/"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-25T05:58:24.352383+00:00",
+      "make": "Fiat",
+      "model": "Panda",
+      "year": 2018,
+      "engine": "1.3 Multijet",
+      "sourceName": "FIAT Forum",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Panda (Mk3) - Panda 1.3 Multijet | The FIAT Forum",
+      "snippet": "# Panda (Mk3) Panda 1.3 Multijet\n* Thread starter Brassick\n* Start date\n* Replies 5\n* Views 648 [...] \n## Introduction\nIf this doesnt work, buy a tent and move outside onto a grass verge leaving space for the refuse containers and collection equipment. Then you will be thrown in prison for vagrency and the problem will go away. LOL  \n   \n Mark you, dont you DARE put non domestic waste such as faded cut flowers or the sweepings from your paths into the bin they are not domestic waste. [...] It needs someone with the time and determination to take this to the highest level and get the restrictive practices looked at I feel. So far I've not had a problem, so I've not bothered, but if I do that might change. I intend to object to any additional bins. We have residual waste and recycling bins, its worked well for 30 years. Its the way it should be done everywhere. Providing stupid numbers of bins is ludicrously expensive and entirely unecessary.",
+      "sourceUrl": "https://fiatforum.com/threads/panda-1-3-multijet.516307/latest"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-25T05:58:24.352383+00:00",
+      "make": "Fiat",
+      "model": "Panda",
+      "year": 2018,
+      "engine": "1.3 Multijet",
+      "sourceName": "FIAT Forum",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Punto Van 1.3 TD Multijet - Check engine light | FIAT Punto (Mk2/2b) | The FIAT Forum",
+      "snippet": "# Currently reading: Technical Punto Van 1.3 TD Multijet - Check engine light\nHaving problems with a Fiat Punto van (1.3 TD Multijet) :confused:  \n   \n The \"check engine\" light comes on at somewhere around maximum boost and it goes into limp mode.  \n   \n The fault code read reports error P0238 (Air supply circuit - Turbocharger Boost Sensor A Circuit High), which FIAT said could be due to either a faulty MAP sensor or air flow meter. [...] had the same problem on my diesel panda .. its the waste gate seized on the back of the turbo cos at around 3000rpm its should start to open but when its seized closed the pressure gets too high and the sensor lets you know at the same time putting the engine in to limp home mode .It will reset on start up but will trip again at 3000 rpm\n\nLast edited:\n\nrallycinq\n\n#### rallycinq\n\n##### Autotest Special\n\n  Parked in the garage\n\nJoined\n:   Mar 19, 2002\n\nMessages\n:   24,592\n\nPoints\n:   4,003 [...] \n\nLocation\n:   Lake District....Moist\n* #7\n> notsmartcars said:\n>\n> had the same problem on my diesel panda .. its the waste gate seized on the back of the turbo cos at around 3000rpm its should start to open but when its seized closed the pressure gets too high and the sensor lets you know at the same time putting the engine in to limp home mode .It will reset on start up but will trip again at 3000 rpm\n>\n> Click to expand...\n\n  \n That makes sense.",
+      "sourceUrl": "https://fiatforum.com/punto-ii/154848-punto-van-1-3-td-multijet-check-engine-light.html"
     }
   ],
   "latestUpdate": {
-    "id": "2026-12-24T06:01:34.047009+00:00",
-    "updatedAt": "2026-12-24T06:01:34.047009+00:00",
-    "addedCount": 2,
-    "summary": "Trovate 2 nuove fonti ufficiali per Volkswagen T-Roc, in verifica.",
+    "id": "2026-12-25T05:58:24.352383+00:00",
+    "updatedAt": "2026-12-25T05:58:24.352383+00:00",
+    "addedCount": 1,
+    "summary": "Trovate 1 nuove fonti ufficiali per Dacia Duster, in verifica.",
     "details": [
-      "Volkswagen Italia: Volkswagen Italia: auto nuove, manutenzione e assistenza",
-      "Volkswagen Italia: REGGINI"
+      "Dacia Italia: DACIA DUSTER HYBRID 155: TECNOLOGIA VOTATA ALL’ EFFICIENZA - Dacia media website Italia"
     ],
     "sources": [
-      "https://www.volkswagen.it",
-      "https://www.volkswagen.it/it/rete/reggini.html"
+      "https://media.dacia.it/dacia-duster-hybrid-155-tecnologia-votata-all-efficienza?lang=ita"
     ],
     "vehicles": [
       {
-        "make": "Volkswagen",
-        "model": "T-Roc"
+        "make": "Dacia",
+        "model": "Duster"
       }
     ]
   }
