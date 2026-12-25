@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T13:44:46.266215+00:00",
-  "cursor": 13,
+  "updatedAt": "2026-12-25T22:53:24.502417+00:00",
+  "cursor": 16,
   "candidates": [
     {
       "status": "approved",
@@ -9489,23 +9489,67 @@
       "title": "Ford Puma 1.0T EcoBoost MHEV ST-Line SUV 5dr Petrol Hybrid Manual Euro 6 (s/s) (125 ps) review | What Car?",
       "snippet": "Log in\n\n# Ford Puma 1.0T EcoBoost MHEV ST-Line SUV 5dr Petrol Hybrid Manual Euro 6 (s/s) (125 ps)\n\nCategory: Sports SUV\n\nSection: Version review\n\nThe image maybe different from the version you have selected\n\nFord Puma ST front cornering\n\nFord Puma ST right driving\n\nFord Puma ST front driving\n\nFord Puma ST front right driving\n\nFord Puma ST front left driving\n\nFord Puma ST rear right driving\n\nFord Puma ST rear cornering\n\nFord Puma ST front left static\n\nFord Puma ST right static [...] Ford Puma ST rear left static\n\nFord Puma ST grille\n\nFord Puma ST headlights\n\nFord Puma ST alloy wheel\n\nFord Puma ST kickplate\n\nFord Puma ST rear lights\n\nFord Puma ST front seats\n\nFord Puma ST back seats\n\nFord Puma ST infotainment touchscreen\n\nFord Puma ST underfloor boot storage\n\nFord Puma ST rear cornering\n\nFord Puma ST dashboard\n\nFord Puma ST boot\n\nFord Puma ST steering wheel and screens\n\nFord Puma ST front cornering\n\nFord Puma ST front cornering\n\nFord Puma ST right driving [...] Ford Puma ST front driving\n\nFord Puma ST front right driving\n\nFord Puma ST front left driving\n\nFord Puma ST rear right driving\n\nFord Puma ST rear cornering\n\nFord Puma ST front left static\n\nFord Puma ST right static\n\nFord Puma ST rear left static\n\nFord Puma ST grille\n\nFord Puma ST headlights\n\n![Ford Puma ST alloy wheel](",
       "sourceUrl": "https://www.whatcar.com/ford/puma/suv/10t-ecoboost-mhev-st-line-suv-5dr-petrol-hybrid-manual-euro-6-ss-125-ps/version-0"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-25T22:53:24.502417+00:00",
+      "make": "Jeep",
+      "model": "Renegade",
+      "year": 2021,
+      "engine": "1.6 Multijet",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Jeep Renegade 1.0 T-GDI Night Eagle (12/21 - 03/22): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Rückrufe & Mängel des Jeep Renegade\n|  |  |\n|---|---|\n| Dauer | keine Angaben |\n| Halterbenachrichtigung durch | keine Angaben |\n| Zusätzliche Information | Eine fehlerhafte Bremspedalgruppe kann während der Fahrt zum Ausfall der Betriebsbremse führen. Abhilfe: Verstärkung des Bremspedals. Bekannte Vorfälle: 1 Vorfall bekannt. | [...] \n| Rückrufdatum | Dezember 2022 |\n| Anlass | Mangelhafter Katalysator |\n| Betroffene Modelle | Cherokee KL (07/14 - 08/18), RenegadeBU (09/18 - 10/25) |\n| Variante | nicht bekannt |\n| Bauzeitraum betroffener Fahrzeuge | 01/2015 - 10/2016 |\n| Anzahl betroffener Fahrzeuge | 331.526 (weltweit) |\n| Dauer | etwa 2 Stunden |\n| Halterbenachrichtigung durch | keine Angaben | [...] \n| Zusätzliche Information | Fahrzeuge überschreiten eventuell wegen einer Abnahme der CO/NOx-Umwandlungseffizienz, die durch den Betrieb des Katalysators bei hohen Temperaturen eingetreten ist, die vorgeschriebenen Abgaswerte. Es liegt kein Sicherheitsrisiko vor. Abhilfe: Einbau eines neuen Katalysators und Neuprogrammierung des Antriebsstrang Steuergeräts (PCM) und des Getriebesteuergeräts (TCM) mit der neuesten Software. |",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu-facelift/322634"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-25T22:53:24.502417+00:00",
+      "make": "Kia",
+      "model": "Sportage",
+      "year": 2017,
+      "engine": "1.7 CRDi",
+      "sourceName": "NHTSA",
+      "sourceType": "official_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "RENOTIFICATION IMPORTANT SAFETY RECALL",
+      "snippet": "# IMPORTANT SAFETY RECALL (Follow-Up Letter)\n(NHTSA Recall Number:17V224 ) This notice applies to your vehicle: (Insert VIN) July 25, 2017\n\n### Dear Kia Sportage Owner:\n\n### Kia has identified a defect in your vehicle which relates to motor vehicle safety.\n\nThis notice is a follow up letter sent to you in accordance with the requirements of the National Traffic and Motor Vehicle Safety Act. [...] \n## <u>What If You Have Already Paid To Have This Situation Corrected?</u>\nIf you have incurred expense to remedy this issue prior to the date of this notice, you may have the opportunity to obtain reimbursement for that expense. You may submit your receipts online to Kia via the Owners section (Contact Kia) of <u>www.kia.com</u> OR mail your documentation with the completed Request for Reimbursement Form included with this letter directly to Kia for review and consideration at the following address: [...] \n## forward a copy of this notice to the lessee within ten days.\n### <u>What If You Have Other Questions?</u>\n### <u>What If You Are A Vehicle Lessor?</u>\n\n## Federal regulation requires that any vehicle lessor receiving this recall notice must\n\nIf your dealer does not respond to your service request in a timely manner, we suggest that you call Kia’s Customer Care Center at 1-800-333-4542. This number has TTY capability.",
+      "sourceUrl": "https://static.nhtsa.gov/odi/rcl/2017/RCRN-17V224-0433.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-25T22:53:24.502417+00:00",
+      "make": "Kia",
+      "model": "Sportage",
+      "year": 2017,
+      "engine": "1.7 CRDi",
+      "sourceName": "NHTSA",
+      "sourceType": "official_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Part 573 Safety Recall Report 26V046",
+      "snippet": "# Part 573 Safety Recall Report 26V046\n## Vehicle Information\nThe recall population was determined by a review of vehicle production and supplier records. Affected VINs are traceable based on these records. The vehicles subject to this recall were not produced in VIN order. Customers seeking information about their specific vehicle will be referred to Kia’s Customer Care Center or their Kia dealer. [...] 2026-2026 KIA SPORTAGE Vehicle 4: Light Vehicles Product Category: Multipurpose Passenger Vehicle Product Type: Spark Ignition Fuel Fuel / Propulsion: Jul 24, 2025 - Nov 17, 2025 Production Dates: 7,340 Number of potentially involved:\n\nivdeeIlnyfeoarmatpioonrt:age vehicles manufactured from July 24, 2025 through November 17, CertainD2e0s2c6ripmto r S 2025 (7,340 units) [...] The recall population was determined by a review of vehicle production and supplier records. Affected VINs are traceable based on these records. The vehicles subject to this recall were not produced in VIN order. Customers seeking information about their specific vehicle will be referred to Kia’s Customer Care Center or their Kia dealer.\n\n2026-2026 KIA K5 Vehicle 5: Light Vehicles Product Category: Passenger Car Product Type: Spark Ignition Fuel Fuel / Propulsion:",
+      "sourceUrl": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V046-2043.pdf"
     }
   ],
   "latestUpdate": {
-    "id": "2026-12-25T05:58:24.352383+00:00",
-    "updatedAt": "2026-12-25T05:58:24.352383+00:00",
-    "addedCount": 1,
-    "summary": "Trovate 1 nuove fonti ufficiali per Dacia Duster, in verifica.",
+    "id": "2026-12-25T22:53:24.502417+00:00",
+    "updatedAt": "2026-12-25T22:53:24.502417+00:00",
+    "addedCount": 2,
+    "summary": "Trovate 2 nuove fonti ufficiali per Kia Sportage, in verifica.",
     "details": [
-      "Dacia Italia: DACIA DUSTER HYBRID 155: TECNOLOGIA VOTATA ALL’ EFFICIENZA - Dacia media website Italia"
+      "NHTSA: RENOTIFICATION IMPORTANT SAFETY RECALL",
+      "NHTSA: Part 573 Safety Recall Report 26V046"
     ],
     "sources": [
-      "https://media.dacia.it/dacia-duster-hybrid-155-tecnologia-votata-all-efficienza?lang=ita"
+      "https://static.nhtsa.gov/odi/rcl/2017/RCRN-17V224-0433.pdf",
+      "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V046-2043.pdf"
     ],
     "vehicles": [
       {
-        "make": "Dacia",
-        "model": "Duster"
+        "make": "Kia",
+        "model": "Sportage"
       }
     ]
   }
