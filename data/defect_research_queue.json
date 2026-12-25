@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T05:58:24.352383+00:00",
-  "cursor": 10,
+  "updatedAt": "2026-12-25T13:44:46.266215+00:00",
+  "cursor": 13,
   "candidates": [
     {
       "status": "approved",
@@ -9405,6 +9405,90 @@
       "title": "Punto Van 1.3 TD Multijet - Check engine light | FIAT Punto (Mk2/2b) | The FIAT Forum",
       "snippet": "# Currently reading: Technical Punto Van 1.3 TD Multijet - Check engine light\nHaving problems with a Fiat Punto van (1.3 TD Multijet) :confused:  \n   \n The \"check engine\" light comes on at somewhere around maximum boost and it goes into limp mode.  \n   \n The fault code read reports error P0238 (Air supply circuit - Turbocharger Boost Sensor A Circuit High), which FIAT said could be due to either a faulty MAP sensor or air flow meter. [...] had the same problem on my diesel panda .. its the waste gate seized on the back of the turbo cos at around 3000rpm its should start to open but when its seized closed the pressure gets too high and the sensor lets you know at the same time putting the engine in to limp home mode .It will reset on start up but will trip again at 3000 rpm\n\nLast edited:\n\nrallycinq\n\n#### rallycinq\n\n##### Autotest Special\n\n  Parked in the garage\n\nJoined\n:   Mar 19, 2002\n\nMessages\n:   24,592\n\nPoints\n:   4,003 [...] \n\nLocation\n:   Lake District....Moist\n* #7\n> notsmartcars said:\n>\n> had the same problem on my diesel panda .. its the waste gate seized on the back of the turbo cos at around 3000rpm its should start to open but when its seized closed the pressure gets too high and the sensor lets you know at the same time putting the engine in to limp home mode .It will reset on start up but will trip again at 3000 rpm\n>\n> Click to expand...\n\n  \n That makes sense.",
       "sourceUrl": "https://fiatforum.com/punto-ii/154848-punto-van-1-3-td-multijet-check-engine-light.html"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-25T13:44:46.266215+00:00",
+      "make": "Ford",
+      "model": "Fiesta",
+      "year": 2018,
+      "engine": "1.0 EcoBoost",
+      "sourceName": "What Car? Reliability Survey",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Used Ford Fiesta 2017-2024 review | What Car?",
+      "snippet": "# Used Ford Fiesta 2017-2024 review\n## Used cars available now\nEngines and performance: Like its rivals, the Fiesta has a wide range of engines. The petrol range consists of a 1.1-litre petrol with either 69bhp or 84bhp; a fantastic turbocharged 1.0-litre three-cylinder EcoBoost in 99bhp, 123bhp and 138bhp states of tune, or a 1.5-litre diesel with 84bhp or 118bhp power outputs. Later models incorporate mild-hybrid technology in the 1.0-litre EcoBoost 125 and 155 versions. [...] \n## Reliability\nThe Ford Fiesta is generally dependable, according to real-world owner reviews analysed as part of our annual What Car? Reliability Survey. While 1.1-litre manual models are robust, the 1.0-litre EcoBoost can suffer \"wet belt\" engine issues. Owners also reported infotainment glitches and pricey automatic gearbox repairs, making a full service history vital.\n\nTo find out more about used Ford Fiesta reliability, head to our dedicated reliability page. [...] \n\n## Our recommendations\n## Tips & Advice\n\nUsed Ford Fiesta 2017-2024 side driving\n\n### Which used Ford Fiesta should I buy?\n\nEngine\n\nNext to the turbocharged engines, the basic 1.1-litre petrol is underwhelming and best avoided. The diesel only makes sense if you do big mileages, so we’d stick with the 1.0-litre three-cylinder EcoBoost because it copes well with all situations.",
+      "sourceUrl": "http://www.whatcar.com/car-reviews/ford/fiesta-hatchback/full-review/25846-5"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-25T13:44:46.266215+00:00",
+      "make": "Ford",
+      "model": "Focus",
+      "year": 2020,
+      "engine": "1.0 EcoBoost mild hybrid",
+      "sourceName": "Forum Auto Caradisiac",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Courroie d'entraînement de pompe à huile désagrégée et casse moteur - Focus - Ford - Forum Marques Automobile",
+      "snippet": "19 janvier 20242 a Bonjour, Je partage ici ma situation, en espérant que cela aidera d'autres personnes (promis j'essaie de faire bref) ! FORD FOCUS 1.0L ECOBOOST 125cv ACTIVE BVA Véhicule mis en circulation le 27.05.2019, acheté (pour ma part) le 12.01.2021 chez AUTOMOBILES ANDREU à 31.049km. Panne arrivée le 11.03.2022 sur autoroute avec un message indiquant \"pression d'huile moteur basse\" suivi d'une perte de puissance instantanée. [...] 14 mars 20242 a Bonjour , meme problème qui vient juste d’arriver sur ma Ford focus 1l ecoboost 125 acheté en septembre 2020 chez Ford . Le véhicule a 60000 km et après avoir faire l’entretien chez point S, indiquateur disant que la pression d’huile est basse , puis qu’il faut prévoir une révision . diagnistic chez Ford , la courroie d’entraînement a rompu et les frais sont déjà très élevés sans savoir si le moteur est encore bon. [...] Facebook : les indignés de ford\n\n3 avril 20242 a J'ai subi la même avarie à 73000kms, Focus 1.0 Ecoboost 125ch BVA de 2018. Véhicule achetée d'occasion en 2021 en concession Ford (Toulouse). Le problème s'est produit il y a un an environ, bruit différent qu'à l'habitude au démarrage, puis au bout de quelques kms, voyant moteur rouge. Je fais intervenir la dépanneuse qui envoi la voiture dans le garage Ford le plus proche pour un premier contrôle.",
+      "sourceUrl": "https://forum-auto.caradisiac.com/topic/605520-courroie-dentra%C3%AEnement-de-pompe-%C3%A0-huile-d%C3%A9sagr%C3%A9g%C3%A9e-et-casse-moteur"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-25T13:44:46.266215+00:00",
+      "make": "Ford",
+      "model": "Focus",
+      "year": 2020,
+      "engine": "1.0 EcoBoost mild hybrid",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Ford Focus Turnier 1.0 EcoBoost Hybrid Titanium PowerShift Automatik (08/23 - 11/25): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Technische Daten des Ford Focus Turnier 1.0 EcoBoost Hybrid Titanium PowerShift Automatik (08/23 - 11/25)\n## Allgemein\n| Kategorie | Herstellerangabe |\n|---|---|\n| Marke | Ford |\n| Modell | Focus Turnier 1.0 EcoBoost Hybrid |\n| Typ | Titanium PowerShift Automatik |\n| Baureihe | Focus (DEH) (02/22 - 11/25) |\n| Herstellerinterne Baureihenbezeichnung | DEH |\n| Modellstart | 08/23 |\n| Modellende | 11/25 | [...] \n## Motor und Antrieb\n| Kategorie | Herstellerangabe |\n|---|---|\n| Motorart | Otto (Mild-Hybrid) |\n| Motorcode | M0DC |\n| Leistung maximal in kW (Systemleistung) | 114 |\n| Leistung maximal in PS (Systemleistung) | 155 |\n| Drehmoment (Systemleistung) | 190 Nm |\n| Kraftstoffart | Super |\n| Antriebsart | Vorderrad |\n| Getriebeart | Automat. Schaltgetriebe (Doppelkupplung) |\n| Anzahl Gänge | 7 | [...] \n## Messwerte Hersteller\n| Kategorie | Herstellerangabe |\n|---|---|\n| Beschleunigung 0-100km/h | 8,4 s |\n| Höchstgeschwindigkeit | 206 km/h |\n| Fahrgeräusch | 68 dB |\n| Verbrauch Kurzstrecke (WLTP) | 6,8 l/100 km |\n| Verbrauch Stadtrand (WLTP) | 5,3 l/100 km |\n| Verbrauch Landstraße (WLTP) | 4,5 l/100 km |\n| Verbrauch Autobahn (WLTP) | 5,6 l/100 km |\n| Verbrauch kombiniert (WLTP) | 5,4 l/100 km |\n| CO2-Wert kombiniert (WLTP) | 121 g/km |\n| Tankgröße | 52,0 l |",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/iv-facelift/338644"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-25T13:44:46.266215+00:00",
+      "make": "Ford",
+      "model": "Focus",
+      "year": 2020,
+      "engine": "1.0 EcoBoost mild hybrid",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Ford Focus IV (1. Facelift): Technische Daten, Preise | ADAC",
+      "snippet": "Ford Focus 1.0 EcoBoost Hybrid Titanium Design (02/22 - 07/23)\n\nFord Focus 1.0 EcoBoost Hybrid Titanium Design PowerShift Automatik (02/22 - 07/23)\n\nFord Focus 1.0 EcoBoost Hybrid Titanium Style (04/22 - 09/22)\n\nFord Focus 1.0 EcoBoost Hybrid Titanium Style PowerShift Automatik (04/22 - 09/22)\n\nFord Focus 1.0 EcoBoost Hybrid Titanium (03/22 - 11/25)\n\nFord Focus 1.0 EcoBoost Hybrid Titanium (08/23 - 11/25)\n\nFord Focus 1.0 EcoBoost Hybrid Titanium Edition (07/24 - 11/25) [...] Ford Focus 1.0 EcoBoost Hybrid ST-Line Design PowerShift Automatik (02/22 - 07/23)\n\nFord Focus 1.0 EcoBoost Hybrid ST-Line Style (04/22 - 09/22)\n\nFord Focus 1.0 EcoBoost Hybrid ST-Line Style PowerShift Automatik (04/22 - 09/22)\n\nFord Focus 1.0 EcoBoost Hybrid ST-Line (03/22 - 02/25)\n\nFord Focus 1.0 EcoBoost Hybrid ST-Line (08/23 - 11/25)\n\nFord Focus 1.0 EcoBoost Hybrid ST-Line PowerShift Automatik (03/22 - 07/23)\n\nFord Focus 1.0 EcoBoost Hybrid ST-Line X (03/22 - 02/25) [...] Ford Focus 1.0 EcoBoost Hybrid ST-Line X (08/23 - 11/25)\n\nFord Focus 1.0 EcoBoost Hybrid ST-Line X PowerShift Automatik (03/22 - 07/23)\n\nFord Focus 1.0 EcoBoost Hybrid ST-Line Vignale (03/22 - 09/22)\n\nFord Focus 1.0 EcoBoost Hybrid ST-Line Vignale PowerShift Automatik (03/22 - 09/22)\n\nFord Focus 1.0 EcoBoost Hybrid Titanium (03/22 - 07/23)\n\nFord Focus 1.0 EcoBoost Hybrid Titanium PowerShift Automatik (03/22 - 08/23)\n\nFord Focus 1.0 EcoBoost Hybrid Titanium PowerShift Automatik (08/23 - 11/25)",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/iv-facelift"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-25T13:44:46.266215+00:00",
+      "make": "Ford",
+      "model": "Puma",
+      "year": 2021,
+      "engine": "1.0 EcoBoost mild hybrid",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Ford Puma 1.0 EcoBoost Hybrid ST PowerShift Automatik (ab 09/25): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Technische Daten des Ford Puma 1.0 EcoBoost Hybrid ST PowerShift Automatik (ab 09/25)\n## Motor und Antrieb\n| Kategorie | Herstellerangabe |\n|---|---|\n| Motorart | Otto (Mild-Hybrid) |\n| Motorcode | Q0JA |\n| Leistung maximal in kW (Systemleistung) | 117 |\n| Leistung maximal in PS (Systemleistung) | 160 |\n| Drehmoment (Systemleistung) | 200 Nm |\n| Kraftstoffart | Super |\n| Antriebsart | Vorderrad |\n| Getriebeart | Automat. Schaltgetriebe (Doppelkupplung) |\n| Anzahl Gänge | 7 | [...] \n## Preise und Ausstattung\n| Kategorie | Herstellerangabe |\n|---|---|\n| Grundpreis | 41300 Euro |\n| Klassenübliche Ausstattung nach ADAC-Vorgabe | 0 Euro |\n| Klimaanlage | Serie |\n| Zentralverriegelung | Serie |\n| Fensterheber elektr. vorne | Serie |\n| Fensterheber elektr. hinten | Serie |\n| Einparkhilfe | Serie |\n| Einparkhilfe - Bezeichnung | vo.+hi. mit Rückfahrkamera |\n| Berganfahrassistent | Serie |\n| Radio | Serie |\n| Radio - Bezeichnung | Ford Navigationssystem inkl Ford SYNC 4 | [...] \n# Rückrufe & Mängel des Ford Puma\n|  |  |\n|---|---|\n| Rückrufdatum | Juni 2025 |\n| Anlass | Schlagwort: Brandgefahr |\n| Betroffene Modelle | Fiesta VIII (03/22 - 07/23), Fiesta VIII (06/17 - 01/22), Puma II (03/20 - 08/24), Puma II (ab 04/24), Tourneo Courier 1. Generation (05/18 - 03/22), Tourneo Courier 2. Generation (ab 10/23), Transit Courier 1. Generation (05/18 - 09/23), Transit Courier 2. Gene",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/puma/ii-facelift/344243"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-25T13:44:46.266215+00:00",
+      "make": "Ford",
+      "model": "Puma",
+      "year": 2021,
+      "engine": "1.0 EcoBoost mild hybrid",
+      "sourceName": "What Car? Reliability Survey",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Ford Puma 1.0T EcoBoost MHEV ST-Line SUV 5dr Petrol Hybrid Manual Euro 6 (s/s) (125 ps) review | What Car?",
+      "snippet": "Log in\n\n# Ford Puma 1.0T EcoBoost MHEV ST-Line SUV 5dr Petrol Hybrid Manual Euro 6 (s/s) (125 ps)\n\nCategory: Sports SUV\n\nSection: Version review\n\nThe image maybe different from the version you have selected\n\nFord Puma ST front cornering\n\nFord Puma ST right driving\n\nFord Puma ST front driving\n\nFord Puma ST front right driving\n\nFord Puma ST front left driving\n\nFord Puma ST rear right driving\n\nFord Puma ST rear cornering\n\nFord Puma ST front left static\n\nFord Puma ST right static [...] Ford Puma ST rear left static\n\nFord Puma ST grille\n\nFord Puma ST headlights\n\nFord Puma ST alloy wheel\n\nFord Puma ST kickplate\n\nFord Puma ST rear lights\n\nFord Puma ST front seats\n\nFord Puma ST back seats\n\nFord Puma ST infotainment touchscreen\n\nFord Puma ST underfloor boot storage\n\nFord Puma ST rear cornering\n\nFord Puma ST dashboard\n\nFord Puma ST boot\n\nFord Puma ST steering wheel and screens\n\nFord Puma ST front cornering\n\nFord Puma ST front cornering\n\nFord Puma ST right driving [...] Ford Puma ST front driving\n\nFord Puma ST front right driving\n\nFord Puma ST front left driving\n\nFord Puma ST rear right driving\n\nFord Puma ST rear cornering\n\nFord Puma ST front left static\n\nFord Puma ST right static\n\nFord Puma ST rear left static\n\nFord Puma ST grille\n\nFord Puma ST headlights\n\n![Ford Puma ST alloy wheel](",
+      "sourceUrl": "https://www.whatcar.com/ford/puma/suv/10t-ecoboost-mhev-st-line-suv-5dr-petrol-hybrid-manual-euro-6-ss-125-ps/version-0"
     }
   ],
   "latestUpdate": {
