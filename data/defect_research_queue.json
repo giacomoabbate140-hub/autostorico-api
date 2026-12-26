@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T22:53:24.502417+00:00",
-  "cursor": 16,
+  "updatedAt": "2026-12-26T05:51:45.132614+00:00",
+  "cursor": 19,
   "candidates": [
     {
       "status": "approved",
@@ -9531,25 +9531,65 @@
       "title": "Part 573 Safety Recall Report 26V046",
       "snippet": "# Part 573 Safety Recall Report 26V046\n## Vehicle Information\nThe recall population was determined by a review of vehicle production and supplier records. Affected VINs are traceable based on these records. The vehicles subject to this recall were not produced in VIN order. Customers seeking information about their specific vehicle will be referred to Kia’s Customer Care Center or their Kia dealer. [...] 2026-2026 KIA SPORTAGE Vehicle 4: Light Vehicles Product Category: Multipurpose Passenger Vehicle Product Type: Spark Ignition Fuel Fuel / Propulsion: Jul 24, 2025 - Nov 17, 2025 Production Dates: 7,340 Number of potentially involved:\n\nivdeeIlnyfeoarmatpioonrt:age vehicles manufactured from July 24, 2025 through November 17, CertainD2e0s2c6ripmto r S 2025 (7,340 units) [...] The recall population was determined by a review of vehicle production and supplier records. Affected VINs are traceable based on these records. The vehicles subject to this recall were not produced in VIN order. Customers seeking information about their specific vehicle will be referred to Kia’s Customer Care Center or their Kia dealer.\n\n2026-2026 KIA K5 Vehicle 5: Light Vehicles Product Category: Passenger Car Product Type: Spark Ignition Fuel Fuel / Propulsion:",
       "sourceUrl": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V046-2043.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-26T05:51:45.132614+00:00",
+      "make": "Land Rover",
+      "model": "Range Rover Evoque",
+      "year": 2017,
+      "engine": "2.0 Ingenium diesel",
+      "sourceName": "Forum Quattroruote",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Range Rover Evoque 150 cv - motore da sostituire e garanzia | Il Forum di Quattroruote",
+      "snippet": "<strong>Il motore 2.0 diesel ingegno &quot;come si chiama&quot; , e&#x27; uno dei motivi per cui tanti clienti sono ritornati alla triade tedesca</strong>. Poi sempre tranvate di altissimo livello. Massima solidarietà e per approfondire vai a dare una occhiata ai contenuti di molti post sull'argomento affidabilità - diluizione olio da rigenerazioni interrotte - controalberi di bilanciamento e non ultimo catena di distribuzione oggetto di numerosissime sostituzioni anche con soli 40.000 km per difettosità congenita. girando sul web nei siti dedicati dei proprietari trovi molte informazioni. Fatti un giro sul forum evoque italiano, ci sono decine di post come i tuoi, purtroppo la tua evoque è una delle prime con motore ingenium famoso per essere il peggio esistente come affidabilità e tuttora continuano a dare problemi Stante la residenza dello scrivente a sud dell'isola non è stato possibile interloquire personalmente con meccanici o tecnici dell'officina di Sassari ma unicamente telefonicamente e via mail. Alla richiesta di chiarire cosa fosse accaduto all’autovettura è stato risposto che il motore era da sostituire preventivando una spesa di circa € 12.600,00.",
+      "sourceUrl": "https://forum.quattroruote.it/threads/range-rover-evoque-150-cv-motore-da-sostituire-e-garanzia.139738/"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-26T05:51:45.132614+00:00",
+      "make": "Land Rover",
+      "model": "Range Rover Evoque",
+      "year": 2017,
+      "engine": "2.0 Ingenium diesel",
+      "sourceName": "Baby Range Rover Forum",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "babyRR.com - The Range Rover Evoque Forum",
+      "snippet": "babyRR.com - The Range Rover Evoque Forum\n|  |\n| --- |\n| Maintenance This forum contains threads relating to maintenance of your Range Rover Evoque  Sub Forums: Forum Contains New PostsService Information | 247 | 1,866 | Time for a new battery 20...  31-12-2025 04:38am by benzina |\n| Technical Discussions about the more technical details of the Range Rover Evoque | 603 | 4,688 | Code P062A and No Start  31-01-2026 02:48pm by mwestcrew | [...] \n| In Car Electronics Topics related to the Range Rover Evoque regarding in-car electronics including sat-nav, GPS, audio systems and iPod connectivity | 382 | 3,351 | CarPlay stopped working a...  29-05-2026 04:18am by paros\\_fan | [...] \n| Official LR Announcements Information releases from Land Rover about the Evoque | 10 | 134 | Engine fuel pipe recall  23-09-2016 03:58pm by bigmac3161 |",
+      "sourceUrl": "https://babyrr.com/forum"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-26T05:51:45.132614+00:00",
+      "make": "Land Rover",
+      "model": "Range Rover Evoque",
+      "year": 2017,
+      "engine": "2.0 Ingenium diesel",
+      "sourceName": "Land Rover Italia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Panoramica - Proprietà - Land Rover",
+      "snippet": "# SERVIZI CONNESSI\nIl programma di assistenza in caso di incidente consente di accedere alla nostra rete di centri di riparazione. Gli specialisti di questi centri sono sottoposti a una formazione completa e certificata per poter affrontare qualsiasi problema, dalle imperfezioni minori ai gravi danni da collisione. Ci impegniamo a garantire che la tua Land Rover sia riparata seguendo gli standard più rigorosi.\n\nTROVA UN CONCESSIONARIO\n\nRange Rover Evoque automatic gear box",
+      "sourceUrl": "https://www.landrover.it/ownership/index.html"
     }
   ],
   "latestUpdate": {
-    "id": "2026-12-25T22:53:24.502417+00:00",
-    "updatedAt": "2026-12-25T22:53:24.502417+00:00",
-    "addedCount": 2,
-    "summary": "Trovate 2 nuove fonti ufficiali per Kia Sportage, in verifica.",
+    "id": "2026-12-26T05:51:45.132614+00:00",
+    "updatedAt": "2026-12-26T05:51:45.132614+00:00",
+    "addedCount": 1,
+    "summary": "Trovate 1 nuove fonti ufficiali per Land Rover Range Rover Evoque, in verifica.",
     "details": [
-      "NHTSA: RENOTIFICATION IMPORTANT SAFETY RECALL",
-      "NHTSA: Part 573 Safety Recall Report 26V046"
+      "Land Rover Italia: Panoramica - Proprietà - Land Rover"
     ],
     "sources": [
-      "https://static.nhtsa.gov/odi/rcl/2017/RCRN-17V224-0433.pdf",
-      "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V046-2043.pdf"
+      "https://www.landrover.it/ownership/index.html"
     ],
     "vehicles": [
       {
-        "make": "Kia",
-        "model": "Sportage"
+        "make": "Land Rover",
+        "model": "Range Rover Evoque"
       }
     ]
   }
