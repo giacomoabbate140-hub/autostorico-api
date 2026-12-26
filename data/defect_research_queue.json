@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T13:00:13.418934+00:00",
-  "cursor": 22,
+  "updatedAt": "2026-12-26T21:48:35.415460+00:00",
+  "cursor": 25,
   "candidates": [
     {
       "status": "approved",
@@ -9615,6 +9615,48 @@
       "title": "https://www.mit.gov.it/nfsmitgov/files/media/documentazione/2022-10/Bollettino_semestrale_di_richiamo_dei_v_tosi___n_23_2012.pdf",
       "snippet": "1 BOLLETTINO SEMESTRALE DI RICHIAMO DEI VEICOLI DIFETTOSI E’ il ventitreesimo numero del “Bollettino semestrale di richiamo dei veicoli difettosi” che il Ministero dei Trasporti stampa semestralmente in applicazione degli accordi relativi alle norme di autodisciplina sui difetti degli autoveicoli, motoveicoli e ciclomotori. In esso sono riportate le “campagne” in corso. In base a tali accordi, i costruttori e concessionari di autoveicoli, motoveicoli e ciclomotori comunicano al Dipartimento dei [...] veicoli Al 31 dicembre 2010, risanati 331948 veicoli Al 30 giugno 2011, risanati 331948 veicoli Al 31 dicembre 2011, risanati 331948 veicoli Al 30 giugno 2012, risanati 331948 veicoli 4 7 OPEL CORSA C diesel Periodo di produzione: anni 2001-2002 Numero veicoli da richiamare: 18.000 Difetto: possibile fessurazione dell’involucro della batteria. Inizio campagna di richiamo: febbraio 2002 Al 28 febbraio 2003, risanato il 67% dei veicoli richiamati Al 30 giugno 2003, risanati 13805 veicoli Al 30 [...] 15667 veicoli Al 31 dicembre 2011, risanati 15667 veicoli Al 30 giugno 2012, risanati 15667 veicoli 5 8 OPEL CORSA C Periodo di produzione: 2002 Numero veicoli da richiamare: 3600 Difetto: dispositivo di blocco guida sedili anteriori difettoso Inizio campagna di richiamo: febbraio 2002 Al 28 febbraio 2003, risanato il 55% dei veicoli richiamati Al 30 giugno 2003, risanati 2367 veicoli Al 30 giugno 2004, risanati 2566 veicoli Al 31 dicembre 2004, risanati 2580 veicoli Al 30 giugno 2005, risanati",
       "sourceUrl": "https://www.mit.gov.it/nfsmitgov/files/media/documentazione/2022-10/Bollettino_semestrale_di_richiamo_dei_v_tosi___n_23_2012.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-26T21:48:35.415460+00:00",
+      "make": "Renault",
+      "model": "Clio",
+      "year": 2018,
+      "engine": "0.9 TCe",
+      "sourceName": "Forum Quattroruote",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Nuova Clio TCE 100 GPL | Page 3 | Il Forum di Quattroruote",
+      "snippet": "Allora ho dovuto lasciare la clio in offina un mese per <strong>via di un difetto impianto a gpl che comutava abbastanza velocemente a freddo da benz a gpl e poi alla prima accelerata</strong>… Ragazzi , sono due settimane che ho la clio in officina? Mi hanno cambiato la centralina gpl e non la sanno mappare. Dio mio in che mani sono caduto e per un altra settimana non se ne parla di riaverla Scusate l'ignoranza -non ho mai avuto auto a gpl né di fabbrica né aftermarket- in questi casi... Allora ho dovuto lasciare la clio in offina un mese per via di un difetto impianto a gpl che comutava abbastanza velocemente a freddo da benz a gpl e poi alla prima accelerata tornava a benzina. Hanno dovuto sostituire la centralina motore. Ne è arrivata una sbagliata. Riordinata e hanno avuto problemi a rimappare la chiave di accensione che a detta loro la modalità è che renault invia il codice ed entro un ora deve essere inserito. No devi andare in concessionaria perchè è un impianto venduto direttamente da Renault. Solitamente poi sono centraline blindate dove solo il concessionario ufficiale può modificare i parametri... Scusate l'ignoranza -non ho mai avuto auto a gpl né di fabbrica né aftermarket- in questi casi con auto in garanzia uno deve andare per forza ad un'officina Renault o può andare anche ad un'officina della marca dell'impianto anche se di fabbrica (che credo sia Landi se non ricordo male)?",
+      "sourceUrl": "https://forum.quattroruote.it/threads/nuova-clio-tce-100-gpl.133350/page-3"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-26T21:48:35.415460+00:00",
+      "make": "Renault",
+      "model": "Clio",
+      "year": 2018,
+      "engine": "0.9 TCe",
+      "sourceName": "Forum Quattroruote",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Clio nuova ferma in officina con meno di 3000km | Il Forum di Quattroruote",
+      "snippet": "Al ritiro dal concessionario <strong>i sensori che supportano i sistemi di guida assistita non funzionavano</strong>. Dopo che il servizio clienti ha asserito che il pezzo di ricambio non era in Italia (questo di venerdi) senza alcuna tempistica di consegna e successiva sfuriata della mia compagna...il lunedi magicamente un pezzo di ricambio è apparso il lunedi successivo nella concessionaria dove l'auto era in riparazione e il giorno successivo l'auto sistemata ci è stata riconsegnata. Vien da pensare che sia un problema diffuso, magari di un lotto di vetture, e che stiano gestendo i casi con meno pezzi di ricambio di quanti ne servirebbero (forse faranno una campagna di richiamo?) e se uno alza la voce fanno scalarela sua priorità. Allora è probabile che la tua non sarà l'unica con questo problema, che sembra derivare proprio da errato montaggio (magari serraggio delle viti con coppia insufficiente). È probabile che a breve possano disporre anche un richiamo per quel lotto di vetture, cosa che spesso accade quando in fabbrica si sviluppano difetti non immediatamente riscontrabili. Il giorno dopo l'auto è stata trainata in officina Renault e si è scoperto che la puleggia si è staccata dalla sua sede cadendo all'interno del cofano insieme alla cinghia. Secondo l'officina è un difetto di assemblaggio e ci hanno assicurato non ci sono danni al motore o ad altre parti.",
+      "sourceUrl": "https://forum.quattroruote.it/threads/clio-nuova-ferma-in-officina-con-meno-di-3000km.135795/"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-26T21:48:35.415460+00:00",
+      "make": "Renault",
+      "model": "Clio",
+      "year": 2018,
+      "engine": "0.9 TCe",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "ADAC Gebrauchtwageninformation",
+      "snippet": "# Dfür einen Kleinwagen ausreichend Platz zur Verfügung. Das Kofferraumvolumen befindet sich auf etwa durch-\nordentliche Verarbeitung, vorn und hinten genug Platz, sichere Straßenlage, kräftige Bremsen, großer und gut zugänglicher Kofferraum (Kombi), große Motorenauswahl zu weiche Sitzlehnen, ESP nicht serienmäßig, schlechte Langzeitqualität\n\nGebrauchtwageninfo: Renault Clio (2005-2014) Diesel ADAC e. V. | 81360 München\n\n(Pannenstatistik 2023)\n\n#### Zuverlässigkeit\n\nErstzulassungsjahr 33,8 26,7 24,8 22,1 18,4 17,2 17,6 22,2 22,2 31,7 ADAC-Bewertung [...] Mängel und<sub>De</sub>Rr Cü<sub>lioIII(Typ</sub>ckrufeR) schneidet im TÜV-Report schlecht ab. Die Anzahl der Autos ohne Mängel bei Allgemein der HU ist weit unterdurchschnittlich. Bekannte Problemstellen sind brechende Fahrwerksfe- dern, ausgeschlagene Lenkgelenke und stark verschlissene Bremsbauteile. Außerdem patzt der Clio in allen Licht-Disziplinen. In der ADAC Pannenstatistik kommt der Renault auf gute Werte bei älteren Modellen. Junge Modelle schleiden schlechter ab. [...] \n##### pro km [Cent]\n\n#### Garantien\n\nDer Clio hat eine allgemeine Garantie von zwei Jahren. Zudem gibt Renault drei Jahre Garantie auf den Lack und zwölf Jahre Garantie gegen Durchrostung.\n\nDie genauen Garantien je Fahrzeug finden Sie in der ADAC Autodatenbank unter. www.adac.de/autodatenbank\n\n(iEeurto daNnCAPhr) steifer Fahrgastzelle sowie Front-, Seiten-, Vorhangairbag",
+      "sourceUrl": "https://assets.adac.de/Autodatenbank/GWInfo/gw0170-renault-clio-2005-2014-diesel-bericht.pdf"
     }
   ],
   "latestUpdate": {
