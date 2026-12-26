@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T05:51:45.132614+00:00",
-  "cursor": 19,
+  "updatedAt": "2026-12-26T13:00:13.418934+00:00",
+  "cursor": 22,
   "candidates": [
     {
       "status": "approved",
@@ -9573,23 +9573,69 @@
       "title": "Panoramica - Proprietà - Land Rover",
       "snippet": "# SERVIZI CONNESSI\nIl programma di assistenza in caso di incidente consente di accedere alla nostra rete di centri di riparazione. Gli specialisti di questi centri sono sottoposti a una formazione completa e certificata per poter affrontare qualsiasi problema, dalle imperfezioni minori ai gravi danni da collisione. Ci impegniamo a garantire che la tua Land Rover sia riparata seguendo gli standard più rigorosi.\n\nTROVA UN CONCESSIONARIO\n\nRange Rover Evoque automatic gear box",
       "sourceUrl": "https://www.landrover.it/ownership/index.html"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-26T13:00:13.418934+00:00",
+      "make": "Opel",
+      "model": "Corsa",
+      "year": 2019,
+      "engine": "1.2 benzina",
+      "sourceName": "Ministero delle infrastrutture e dei trasporti",
+      "sourceType": "official_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "1 BOLLETTINO SEMESTRALE DI RICHIAMO DEI VEICOLI DIFETTOSI",
+      "snippet": "109 <strong>OPEL CORSA D/CORSA E</strong> · Costruttori alla data del 30 giugno 2018. N.B. Campagna di richiamo 1, conclusa al 31 dicembre 2008 ... ADAM OPEL A.G. NOTA: Campagna di richiamo n. Campagne di richiamo n. dell’avvio di “campagne di richiamo” dei veicoli nei quali siano stati accertati difetti di",
+      "sourceUrl": "https://www.mit.gov.it/sites/default/files/media/documentazione/2018-09/Bollettino%20semestrale%20di%20richiamo%20dei%20veicoli%20difettosi%20n.35.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-26T13:00:13.418934+00:00",
+      "make": "Opel",
+      "model": "Corsa",
+      "year": 2019,
+      "engine": "1.2 benzina",
+      "sourceName": "Ministero delle infrastrutture e dei trasporti",
+      "sourceType": "official_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "https://www.mit.gov.it/sites/default/files/media/documentazione/2017-09/Bollettino%20semestrale%20di%20richiamo%20dei%20veicoli%20difettosi%20n33.pdf",
+      "snippet": "1 BOLLETTINO SEMESTRALE DI RICHIAMO DEI VEICOLI DIFETTOSI E’ il trentatreesimo numero del “Bollettino di richiamo dei veicoli difettosi” che il Ministero dei Trasporti stampa semestralmente in applicazione degli accordi relativi alle norme di autodisciplina sui difetti degli autoveicoli, motoveicoli e ciclomotori. In esso sono riportate le “campagne” in corso: i dati esposti sono quelli pervenuti dai Costruttori alla data del 31 luglio 2017. In base a tali accordi, i Costruttori e Concessionari [...] risanati 15.000 veicoli Al 30 giugno 2009, risanati 15667 veicoli Al 31 dicembre 2012, risanati 15667 veicoli Al 30 giugno 2016, risanati 14671 veicoli 8 OPEL CORSA C Periodo di produzione: 2002 Numero veicoli da richiamare: 3673 Difetto: dispositivo di blocco guida sedili anteriori difettoso Inizio campagna di richiamo: febbraio 2002 Al 30 giugno 2003, risanati 2367 veicoli Al 30 giugno 2016, risanati 2704 veicoli 4 9 OPEL SPEEDSTER produzione LOTUS Periodo di produzione: anni 2001 - 2002 [...] richiamo: settembre 2006 Al 30 giugno 2007, risanati 71 veicoli Al 30 giugno 2016, risanati 143 veicoli 24 OPEL CORSA Periodo di produzione: non indicato Numero veicoli da richiamare: 31040 Difetto: possibile non corretta saldatura braccio trasversale anteriore Inizio campagna di richiamo: maggio 2007 Al 31 dicembre 2008, risanati 28.353 veicoli Al 31 dicembre 2009, risanati 28.571 veicoli Al 30 giugno 2010, risanati 28.881 veicoli Al 31 dicembre 2010, risanati 28881 veicoli Al 30 giugno 2011,",
+      "sourceUrl": "https://www.mit.gov.it/sites/default/files/media/documentazione/2017-09/Bollettino%20semestrale%20di%20richiamo%20dei%20veicoli%20difettosi%20n33.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-26T13:00:13.418934+00:00",
+      "make": "Opel",
+      "model": "Corsa",
+      "year": 2019,
+      "engine": "1.2 benzina",
+      "sourceName": "Ministero delle infrastrutture e dei trasporti",
+      "sourceType": "official_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "https://www.mit.gov.it/nfsmitgov/files/media/documentazione/2022-10/Bollettino_semestrale_di_richiamo_dei_v_tosi___n_23_2012.pdf",
+      "snippet": "1 BOLLETTINO SEMESTRALE DI RICHIAMO DEI VEICOLI DIFETTOSI E’ il ventitreesimo numero del “Bollettino semestrale di richiamo dei veicoli difettosi” che il Ministero dei Trasporti stampa semestralmente in applicazione degli accordi relativi alle norme di autodisciplina sui difetti degli autoveicoli, motoveicoli e ciclomotori. In esso sono riportate le “campagne” in corso. In base a tali accordi, i costruttori e concessionari di autoveicoli, motoveicoli e ciclomotori comunicano al Dipartimento dei [...] veicoli Al 31 dicembre 2010, risanati 331948 veicoli Al 30 giugno 2011, risanati 331948 veicoli Al 31 dicembre 2011, risanati 331948 veicoli Al 30 giugno 2012, risanati 331948 veicoli 4 7 OPEL CORSA C diesel Periodo di produzione: anni 2001-2002 Numero veicoli da richiamare: 18.000 Difetto: possibile fessurazione dell’involucro della batteria. Inizio campagna di richiamo: febbraio 2002 Al 28 febbraio 2003, risanato il 67% dei veicoli richiamati Al 30 giugno 2003, risanati 13805 veicoli Al 30 [...] 15667 veicoli Al 31 dicembre 2011, risanati 15667 veicoli Al 30 giugno 2012, risanati 15667 veicoli 5 8 OPEL CORSA C Periodo di produzione: 2002 Numero veicoli da richiamare: 3600 Difetto: dispositivo di blocco guida sedili anteriori difettoso Inizio campagna di richiamo: febbraio 2002 Al 28 febbraio 2003, risanato il 55% dei veicoli richiamati Al 30 giugno 2003, risanati 2367 veicoli Al 30 giugno 2004, risanati 2566 veicoli Al 31 dicembre 2004, risanati 2580 veicoli Al 30 giugno 2005, risanati",
+      "sourceUrl": "https://www.mit.gov.it/nfsmitgov/files/media/documentazione/2022-10/Bollettino_semestrale_di_richiamo_dei_v_tosi___n_23_2012.pdf"
     }
   ],
   "latestUpdate": {
-    "id": "2026-12-26T05:51:45.132614+00:00",
-    "updatedAt": "2026-12-26T05:51:45.132614+00:00",
-    "addedCount": 1,
-    "summary": "Trovate 1 nuove fonti ufficiali per Land Rover Range Rover Evoque, in verifica.",
+    "id": "2026-12-26T13:00:13.418934+00:00",
+    "updatedAt": "2026-12-26T13:00:13.418934+00:00",
+    "addedCount": 3,
+    "summary": "Trovate 3 nuove fonti ufficiali per Opel Corsa, in verifica.",
     "details": [
-      "Land Rover Italia: Panoramica - Proprietà - Land Rover"
+      "Ministero delle infrastrutture e dei trasporti: 1 BOLLETTINO SEMESTRALE DI RICHIAMO DEI VEICOLI DIFETTOSI",
+      "Ministero delle infrastrutture e dei trasporti: https://www.mit.gov.it/sites/default/files/media/documentazione/2017-09/Bollettino%20semestrale%20di%20richiamo%20dei%20veicoli%20difettosi%20n33.pdf",
+      "Ministero delle infrastrutture e dei trasporti: https://www.mit.gov.it/nfsmitgov/files/media/documentazione/2022-10/Bollettino_semestrale_di_richiamo_dei_v_tosi___n_23_2012.pdf"
     ],
     "sources": [
-      "https://www.landrover.it/ownership/index.html"
+      "https://www.mit.gov.it/sites/default/files/media/documentazione/2018-09/Bollettino%20semestrale%20di%20richiamo%20dei%20veicoli%20difettosi%20n.35.pdf",
+      "https://www.mit.gov.it/sites/default/files/media/documentazione/2017-09/Bollettino%20semestrale%20di%20richiamo%20dei%20veicoli%20difettosi%20n33.pdf",
+      "https://www.mit.gov.it/nfsmitgov/files/media/documentazione/2022-10/Bollettino_semestrale_di_richiamo_dei_v_tosi___n_23_2012.pdf"
     ],
     "vehicles": [
       {
-        "make": "Land Rover",
-        "model": "Range Rover Evoque"
+        "make": "Opel",
+        "model": "Corsa"
       }
     ]
   }
