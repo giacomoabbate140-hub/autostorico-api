@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T05:43:23.795814+00:00",
-  "cursor": 28,
+  "updatedAt": "2026-12-27T13:14:42.267522+00:00",
+  "cursor": 2,
   "candidates": [
     {
       "status": "approved",
@@ -9741,6 +9741,20 @@
       "title": "Difetti Volkswagen Golf 8 [quando la tecnologia è troppa ed inutile] ! | Il Forum di Quattroruote",
       "snippet": "Abbonati\n\nVisualizza Profilo\n\nImpostazioni e Dati  Auto  Quotazioni  Abbonamenti  Esci\n\n%> Termini e Condizioni d'Uso  -  %> Privacy  -  %> Cookie\n* NEWS\n  + Cronaca\n  + Industria e finanza\n  + Tecnologia\n  + Mercato\n  + Eventi\n  + Viabilità\n  + Curiosità\n  + Eco news\n  + Sport [...] \n%> Termini e Condizioni d'Uso  -  %> Privacy  -  %> Cookie\n    - NOLEGGIO A LUNGO TERMINE [...] \n* UTILITÀ\n  + Assicurazioni\n  + Burocrazia\n  + Sicurezza\n  + Guide\n    - Assicurazioni\n    - Burocrazia\n    - Sicurezza\n    - AUTO USATE\n    - SCUOLA GUIDA\n    - ASSICURAZIONI\n    - [FINANZIAMENTI]( \"FINANZIA",
       "sourceUrl": "https://forum.quattroruote.it/threads/difetti-volkswagen-golf-8-quando-la-tecnologia-%C3%A8-troppa-ed-inutile.148079"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-27T13:14:42.267522+00:00",
+      "make": "Volkswagen",
+      "model": "T-Roc",
+      "year": 2020,
+      "engine": "1.0 TSI",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Vautotest",
+      "snippet": "# Vautotest\n## VW T-Roc 1.5 TSI OPF R-Line\n### <u>ADAC-Urteil</u>\nAbgesehen von der in Anbetracht der saftigen Preise doch dürftigen Materialanmutung kann man dem T-Roc wenig vorwerfen. Die Raumökonomie ist2,6 Langstrecke VW-typisch gut und die Fahreigenschaften sind mit der optionalen adaptiven Dämp- ferabstimmung nicht nur sicher, sondern auch auffallend komfortabel. Der 150 PS Transport 3,0 [...] \n### Ecotest\nEs bleibt also auch mit dem Facelift dabei: VW sollte entweder die Materialqualität ernsthaft aufwerten oder den Preis nach unten anpassen.\n\n### 2,6 <u>KAROSSERIE / KOFFERRAUM</u>\n\n##### 2,9 Verarbeitung\n\nDie Karosserie hat Volkswagen sorgfältig verarbeitet, die Spal- ten verlaufen schmal und gleichmäßig. Die Lackierung ist qua- litativ gut, allerdings nur im direkten Sichtbereich; unter der Motorhaube wurde nur Grundierung aufgetragen, dort ist der Lack matt. [...] -Die Kritik am mageren Materialfinish des T-Roc war deutlich und umfassend. VW hat sich mit dem Facelift genötigt gesehen, den Innenraum etwas schöner einzurichten-das wird nun sogar beworben. Zuviel darf man sich aber nicht\n\n##### 2,9 Alltagstauglichkeit\n\nLegt man den Ecotest-Verbrauch von 6,9 l Super pro 100 km zu- grunde, ergibt sich mit dem 50-l-Tank eine theoretische Reichweite von etwa 725 km.",
+      "sourceUrl": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6285-vw-t-roc-15-tsi-opf-r-line/vw-t-roc-15-tsi-opf-r-line.pdf"
     }
   ],
   "latestUpdate": {
