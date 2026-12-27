@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T21:48:35.415460+00:00",
-  "cursor": 25,
+  "updatedAt": "2026-12-27T05:43:23.795814+00:00",
+  "cursor": 28,
   "candidates": [
     {
       "status": "approved",
@@ -9657,27 +9657,107 @@
       "title": "ADAC Gebrauchtwageninformation",
       "snippet": "# Dfür einen Kleinwagen ausreichend Platz zur Verfügung. Das Kofferraumvolumen befindet sich auf etwa durch-\nordentliche Verarbeitung, vorn und hinten genug Platz, sichere Straßenlage, kräftige Bremsen, großer und gut zugänglicher Kofferraum (Kombi), große Motorenauswahl zu weiche Sitzlehnen, ESP nicht serienmäßig, schlechte Langzeitqualität\n\nGebrauchtwageninfo: Renault Clio (2005-2014) Diesel ADAC e. V. | 81360 München\n\n(Pannenstatistik 2023)\n\n#### Zuverlässigkeit\n\nErstzulassungsjahr 33,8 26,7 24,8 22,1 18,4 17,2 17,6 22,2 22,2 31,7 ADAC-Bewertung [...] Mängel und<sub>De</sub>Rr Cü<sub>lioIII(Typ</sub>ckrufeR) schneidet im TÜV-Report schlecht ab. Die Anzahl der Autos ohne Mängel bei Allgemein der HU ist weit unterdurchschnittlich. Bekannte Problemstellen sind brechende Fahrwerksfe- dern, ausgeschlagene Lenkgelenke und stark verschlissene Bremsbauteile. Außerdem patzt der Clio in allen Licht-Disziplinen. In der ADAC Pannenstatistik kommt der Renault auf gute Werte bei älteren Modellen. Junge Modelle schleiden schlechter ab. [...] \n##### pro km [Cent]\n\n#### Garantien\n\nDer Clio hat eine allgemeine Garantie von zwei Jahren. Zudem gibt Renault drei Jahre Garantie auf den Lack und zwölf Jahre Garantie gegen Durchrostung.\n\nDie genauen Garantien je Fahrzeug finden Sie in der ADAC Autodatenbank unter. www.adac.de/autodatenbank\n\n(iEeurto daNnCAPhr) steifer Fahrgastzelle sowie Front-, Seiten-, Vorhangairbag",
       "sourceUrl": "https://assets.adac.de/Autodatenbank/GWInfo/gw0170-renault-clio-2005-2014-diesel-bericht.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-27T05:43:23.795814+00:00",
+      "make": "SEAT",
+      "model": "Leon",
+      "year": 2017,
+      "engine": "1.4 TSI",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "SEAT Leon ST 1.4 TSI Start&Stop Xcellence (11/16 - 08/18): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Technische Daten des SEAT Leon ST 1.4 TSI Start&Stop Xcellence (11/16 - 08/18)\n## Allgemein\n| Kategorie | Herstellerangabe |\n|---|---|\n| Marke | SEAT |\n| Modell | Leon ST 1.4 TSI Start&Stop |\n| Typ | Xcellence |\n| Baureihe | Leon (5F) (11/16 - 01/20) |\n| Herstellerinterne Baureihenbezeichnung | 5F |\n| Modellstart | 11/16 |\n| Modellende | 08/18 |\n| Baureihenstart | 11/16 |\n| Baureihenende | 01/20 |\n| HSN/TSN Schlüsselnummern | 7593/AKD |\n| KFZ-Steuer ohne Befreiung/Jahr (kann durch WLTP abweichen) | 78 Euro |\n| CO2-Effizienzklasse | B |\n| Grundpreis | 25100 Euro | [...] \n## Maße und Gewichte\n| Kategorie | Herstellerangabe |\n|---|---|\n| Länge | 4549 mm |\n| Breite | 1816 mm |\n| Breite (inkl. Außenspiegel) | 1975 mm |\n| Höhe | 1454 mm |\n| Radstand | 2636 mm |\n| Wendekreis | 10,2 m |\n| Kofferraumvolumen normal | 587 l |\n| Kofferraumvolumen dachhoch mit umgeklappter Rücksitzbank | 1470 l | [...] \n## Karosserie und Fahrwerk\n| Kategorie | Herstellerangabe |\n|---|---|\n| Karosserie | Kombi |\n| Türanzahl | 5 |\n| Fahrzeugklasse | Untere Mittelklasse (z.B. Golf) |\n| Sitzanzahl | 5 |\n| Federung vorne | Schraube |\n| Federung hinten | Schraube |\n| Servolenkung | Serie |\n| Bremse vorne | Scheibe |\n| Bremse hinten | Scheibe |\n| Reifengröße | 225/45R17 |\n| Reifendruckkontrolle | Serie |\n| Reifendruckkontrolle - Bezeichnung | indirekte Messung (ABS) |",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f-facelift/263310"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-27T05:43:23.795814+00:00",
+      "make": "SEAT",
+      "model": "Leon",
+      "year": 2017,
+      "engine": "1.4 TSI",
+      "sourceName": "SEAT Forum",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "[Allgemein 1P] Seat Leon 1.8TSI DSG 160PS - seatforum - Community fr SEAT-Fans",
+      "snippet": "abgesehen von den armaturenbrett abdeckungen in hartplastik um das radio das strt mich schon weil es wirkt sehr aufgesetzt und billig...\n    \n    gruss\n    *  \n02. Schamanuel\n> das auto ist der wahnsinn, mehr kann ich dazu nicht sagen\n    *  \n03. oldieman\n> Das Ding ist das Beste was ich je bewegt habe!\n    \n    Sahnemotor-top DSG-null Probleme bis jetzt(15.000km).  \n    Akueller Verbrauch lt. BC 7.3lit/100km-denke da kann  \n    man mit leben.  \n    MfG o.\n    *  \n04. MiggelThemenersteller [...] \n> das hrt sich ja bis jetzt ganz gut an......\n    *  \n05. LLeon\n> Ja,das Teil geht wirklich gut.Nur mit 7,3 Liter kann ich nicht mithalten.\n    \n    Meiner genehmigt sich locker 9 - 10L/100.  \n    Liegt evtl.auch an der Fahrweise.Ansonsten bisher keine Mngel ( 16000 Km )\n    *  \n06. MiggelThemenersteller\n> so, ist bestellt mit fast allem was zum style zu bekommen ist...\n    \n    in track grey....  \n    mit etwas glck ist er noch dieses jahr mein....\n    *  \n07. ibi-s-edi [...] \nDas ist ein normaler 1,8er Sport... Den FR gabs 2010 noch nicht mit 1,8er, 1,4er TSI. Da hat wohl der Vorbesitzer wirklich nur die Zeichen drauf gemacht! Denn der 1,8er Fr hat andere Stostangen, anderes Lenkrad(mit FR Applikationen)...\n  \n  Weis ich zufllig ganz genau, da wir uns vor kurzem ja erst einen angesehen haben",
+      "sourceUrl": "https://www.seatforum.de/threads/168438-seat-leon-1-8tsi-dsg-160ps"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-27T05:43:23.795814+00:00",
+      "make": "SEAT",
+      "model": "Leon",
+      "year": 2017,
+      "engine": "1.4 TSI",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Test: Seat Leon vs. VW Golf | ADAC",
+      "snippet": "# VW Golf gegen Seat Leon: Wer gewinnt den Vergleichstest?\n## Seat Leon 1.4 TSI ACT Excellence gegen VW Golf 1.5 TSI ACT BMT Highline\nDer Golf ist das wichtigste Modell in der Volkswagen-Palette. Patzer kann man sich hier nicht erlauben. Entsprechend ist die Karosserie des Kompaktwagens sorgfältig gefertigt und sauber verarbeitet. Der Seat Leon steht dem Wolfsburger in puncto Verarbeitungsqualität jedoch nur wenig nach. Die Rundumsicht ist im Golf etwas besser als im dynamischer gezeichneten Leon. [...] Die Laufkultur ist bei beiden Fahrzeugen gut. Der ältere Motor im Seat läuft aber einen Hauch feiner. Erfreulich ist auch, dass die Zylinderabschaltung in beiden Varianten sehr unauffällig arbeitet und nie störend auffällt: Gibt der Fahrer nur wenig Gas, werden zwei der vier Zylinder stillgelegt. [...] Auch der sportlichere Leon macht bei der Fahrsicherheit eine gute Figur. Er lässt sich kaum aus der Ruhe bringen und bleibt auch bei anspruchsvollen Fahrmanövern sicher in der Spur. Er fühlt sich stets erfreulich leichtfüßig sowie handlich an und lässt sich mit erstaunlich hohem Tempo in Kurven bewegen. Unterstützt wird der Fahrspaß im Leon durch die gefühlvolle Lenkung mit klar definierter Mittenzentrierung, hoher Präzision und variabler Übersetzung.",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/auto/vergleich-vw-golf-seat-leon"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-27T05:43:23.795814+00:00",
+      "make": "SEAT",
+      "model": "Leon",
+      "year": 2017,
+      "engine": "1.4 TSI",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "ADAC Gebrauchtwageninfos SEAT Leon (2012 - 2020) Benziner | ADAC",
+      "snippet": "# Spanischer Golf\n## Empfehlung\nFür den Leon gibt es eine breite Auswahl an verschiedenen Benzinmotoren. Alle Triebwerke haben Turboaufladung. Die Basisversion mit 86 PS bringt den Leon grundsätzlich ausreichend in Schwung, für den Alltag wünscht man sich außerhalb von Städten aber oft mehr Leistung. Die stärkeren Varianten mit 105 bis 150 PS sind daher deutlich souveräner. Eine klare Empfehlung stellen die laufruhigen 1.4 TSI mit 122 bis 150 PS dar. [...] \n## Modellgeschichte SEAT Leon\nModelleinführung der dritten Generation des Seat Leon (5-Türer) basierend wie Konzernmodelle VW Golf VII, Audi A3 (8V) und Skoda Octavia III auf dem modularen Querbaukasten (MQB). Motorenangebot: 1.2 TSI (63 kW/86 PS), 1.2 TSI (77 kW/105 PS), 1.4 TSI (90 kW/122 PS), 1.4 TSI (103 kW/140 PS), 1.8 TSI (132 kW/180 PS), 1.6 TDI (66 kW/90 PS), 1.6 TDI (77 kW/105 PS), 2.0 TDI (110 kW/150 PS) und 2.0 TDI (135 kW/184 PS); alle Motoren erfüllen Schadstoffklasse Euro 5, 1.8 TSI mit Schaltgetriebe erfüllt [...] Einführung der Kombivariante Leon ST, Ausstattung und Motoren analog Limousine\n\nneue Motorvariante 1.4 TGI Start&amp;Stop (Erdgas, 81 kW/110 PS), erfüllt Schadstoffklasse Euro 6\n\nEinführung des Leon Cupra 265/Cupra 280\n\nneue Motorvarianten mit Schadstoffklasse Euro 6: 1.2 TSI (81 kW/110 PS) ersetzt 1.2 TSI (77 kW/105 PS), 1.4 TSI (92 kW/125 PS) ersetzt 1.4 TSI (90 kW/122 PS), 1.4 TSI ACT (110 kW/150 PS) ersetzt 1.4 TSI (103 kW/140 PS) und 1.8 TSI DSG (132 kW/180 PS)",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/auto-kaufen-verkaufen/gebrauchtwagenkauf/gebrauchtwageninfos/seat-leon-268"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-27T05:43:23.795814+00:00",
+      "make": "Toyota",
+      "model": "Yaris",
+      "year": 2021,
+      "engine": "1.5 Hybrid",
+      "sourceName": "Toyota Italia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "GR Yaris | Toyota",
+      "snippet": "Passa al contenuto principale (Premi invio)\n- Trova concessionario\nDealer Name\n\nLink utili\n\nLink utili Chiudi overlay\n- Richiedi appuntamento\n- Valuta il tuo usato\n- Prenota intervento in officina\n- Verifica campagne di richiamo\n- Scarica brochure\n<!--THE END-->\n- Contattaci\n- Trova concessionario\n- FAQ\n<!--THE END-->\n- Gamma",
+      "sourceUrl": "https://www.toyota.it/forms/gr-yaris"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-27T05:43:23.795814+00:00",
+      "make": "Volkswagen",
+      "model": "Golf",
+      "year": 2018,
+      "engine": "1.5 TSI Evo",
+      "sourceName": "Forum Quattroruote",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Difetti Volkswagen Golf 8 [quando la tecnologia è troppa ed inutile] ! | Il Forum di Quattroruote",
+      "snippet": "Abbonati\n\nVisualizza Profilo\n\nImpostazioni e Dati  Auto  Quotazioni  Abbonamenti  Esci\n\n%> Termini e Condizioni d'Uso  -  %> Privacy  -  %> Cookie\n* NEWS\n  + Cronaca\n  + Industria e finanza\n  + Tecnologia\n  + Mercato\n  + Eventi\n  + Viabilità\n  + Curiosità\n  + Eco news\n  + Sport [...] \n%> Termini e Condizioni d'Uso  -  %> Privacy  -  %> Cookie\n    - NOLEGGIO A LUNGO TERMINE [...] \n* UTILITÀ\n  + Assicurazioni\n  + Burocrazia\n  + Sicurezza\n  + Guide\n    - Assicurazioni\n    - Burocrazia\n    - Sicurezza\n    - AUTO USATE\n    - SCUOLA GUIDA\n    - ASSICURAZIONI\n    - [FINANZIAMENTI]( \"FINANZIA",
+      "sourceUrl": "https://forum.quattroruote.it/threads/difetti-volkswagen-golf-8-quando-la-tecnologia-%C3%A8-troppa-ed-inutile.148079"
     }
   ],
   "latestUpdate": {
-    "id": "2026-12-26T13:00:13.418934+00:00",
-    "updatedAt": "2026-12-26T13:00:13.418934+00:00",
-    "addedCount": 3,
-    "summary": "Trovate 3 nuove fonti ufficiali per Opel Corsa, in verifica.",
+    "id": "2026-12-27T05:43:23.795814+00:00",
+    "updatedAt": "2026-12-27T05:43:23.795814+00:00",
+    "addedCount": 1,
+    "summary": "Trovate 1 nuove fonti ufficiali per Toyota Yaris, in verifica.",
     "details": [
-      "Ministero delle infrastrutture e dei trasporti: 1 BOLLETTINO SEMESTRALE DI RICHIAMO DEI VEICOLI DIFETTOSI",
-      "Ministero delle infrastrutture e dei trasporti: https://www.mit.gov.it/sites/default/files/media/documentazione/2017-09/Bollettino%20semestrale%20di%20richiamo%20dei%20veicoli%20difettosi%20n33.pdf",
-      "Ministero delle infrastrutture e dei trasporti: https://www.mit.gov.it/nfsmitgov/files/media/documentazione/2022-10/Bollettino_semestrale_di_richiamo_dei_v_tosi___n_23_2012.pdf"
+      "Toyota Italia: GR Yaris | Toyota"
     ],
     "sources": [
-      "https://www.mit.gov.it/sites/default/files/media/documentazione/2018-09/Bollettino%20semestrale%20di%20richiamo%20dei%20veicoli%20difettosi%20n.35.pdf",
-      "https://www.mit.gov.it/sites/default/files/media/documentazione/2017-09/Bollettino%20semestrale%20di%20richiamo%20dei%20veicoli%20difettosi%20n33.pdf",
-      "https://www.mit.gov.it/nfsmitgov/files/media/documentazione/2022-10/Bollettino_semestrale_di_richiamo_dei_v_tosi___n_23_2012.pdf"
+      "https://www.toyota.it/forms/gr-yaris"
     ],
     "vehicles": [
       {
-        "make": "Opel",
-        "model": "Corsa"
+        "make": "Toyota",
+        "model": "Yaris"
       }
     ]
   }
