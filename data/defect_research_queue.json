@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T13:14:42.267522+00:00",
-  "cursor": 2,
+  "updatedAt": "2026-12-27T22:15:13.186654+00:00",
+  "cursor": 5,
   "candidates": [
     {
       "status": "approved",
@@ -9755,6 +9755,48 @@
       "title": "Vautotest",
       "snippet": "# Vautotest\n## VW T-Roc 1.5 TSI OPF R-Line\n### <u>ADAC-Urteil</u>\nAbgesehen von der in Anbetracht der saftigen Preise doch dürftigen Materialanmutung kann man dem T-Roc wenig vorwerfen. Die Raumökonomie ist2,6 Langstrecke VW-typisch gut und die Fahreigenschaften sind mit der optionalen adaptiven Dämp- ferabstimmung nicht nur sicher, sondern auch auffallend komfortabel. Der 150 PS Transport 3,0 [...] \n### Ecotest\nEs bleibt also auch mit dem Facelift dabei: VW sollte entweder die Materialqualität ernsthaft aufwerten oder den Preis nach unten anpassen.\n\n### 2,6 <u>KAROSSERIE / KOFFERRAUM</u>\n\n##### 2,9 Verarbeitung\n\nDie Karosserie hat Volkswagen sorgfältig verarbeitet, die Spal- ten verlaufen schmal und gleichmäßig. Die Lackierung ist qua- litativ gut, allerdings nur im direkten Sichtbereich; unter der Motorhaube wurde nur Grundierung aufgetragen, dort ist der Lack matt. [...] -Die Kritik am mageren Materialfinish des T-Roc war deutlich und umfassend. VW hat sich mit dem Facelift genötigt gesehen, den Innenraum etwas schöner einzurichten-das wird nun sogar beworben. Zuviel darf man sich aber nicht\n\n##### 2,9 Alltagstauglichkeit\n\nLegt man den Ecotest-Verbrauch von 6,9 l Super pro 100 km zu- grunde, ergibt sich mit dem 50-l-Tank eine theoretische Reichweite von etwa 725 km.",
       "sourceUrl": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6285-vw-t-roc-15-tsi-opf-r-line/vw-t-roc-15-tsi-opf-r-line.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-27T22:15:13.186654+00:00",
+      "make": "Audi",
+      "model": "A1",
+      "year": 2011,
+      "engine": "1.6 TDI CAYB",
+      "sourceName": "Forum Audi",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Problème moteur A1 40TFSI (Page 1) / A1 / Forum-audi.com",
+      "snippet": "Le forum 100% non officiel et indépendant des passionnés Audi\n* Accueil forums\n* Liste des membres\n* Règles\n* Flux RSS\n* Recherche\n* Inscription\n* Identification\nVous n'êtes pas identifié(e).  Tweet\n* Contributions : Récentes | Sans réponse\n* Accueil forums\n* » Audi A1 et S1\n* » A1\n* » Problème moteur A1 40TFSI [...] \n# #1 03-04-2024 14:51:32\n## Problème moteur A1 40TFSI\n- P261000  ECM/PCM interne, performance minuterie arrêt moteur  \n- U102100 Module carrosserie 1/cent élec/CM syst élec véh, relevé DTC  \n- P030000 Raté détecté dans plusieurs cylindres ou de façon aléatoires\\  \n- P030300 Raté d'allumage détecté cylindre 3  \n- P030200 Raté d'allumage détecté cylindre 2  \n- P036300 Raté d'allumage détecté - Alimentation carburant désactivée [...] \nje n'ai pas su interpréter plus que ça ces codes défauts, je pense à un problème de sonde ou de capteurs.\n\nJ'ai pensé à l'amener chez Audi pour faire une recherche de panne, mais à l'annonce des 300€ pour le diag, je préfère faire appel à vos connaissances.\n\nDepuis le problème n'est pas revenu mais j'aimerais savoir si vous avez une idée de la cause de cette \"panne\"\n\nEn attente de vous lire,\n\nMerci d'avance.\n\n Hors Ligne",
+      "sourceUrl": "https://www.forum-audi.com/topic-7516-probleme-moteur-a1-40tfsi.html"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-27T22:15:13.186654+00:00",
+      "make": "Audi",
+      "model": "A3",
+      "year": 2017,
+      "engine": "1.6 TDI",
+      "sourceName": "Audi Owners Club",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Audi A3 (8Y) Forum - Audi Owners Club (UK)",
+      "snippet": "1. Tap the 3-dot menu (⋮) in the top-right corner of the browser.\n2. Tap Add to Home screen or Install app.\n3. Confirm by tapping Install.\nAudi Owners Club (UK)    Audi Owners Club (UK) \n\nAudi Owners Club Independent Audi Community\n\nAudi Owners Club (UK)    Audi Owners Club (UK) \n\nAudi Owners Club Independent Audi Community\n* Sign Up\nNew Members - please read before posting\n\n# Audi A3 (8Y) Forum\n\nForum for 2020 onwards A3 & S3 Models [...] \n## 265 topics in this forum\n3. Audi A3 2017. 1.4cc automatic [...] \n\n#### Audi A3 2017. 1.4cc automatic\n\n   Allan57,\n   * 2 replies\n   * 791 views\nAllan57 \n\n   Allan57\n4. Road Noise…… TYRES\n#### Road Noise…… TYRES\n\n   Mark 0570,\n   * 4 replies\n   * 974 views\ncliffcoggin \n\n   cliffcoggin\n5. Wiper Fault on Dashboard",
+      "sourceUrl": "https://www.audiownersclub.com/forums/forum/142-audi-a3-8y-forum?sortby=helpful_count&amp%3Bsortdirection=desc"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-27T22:15:13.186654+00:00",
+      "make": "Audi",
+      "model": "Q3",
+      "year": 2020,
+      "engine": "2.0 TDI",
+      "sourceName": "Forum Audi",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Nouvelle Q3 2026 (Page 1) / Q3 / Forum-audi.com",
+      "snippet": "# #6 27-04-2026 11:20:00\n## Re : Nouvelle Q3 2026\nMêmes bugs que toi avec le MMI : grésillements dans le haut parleur central, erreur de chargement du profil utilisateur, perte des radios DAB au démarrage, bugs des aides à la conduite (alerte jaune et alarme sonore) qui se rétablissent ensuite toutes seules, perte momentanée mais régulière de la connexion 5G/LTE.  \nJ'ai déjà dû forcer le redémarrage du MMI plusieurs fois (en maintenant le bouton de volume enfoncé pendant 15 secondes).  \nEn résumé, le logiciel est extrêmement buggé. [...] \n# #7 19-05-2026 13:34:17\n## Re : Nouvelle Q3 2026\nLes soucis logiciel toujours présents, en général le matin Android auto se déconnecte 2-3 fois puis ça va mais j'ai eu samedi et ce matin un problème avec le chargement de mon profil, impossible à trouver donc le MMI démarre en mode usine, même les redémarrage du MMI ne règle pas ce soucis, la seule solution est d'éteindre le véhicule, laisser 10 min et recommencer et là plus de soucis... [...] Lors du dernier passage au garage, elle a été connectée sur le logiciel Audi, apparemment tout un tas d'erreur en est ressorti et selon le garage Audi est au courant car des correctifs devraient arrivés pour les soucis connus.  \nJe pense sincèrement à la vendre car ça me frustre de moi-même devoir faire toutes les démarches, faire des photos etc ...sans jamais avoir de solution.",
+      "sourceUrl": "https://www.forum-audi.com/topic-8714-nouvelle-q3-2026.html"
     }
   ],
   "latestUpdate": {
