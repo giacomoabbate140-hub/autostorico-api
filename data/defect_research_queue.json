@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T22:15:13.186654+00:00",
-  "cursor": 5,
+  "updatedAt": "2026-12-28T06:29:11.454661+00:00",
+  "cursor": 8,
   "candidates": [
     {
       "status": "approved",
@@ -9797,23 +9797,65 @@
       "title": "Nouvelle Q3 2026 (Page 1) / Q3 / Forum-audi.com",
       "snippet": "# #6 27-04-2026 11:20:00\n## Re : Nouvelle Q3 2026\nMêmes bugs que toi avec le MMI : grésillements dans le haut parleur central, erreur de chargement du profil utilisateur, perte des radios DAB au démarrage, bugs des aides à la conduite (alerte jaune et alarme sonore) qui se rétablissent ensuite toutes seules, perte momentanée mais régulière de la connexion 5G/LTE.  \nJ'ai déjà dû forcer le redémarrage du MMI plusieurs fois (en maintenant le bouton de volume enfoncé pendant 15 secondes).  \nEn résumé, le logiciel est extrêmement buggé. [...] \n# #7 19-05-2026 13:34:17\n## Re : Nouvelle Q3 2026\nLes soucis logiciel toujours présents, en général le matin Android auto se déconnecte 2-3 fois puis ça va mais j'ai eu samedi et ce matin un problème avec le chargement de mon profil, impossible à trouver donc le MMI démarre en mode usine, même les redémarrage du MMI ne règle pas ce soucis, la seule solution est d'éteindre le véhicule, laisser 10 min et recommencer et là plus de soucis... [...] Lors du dernier passage au garage, elle a été connectée sur le logiciel Audi, apparemment tout un tas d'erreur en est ressorti et selon le garage Audi est au courant car des correctifs devraient arrivés pour les soucis connus.  \nJe pense sincèrement à la vendre car ça me frustre de moi-même devoir faire toutes les démarches, faire des photos etc ...sans jamais avoir de solution.",
       "sourceUrl": "https://www.forum-audi.com/topic-8714-nouvelle-q3-2026.html"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-28T06:29:11.454661+00:00",
+      "make": "Citroen",
+      "model": "C3",
+      "year": 2019,
+      "engine": "1.2 PureTech",
+      "sourceName": "Citroen Italia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Leasing Per Aziende Nuova C3 Aircross Hybrid | Citroën IT",
+      "snippet": "- Garanzia estesa per motori Puretech 1.0 e 1.2\n    - Garanzia estesa per motori Diesel 1.5 Blue HDI\n  + Garanzia estesa We Care\n  + Compra accessori\n  + - Pezzi di ricambio\n    - Aggiornamento Mappe\n    - Richiedi un preventivo online\n    - Trova un riparatore autorizzato\n    - Richiedi un certificato di conformità (COC)\n    - Campagne di richiamo\n    - Campagna di richiamo motori 1.5 BlueHDI\n    - Takata Airbags\n  + Appuntamento online",
+      "sourceUrl": "https://www.citroen.it/acquista/offerte-business/c3-aircross-hybrid-leasing.html"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-28T06:29:11.454661+00:00",
+      "make": "Dacia",
+      "model": "Duster",
+      "year": 2018,
+      "engine": "1.5 dCi",
+      "sourceName": "Comunita Dacia",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Forum DACIA : Voyant adblue contrôlé pollution - Forum DACIA 5247361",
+      "snippet": "# Voyant adblue contrôlé pollution\n## Consulter les 14 réponses à la question Voyant adblue contrôlé pollution\n* oliv52133213\n##### isOwnerTag.helperTitle\n\n  isOwnerTag.helperTextisOwnerTag.helperLinkToFaq\n\n  Le à\n\n  Comme ancien Mecanicien Renault passé a la concurrence je peux vous le confirmer. Duster ou autre 1.5 dci 115cv adblue Problème récurrent sur ce type de moteur dans toute la gamme Renuatl Dacia de 2018 à 2021. Après sans problème.\n* debo41423332 [...] \n\n##### isOwnerTag.helperTitle\n\n  isOwnerTag.helperTextisOwnerTag.helperLinkToFaq\n\n  Le à\n\n  J'ai un Duster de la même période mais essence, j'ai eu trois défauts d'affichage, l'un pour barrette jauge à essence au tableau de bord bloqué et l'autre pour médianav bloqué, l'autre pour start and stop bloqué. Le dernier s'est résolu tout seul au bout d'un moment, pour les deux autres il y a une opération simple à faire soi-même avant d'aller au garage. [...] \n##### isOwnerTag.helperTitle\n\n  isOwnerTag.helperTextisOwnerTag.helperLinkToFaq\n\n  Le à\n\n  Bonjour, j ai eu le même problème à l acquisition de mon Duster 2018. C est un problème récurent, il faut passer par une reprogrammation chez le concessionnaire, depuis plus de soucis .\n\n    \n\n  Cordialement\n* jmbo26243554",
+      "sourceUrl": "https://communaute.dacia.fr/forum/DACIA/DACIA-DUSTER/VOYANT-ADBLUE--CONTROLE-POLLUTION/5247361/188999"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-28T06:29:11.454661+00:00",
+      "make": "Dacia",
+      "model": "Duster",
+      "year": 2018,
+      "engine": "1.5 dCi",
+      "sourceName": "Comunita Dacia",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Forum Dacia Duster - Dacia - Page 727",
+      "snippet": "### Dacia Striker### Nouvelle Spring### Dacia Spring### Dacia Duster### Dacia Sandero### Dacia Sandero Stepway### Dacia Jogger### Dacia Lodgy### Dacia Logan MCV### Dacia Logan### Dacia Dokker### Dacia Bigstervoir tous les véhicules\n\nNos ArticlesFAQ de la Communauté\n\n###### Accueil\n\n###### Communauté Dacia Duster\n\nDacia Duster\n\n# Dacia Duster\n\n## Suv\n\n## DACIA\n\n-\n\n38494 membres\n\nVoir la description\n\n### Dacia Duster - L'authentique SUV\n\nRejoindre [...] \n### Découvrez les 13124 questions sur Dacia Duster - Suv - DACIA\nDoduster73\n\nLe\n\n#### Question de mécanique\n\nBonjour à tous. J'ai un Duster 1.5 DCI 4x4, une durite a lché et je doit la faire changer. pouvez vous me dire comment elle s'appelle et à quoi elle sert. Merci En rouge sur la photo. ??\n\nJonathan37\n\n43 likesLe [...] 5 likesLe\n\n#### Surconsommation d'huile moteur sur Duster 2 1,2 Tce 125cv\n\nBonjour à tous, je suis propriétaire d'un Duster2 1,2Tce 125cv de 2018. Ces moteurs montés sur le Duster 2 ont été modifiés pour les mettre à l'abri du problème bien connu de surconsommation d'huile. Le mien n'affichant que17000km et aucun pépin (encore h... voir la suite\n\nCemoi\n\nLe",
+      "sourceUrl": "https://communaute.dacia.fr/forum/DACIA/DACIA-DUSTER/188999?p=727"
     }
   ],
   "latestUpdate": {
-    "id": "2026-12-27T05:43:23.795814+00:00",
-    "updatedAt": "2026-12-27T05:43:23.795814+00:00",
+    "id": "2026-12-28T06:29:11.454661+00:00",
+    "updatedAt": "2026-12-28T06:29:11.454661+00:00",
     "addedCount": 1,
-    "summary": "Trovate 1 nuove fonti ufficiali per Toyota Yaris, in verifica.",
+    "summary": "Trovate 1 nuove fonti ufficiali per Citroen C3, in verifica.",
     "details": [
-      "Toyota Italia: GR Yaris | Toyota"
+      "Citroen Italia: Leasing Per Aziende Nuova C3 Aircross Hybrid | Citroën IT"
     ],
     "sources": [
-      "https://www.toyota.it/forms/gr-yaris"
+      "https://www.citroen.it/acquista/offerte-business/c3-aircross-hybrid-leasing.html"
     ],
     "vehicles": [
       {
-        "make": "Toyota",
-        "model": "Yaris"
+        "make": "Citroen",
+        "model": "C3"
       }
     ]
   }
