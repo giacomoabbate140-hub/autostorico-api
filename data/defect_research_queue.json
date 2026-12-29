@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T07:04:45.452074+00:00",
-  "cursor": 14,
+  "updatedAt": "2026-12-29T19:57:04.138046+00:00",
+  "cursor": 17,
   "candidates": [
     {
       "status": "approved",
@@ -9937,23 +9937,53 @@
       "title": "Used Ford Puma ST 2020-present reliability | What Car?",
       "snippet": "# Used Ford Puma ST 2020-present reliability review\n## What should I look for in a used Ford Puma?\n### What are the most common problems with a used Ford Puma?\nThere aren't any recalls specifically related to the ST version, but there are some regarding the regular Puma that you should be aware of. If you're concerned about any of these issues, contact your local Ford dealer.\n\nThe driver’s airbag retention springs may be outside of manufacturing specification and may not lock the module to the steering wheel. Number of affected vehicles: 24,249. [...] \n### Is a used Ford Puma reliable?\nThe list of problems with the Ford Puma was rather diverse. For the 22% of cars that went wrong, faults with the battery, bodywork, brakes, engine, engine electrics, gearbox/clutch, interior trim/seats, non-engine electrics and sat-nav/infotainment were reported. In better news, 77% of cars remained driveable, and most got fixed within a week. [...] Ford as a brand ranked 24th out of 30 manufacturers in the same survey, with an overall score of 90.5%. This placed the brand above Audi, Jaguar, Nissan and Vauxhall but below BMW, Skoda and Toyota.\n\n## Used Ford Puma reliability: the owners' view\n\nOur readers have praised the Ford Puma for its comfortable driving experience, hybrid technology, spacious boot and advanced infotainment system.",
       "sourceUrl": "https://www.whatcar.com/ford/puma-st/hatchback/used-review/n26275/reliability"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-29T19:57:04.138046+00:00",
+      "make": "Kia",
+      "model": "Sportage",
+      "year": 2017,
+      "engine": "1.7 CRDi",
+      "sourceName": "NHTSA",
+      "sourceType": "official_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Vehicle Detail Search - 2026 Kia Sportage recalls | NHTSA",
+      "snippet": "National Highway Traffic Safety Administration, part of the U.S. Department of TransportationAn icon that symbolizes the United States Department of Transportation logo.\n\nSearch the site\n\nReport a Safety Problem\n\nNational Highway Traffic Safety Administration Homepage Toggle navigation\n\nMenu\n\nReport a Safety Problem\n- Ratings\n- Recalls\n- Risky Driving\n  - Drunk Driving\n  - Drug-Impaired Driving\n  - Distracted Driving\n  - Speeding\n  - Drowsy Driving\n- Road Safety [...] \n# NHTSA Information\n- About NHTSA\n- Careers & Internships\n- Contact Us\n- Recall Information\n- Report a Safety Problem\n## Information For\n- Vehicle Manufacturers\n- State Governments\n- Enforcement & Justice\n## NHTSA Sites\n- SaferCar App\n- TrafficSafetyMarketing.gov\n- EMS.gov\n- 911.gov [...] \n# Website Information\nNational Highway Traffic Safety Administration\n\nNational Highway Traffic Safety Administration\n\n1200 New Jersey Avenue, SE  \nWashington, D.C. 20590\n\n888-327-4236  \n888-275-9171 (TTY)\n\nTwitter LinkedIn Facebook Youtube Instagram\n\nU.S. Department of Transportation",
+      "sourceUrl": "https://www.nhtsa.gov/vehicle/2026/Kia/Sportage/recalls"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-29T19:57:04.138046+00:00",
+      "make": "Kia",
+      "model": "Sportage",
+      "year": 2017,
+      "engine": "1.7 CRDi",
+      "sourceName": "NHTSA",
+      "sourceType": "official_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "https://static.nhtsa.gov/odi/rcl/2018/RCLRPT-18V907-8049.PDF",
+      "snippet": "percentage with defect : 1 % Vehicle Information : Vehicle 1 : 2014-2018 Kia Sportage Vehicle Type : LIGHT VEHICLES Body Style : ALL Power Train : GAS Descriptive Information : [Kia is expanding the scope of the recall it has designated as SC172 to include certain 2014-2017MY Optima, 2014-2018MY Sportage and 2015-2017MY Sorento vehicles that received an engine replacement under warranty or under the Knock Sensor Detection System (KSDS) Product Improvement Campaign. [...] Dealers who would have replaced engines under warranty or the KSDS Product Improvement Campaign would have received the same engine replacement instructions as for the recalled vehicles under 17v224. [...] DEC 30, 2010 - AUG 30, 2013 VIN Range 1 : Begin : NR End : NR Not sequential Vehicle 5 : 2014-2017 Kia Optima Vehicle Type : LIGHT VEHICLES Body Style : ALL Power Train : GAS Descriptive Information : [Kia is expanding the scope of the recall it has designated as SC172 to include certain 2014-2017MY Optima, 2014-2018MY Sportage and 2015-2017MY Sorento vehicles that received an engine replacement under warranty or under the Knock Sensor Detection System (KSDS) Product Improvement Campaign.",
+      "sourceUrl": "https://static.nhtsa.gov/odi/rcl/2018/RCLRPT-18V907-8049.PDF"
     }
   ],
   "latestUpdate": {
-    "id": "2026-12-29T07:04:45.452074+00:00",
-    "updatedAt": "2026-12-29T07:04:45.452074+00:00",
-    "addedCount": 1,
-    "summary": "Trovate 1 nuove fonti ufficiali per Ford Focus, in verifica.",
+    "id": "2026-12-29T19:57:04.138046+00:00",
+    "updatedAt": "2026-12-29T19:57:04.138046+00:00",
+    "addedCount": 2,
+    "summary": "Trovate 2 nuove fonti ufficiali per Kia Sportage, in verifica.",
     "details": [
-      "Ford Italia: Ford Focus® Hybrid | Ford IT"
+      "NHTSA: Vehicle Detail Search - 2026 Kia Sportage recalls | NHTSA",
+      "NHTSA: https://static.nhtsa.gov/odi/rcl/2018/RCLRPT-18V907-8049.PDF"
     ],
     "sources": [
-      "https://www.ford.it/auto/focus"
+      "https://www.nhtsa.gov/vehicle/2026/Kia/Sportage/recalls",
+      "https://static.nhtsa.gov/odi/rcl/2018/RCLRPT-18V907-8049.PDF"
     ],
     "vehicles": [
       {
-        "make": "Ford",
-        "model": "Focus"
+        "make": "Kia",
+        "model": "Sportage"
       }
     ]
   }
