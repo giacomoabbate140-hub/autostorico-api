@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T22:26:55.638553+00:00",
-  "cursor": 11,
+  "updatedAt": "2026-12-29T07:04:45.452074+00:00",
+  "cursor": 14,
   "candidates": [
     {
       "status": "approved",
@@ -9881,23 +9881,79 @@
       "title": "Newbie headlight problem on 2018 tipo station wagon | FIAT Tipo (2016+) | The FIAT Forum",
       "snippet": "# Currently reading: Technical Newbie headlight problem on 2018 tipo station wagon\nHowdy, im new to the group and I really need some help. The passenger side headlights are completely dead on my 2018 tipo station wagon. I originally thought it was just a failed bulb and once I went to change that I realised the side light was also dead. I've changed them both and theyre both dead. Is there a fuse that controls the passenger lights? The DRL are sitll working perfectly and so are the front fog lights. I've checked all the fuses in can find, im hoping I've missed something [...] Thanks in advance\n\nModel\n:   Tipo station wagon\n\nYear\n:   2018\n\nMileage\n:   90000\n\nI\n\n#### Illacustre\n\n##### New member\n\nJoined\n:   Jul 10, 2025\n\nMessages\n:   5\n\nPoints\n:   0\n\nLocation\n:   Netherlands\n* #2 [...] \nSide lights may well have separate L & R fuses. Most electrical devicesxare controlled by the ecu so wiggling the plug sympathetically might just restore it. Check harness plugs under the bonnet. spray contact cleaner may help if they have been wet. Im unaware of any easy fixes. Sytematic checking through iss needed. An antomotive electrician might be the best if your not experienced and well equipped.\n\nOP\n\nOP\n\n Dm280780\n\n#### Dm280780\n\n##### New member\n\nJoined\n:   Jul 5, 2023\n\nMessages\n:   3",
       "sourceUrl": "https://fiatforum.com/threads/newbie-headlight-problem-on-2018-tipo-station-wagon.520839"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-29T07:04:45.452074+00:00",
+      "make": "Ford",
+      "model": "Focus",
+      "year": 2020,
+      "engine": "1.0 EcoBoost mild hybrid",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Ford Focus Active Turnier 1.0 EcoBoost Hybrid Style (04/22 - 09/22): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Technische Daten des Ford Focus Active Turnier 1.0 EcoBoost Hybrid Style (04/22 - 09/22)\n## Allgemein\n| Kategorie | Herstellerangabe |\n|---|---|\n| Marke | Ford |\n| Modell | Focus Active Turnier 1.0 EcoBoost Hybrid |\n| Typ | Style |\n| Baureihe | Focus (DEH) (02/22 - 11/25) |\n| Herstellerinterne Baureihenbezeichnung | DEH |\n| Modellstart | 04/22 |\n| Modellende | 09/22 |\n| Baureihenstart | 02/22 |\n| Baureihenende | 11/25 |\n| HSN/TSN Schlüsselnummern | 8566/BUE |\n| KFZ-Steuer ohne Befreiung/Jahr (kann durch WLTP abweichen) | 68 Euro |\n| Grundpreis | 32400 Euro | [...] \n\n## Motor und Antrieb\n| Kategorie | Herstellerangabe |\n|---|---|\n| Motorart | Otto (Mild-Hybrid) |\n| Motorcode | M0DC |\n| Leistung maximal in kW (Systemleistung) | 114 |\n| Leistung maximal in PS (Systemleistung) | 155 |\n| Drehmoment (Systemleistung) | 190 Nm |\n| Kraftstoffart | Super |\n| Antriebsart | Vorderrad |\n| Getriebeart | Schaltgetriebe |\n| Anzahl Gänge | 6 |\n| Schadstoffklasse | Euro 6d-ISC-FCM (WLTP) 36AP-AR | [...] \n## Sicherheitsausstattung\n| Kategorie | Herstellerangabe |\n|---|---|\n| Autom. Abstandsregelung | Paket |\n| Fußgängererkennung | Serie |\n| Müdigkeitserkennung | Paket |\n| Spurhalteassistent | Serie |\n| Ausweichassistent | Paket |\n| Spurwechselassistent | Paket |\n| Querverkehrassistent hinten | Paket |\n| Verkehrsschild-Erkennung | Paket |\n| Head-up-Display (HUD) | 450 Euro |\n| Speed-Limiter | Serie |\n| Intelligenter Geschwindigkeitsassistent | Serie |\n| Fernlichtassistent | Paket |",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/iv-facelift/325104"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-29T07:04:45.452074+00:00",
+      "make": "Ford",
+      "model": "Focus",
+      "year": 2020,
+      "engine": "1.0 EcoBoost mild hybrid",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Ford Focus Active 1.0 EcoBoost Hybrid PowerShift Automatik (08/23 - 11/25): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Technische Daten des Ford Focus Active 1.0 EcoBoost Hybrid PowerShift Automatik (08/23 - 11/25)\n## Allgemein\n| Kategorie | Herstellerangabe |\n|---|---|\n| Marke | Ford |\n| Modell | Focus Active 1.0 EcoBoost Hybrid |\n| Typ | PowerShift Automatik |\n| Baureihe | Focus (DEH) (02/22 - 11/25) |\n| Herstellerinterne Baureihenbezeichnung | DEH |\n| Modellstart | 08/23 |\n| Modellende | 11/25 |\n| Baureihenstart | 02/22 |\n| Baureihenende | 11/25 |\n| HSN/TSN Schlüsselnummern | 8566/BUD |\n| KFZ-Steuer ohne Befreiung/Jahr (kann durch WLTP abweichen) | 66 Euro |\n| CO2-Effizienzklasse | D |\n| Grundpreis | 36100 Euro | [...] \n\n## Motor und Antrieb\n| Kategorie | Herstellerangabe |\n|---|---|\n| Motorart | Otto (Mild-Hybrid) |\n| Motorcode | M0DC |\n| Leistung maximal in kW (Systemleistung) | 114 |\n| Leistung maximal in PS (Systemleistung) | 155 |\n| Drehmoment (Systemleistung) | 190 Nm |\n| Kraftstoffart | Super |\n| Antriebsart | Vorderrad |\n| Getriebeart | Automat. Schaltgetriebe (Doppelkupplung) |\n| Anzahl Gänge | 7 | [...] \n| Anzahl Ventile (Verbrennungsmotor) | 4 |\n| Hubraum (Verbrennungsmotor) | 999 ccm |\n| Leistung / Drehmoment (Verbrennungsmotor) | 114 kW (155 PS) / 190 Nm |\n| Leistung maximal bei U/min. (Verbrennungsmotor) | 6000 U/min |\n| Drehmoment maximal bei U/min. (Verbrennungsmotor) | 1900 U/min |\n| Start-/Stopp-Automatik (Verbrennungsmotor) | Serie |",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/iv-facelift/338642"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-29T07:04:45.452074+00:00",
+      "make": "Ford",
+      "model": "Focus",
+      "year": 2020,
+      "engine": "1.0 EcoBoost mild hybrid",
+      "sourceName": "Ford Italia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Ford Focus® Hybrid | Ford IT",
+      "snippet": "# Acquista una Ford Focus® usata\n## Parti di ricambio Ford Focus®\nSe hai bisogno di nuovi pneumatici, pastiglie dei freni o una batteria, i ricambi originali Ford Focus® offrono la soluzione con i migliori standard di qualità.\n\n### Manuali utente Ford Focus®\n\n®\n\nAccedi ai manuali utente online per trovare suggerimenti sulla manutenzione, spiegazioni delle funzionalità e informazioni sulla risoluzione dei problemi per la tua Focus.\n\n### Coperture assicurative per la tua Ford Focus®\n\n® [...] \n# Domande frequenti\n## Ford ha interrotto la produzione della Focus?\nSì, abbiamo interrotto la produzione della Ford Focus® come nuovo modello. Anche se la produzione è terminata, è ancora possibile trovare modelli come la Focus ST-Line o la Focus Titanium nella nostra vasta rete di concessionari Ford. Se stai cercando un'auto nuova, offriamo anche una gamma di modelli alternativi adatti alle tue esigenze. [...] \n## Ford continuerà a fornire assistenza ai proprietari di Focus?\nSì. Continueremo a fornire assistenza completa ai proprietari di Focus con manutenzione autorizzata, ricambi originali e riparazioni professionali. Puoi accedere ai manuali d'uso online per le istruzioni di manutenzione, personalizzare la tua auto con gli accessori ufficiali Ford e usufruire dei nostri piani su misura Ford Insure.",
+      "sourceUrl": "https://www.ford.it/auto/focus"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-29T07:04:45.452074+00:00",
+      "make": "Ford",
+      "model": "Puma",
+      "year": 2021,
+      "engine": "1.0 EcoBoost mild hybrid",
+      "sourceName": "What Car? Reliability Survey",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Used Ford Puma ST 2020-present reliability | What Car?",
+      "snippet": "# Used Ford Puma ST 2020-present reliability review\n## What should I look for in a used Ford Puma?\n### What are the most common problems with a used Ford Puma?\nThere aren't any recalls specifically related to the ST version, but there are some regarding the regular Puma that you should be aware of. If you're concerned about any of these issues, contact your local Ford dealer.\n\nThe driver’s airbag retention springs may be outside of manufacturing specification and may not lock the module to the steering wheel. Number of affected vehicles: 24,249. [...] \n### Is a used Ford Puma reliable?\nThe list of problems with the Ford Puma was rather diverse. For the 22% of cars that went wrong, faults with the battery, bodywork, brakes, engine, engine electrics, gearbox/clutch, interior trim/seats, non-engine electrics and sat-nav/infotainment were reported. In better news, 77% of cars remained driveable, and most got fixed within a week. [...] Ford as a brand ranked 24th out of 30 manufacturers in the same survey, with an overall score of 90.5%. This placed the brand above Audi, Jaguar, Nissan and Vauxhall but below BMW, Skoda and Toyota.\n\n## Used Ford Puma reliability: the owners' view\n\nOur readers have praised the Ford Puma for its comfortable driving experience, hybrid technology, spacious boot and advanced infotainment system.",
+      "sourceUrl": "https://www.whatcar.com/ford/puma-st/hatchback/used-review/n26275/reliability"
     }
   ],
   "latestUpdate": {
-    "id": "2026-12-28T06:29:11.454661+00:00",
-    "updatedAt": "2026-12-28T06:29:11.454661+00:00",
+    "id": "2026-12-29T07:04:45.452074+00:00",
+    "updatedAt": "2026-12-29T07:04:45.452074+00:00",
     "addedCount": 1,
-    "summary": "Trovate 1 nuove fonti ufficiali per Citroen C3, in verifica.",
+    "summary": "Trovate 1 nuove fonti ufficiali per Ford Focus, in verifica.",
     "details": [
-      "Citroen Italia: Leasing Per Aziende Nuova C3 Aircross Hybrid | Citroën IT"
+      "Ford Italia: Ford Focus® Hybrid | Ford IT"
     ],
     "sources": [
-      "https://www.citroen.it/acquista/offerte-business/c3-aircross-hybrid-leasing.html"
+      "https://www.ford.it/auto/focus"
     ],
     "vehicles": [
       {
-        "make": "Citroen",
-        "model": "C3"
+        "make": "Ford",
+        "model": "Focus"
       }
     ]
   }
