@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T19:57:04.138046+00:00",
-  "cursor": 17,
+  "updatedAt": "2026-12-30T06:23:22.798778+00:00",
+  "cursor": 20,
   "candidates": [
     {
       "status": "approved",
@@ -9965,6 +9965,34 @@
       "title": "https://static.nhtsa.gov/odi/rcl/2018/RCLRPT-18V907-8049.PDF",
       "snippet": "percentage with defect : 1 % Vehicle Information : Vehicle 1 : 2014-2018 Kia Sportage Vehicle Type : LIGHT VEHICLES Body Style : ALL Power Train : GAS Descriptive Information : [Kia is expanding the scope of the recall it has designated as SC172 to include certain 2014-2017MY Optima, 2014-2018MY Sportage and 2015-2017MY Sorento vehicles that received an engine replacement under warranty or under the Knock Sensor Detection System (KSDS) Product Improvement Campaign. [...] Dealers who would have replaced engines under warranty or the KSDS Product Improvement Campaign would have received the same engine replacement instructions as for the recalled vehicles under 17v224. [...] DEC 30, 2010 - AUG 30, 2013 VIN Range 1 : Begin : NR End : NR Not sequential Vehicle 5 : 2014-2017 Kia Optima Vehicle Type : LIGHT VEHICLES Body Style : ALL Power Train : GAS Descriptive Information : [Kia is expanding the scope of the recall it has designated as SC172 to include certain 2014-2017MY Optima, 2014-2018MY Sportage and 2015-2017MY Sorento vehicles that received an engine replacement under warranty or under the Knock Sensor Detection System (KSDS) Product Improvement Campaign.",
       "sourceUrl": "https://static.nhtsa.gov/odi/rcl/2018/RCLRPT-18V907-8049.PDF"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-30T06:23:22.798778+00:00",
+      "make": "Nissan",
+      "model": "Juke",
+      "year": 2016,
+      "engine": "1.2 DIG-T",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Autotest",
+      "snippet": "# Autotest\n## Nissan Juke 1.2 DIG-T tekna\n##### Fünftüriges SUV der unteren Mittelklasse\n\n##### (85 kW / 115 PS)\n\nissan hat dem Juke eine Modellpflege genehmigt. Diese umfasst neben optischen Änderungen auch neue Motoren sowie sicherheitssteigernde Assistenzsysteme. Beim optisch auffälligen Crossover fällt vor allem die\n\n# NADAC-URTEIL\n\nmodifizierte Front ins Auge. Darüber hinaus findet man nun LED-Blinker in den Außenspiegeln, und auch am Heck lassen sich Änderungen [...] \n##### 3,0Sicht\n\nIm Sichtkapitel schneidet der Juke zufriedenstellend ab. Die Karosserieenden lassen sich ordentlich abschätzen, wenn auch die nach vorn hin abfallende Front nicht einsehbar ist. Die breiten Dachsäulen erschweren die Sicht nach schräg hinten.\n\nAutotest | Nissan Juke 1.2 DIG-T tekna © ADAC e.V. | Seite 2 [...] \n##### Bereich vor dem Fahrzeug.\n\nAutotest | Nissan Juke 1.2 DIG-T tekna © ADAC e.V. | Seite 3\n\nDer Juke tekna ist serienmäßig mit einem schlüssellosen Zugangssystem ausgestattet. Das Fahrzeug kann durch Sensoren in den vorderen Türgriffen und an der Heckklappe geöffnet und verriegelt werden, wenn man den Schlüssel bei sich trägt. Das Ein- und Aussteigen gelingt zufriedenstellend.",
+      "sourceUrl": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT5215_Nissan_Juke_1_2_DIG_T_tekna/Nissan_Juke_1_2_DIG_T_tekna.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-30T06:23:22.798778+00:00",
+      "make": "Nissan",
+      "model": "Qashqai",
+      "year": 2020,
+      "engine": "1.3 DIG-T",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "ADAC Gebrauchtwageninformation",
+      "snippet": "# Gebrauchtwageninfo\n## Nissan Qashqai (2014-2021) Benziner\nModelle mit der dafür erhältlichen CVT-Automatik (Xtronic) sind eher für gemütliche Fahrer zu empfehlen. Der kräftige 1.6 DIG-T ist seltener und verbraucht spürbar mehr Kraftstoff. Der modernere 1.3 DIG-T bietet eine gute Laufkultur und ist ebenfalls kräftig. Der Verbrauch liegt auf dem Niveau des 1.6 DIG-T. Den starken 1.3 DIG-T mit 160 PS gibt es auch mit einer passabel funktionierenden Doppelkupplungsautomatik (DCT). [...] \n### Mängel und Rückrufe\n|---|---|\n|Häufige|Generator (2014), Starterbatterie (2014-2021), Thermostat (2019)|\n|Bauteilfehler Rückrufe|8/2016: Nur mit 1.6 DIG-T-Motor: Im Fall eines Kurzschlusses kann der hintere Sauerstoffsensor der On-Board-Diagnose (OBD) ausfallen. Es erfolgt dabei allerdings keinerlei Fehlereintrag und auch die Motorwarnleuchte wird nicht aktiviert. Dadurch sind die zulassungsrechtlichen Vorga‐ ben der OBD nicht erfüllt. Die Händler führen einen Softwareupdate des Motorsteuergerätes durch. [...] \nBetroffene Fzg. in Deutschland: 4.548 6/2018: Nur 1.2 DIG-T: Die Angaben auf dem Typenschild zum zulässigen Zug-Gesamtgewicht (inkl. Anhänger gebremst) sind falsch. Das Schild muss daher in der Werkstatt ausgetauscht wer‐ den. Die Aktion läuft seit April 2018 und ist für die Kunden kostenlos. Dauer in der Werkstatt: 15 Minuten. Betroffene Fzg. in Deutschland: 6.083|\n\nWeitere und neuere Rückrufe finden Sie unter. www.adac.de/rueckrufe\n\nADAC e. V. | 81360 München 2/4",
+      "sourceUrl": "https://assets.adac.de/Autodatenbank/GWInfo/gw0383-nissan-qashqai-2014-2021-benziner-bericht.pdf"
     }
   ],
   "latestUpdate": {
