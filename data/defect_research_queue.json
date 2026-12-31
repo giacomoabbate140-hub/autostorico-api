@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T06:19:29.537695+00:00",
-  "cursor": 26,
+  "updatedAt": "2026-12-31T19:49:37.652953+00:00",
+  "cursor": 0,
   "candidates": [
     {
       "status": "approved",
@@ -10007,6 +10007,34 @@
       "title": "Used Renault Clio Hatchback 2013-2019 review - reliability & common problems | What Car?",
       "snippet": "# Used Renault Clio Hatchback 2013-2019 reliability review\n## What should I look for in a used Renault Clio?\n### Brake hoses\nThe Clio has been recalled twice over possible issues with how protectors on the brake hoses were fitted. In the worse case scenario this could result in wear to the hoses that causes fluid to leak, ultimately reducing braking performance (you’ll also see a warning light on the dash). This might affect any Mk4 Clio built up until April 2015 so if in doubt ask a Renault dealer if the work’s been carried out.\n\nadvertisement\n\nscroll for more [...] \n\n### Recall\n\nThere’s been one other recall for a potentially loose rear spoiler on cars built up until the end of 2015. [...] \n\n### Suspension and electrical issues\n### What are the most common problems with a used Renault Clio?\n\nThe most common problems identified with the car in the What Car? Reliability Index concern axle and suspension and electrical faults so be sure to listen for any knocks or bangs on the test drive and check that items such as the electric windows and touchscreen system",
       "sourceUrl": "https://www.whatcar.com/renault/clio/hatchback/used-review/n791/reliability"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-31T19:49:37.652953+00:00",
+      "make": "Volkswagen",
+      "model": "Golf",
+      "year": 2018,
+      "engine": "1.5 TSI Evo",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "VW Golf 1.5 TSI Life (ab 07/24): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Technische Daten des VW Golf 1.5 TSI Life (ab 07/24)\n## Motor und Antrieb\n| Kategorie | Herstellerangabe |\n|---|---|\n| Hubraum (Verbrennungsmotor) | 1498 ccm |\n| Leistung / Drehmoment (Verbrennungsmotor) | 85 kW (116 PS) / 220 Nm |\n| Leistung maximal bei U/min. (Verbrennungsmotor) | 5000 U/min |\n| Drehmoment maximal bei U/min. (Verbrennungsmotor) | 1500 U/min |\n| Start-/Stopp-Automatik (Verbrennungsmotor) | Serie |\n| Schaltpunktanzeige | Serie | [...] \n## Messwerte Hersteller\n| Kategorie | Herstellerangabe |\n|---|---|\n| Beschleunigung 0-100km/h | 9,9 s |\n| Höchstgeschwindigkeit | 203 km/h |\n| Fahrgeräusch | 67 dB |\n| Verbrauch Kurzstrecke (WLTP) | 7,1 l/100 km |\n| Verbrauch Stadtrand (WLTP) | 5,3 l/100 km |\n| Verbrauch Landstraße (WLTP) | 4,6 l/100 km |\n| Verbrauch Autobahn (WLTP) | 5,3 l/100 km |\n| Verbrauch kombiniert (WLTP) | 5,3 l/100 km |\n| CO2-Wert kombiniert (WLTP) | 121 g/km |\n| Tankgröße | 45,0 l | [...] \n## Sicherheitsausstattung\n| Kategorie | Herstellerangabe |\n|---|---|\n| City-Notbremsassistent | Serie |\n| Notbremsassistent | Serie |\n| Kollisionswarnung | Serie |\n| Antriebsschlupfregelung | Serie |\n| Antriebsschlupfregelung - Bezeichnung | Antriebsschlupfregelung |\n| Fahrdynamikregelung | Serie |\n| Fahrdynamikregelung - Bezeichnung | Elektronisches Stabilitätsprogramm |\n| Fahrdynamikregelung - Anhänger | Serie |\n| Bremslicht dynamisch | Serie |",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/viii-facelift/332971"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2026-12-31T19:49:37.652953+00:00",
+      "make": "Volkswagen",
+      "model": "Golf",
+      "year": 2018,
+      "engine": "1.5 TSI Evo",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "VW Golf 1.5 TSI ACT MOVE (12/22 - 02/24): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Technische Daten des VW Golf 1.5 TSI ACT MOVE (12/22 - 02/24)\n## Messwerte Hersteller\n| Kategorie | Herstellerangabe |\n|---|---|\n| Beschleunigung 0-100km/h | 9,2 s |\n| Höchstgeschwindigkeit | 214 km/h |\n| Fahrgeräusch | 68 dB |\n| Verbrauch Kurzstrecke (WLTP) | 7,5 l/100 km |\n| Verbrauch Stadtrand (WLTP) | 5,3 l/100 km |\n| Verbrauch Landstraße (WLTP) | 4,5 l/100 km |\n| Verbrauch Autobahn (WLTP) | 5,3 l/100 km |\n| Verbrauch kombiniert (WLTP) | 5,4 l/100 km |\n| CO2-Wert kombiniert (WLTP) | 121 g/km |\n| Tankgröße | 45,0 l | [...] \n## Sicherheitsausstattung\n| Kategorie | Herstellerangabe |\n|---|---|\n| Bremsassistent - Bezeichnung | Multikollisionsbremse |\n| City-Notbremsassistent | Serie |\n| Notbremsassistent | Paket |\n| Kollisionswarnung | Serie |\n| Antriebsschlupfregelung | Serie |\n| Antriebsschlupfregelung - Bezeichnung | Antriebsschlupfregelung |\n| Fahrdynamikregelung | Serie |\n| Fahrdynamikregelung - Bezeichnung | Elektronisches Stabilitätsprogramm |\n| Fahrdynamikregelung - Anhänger | Serie | [...] \n| Bremslicht dynamisch | Serie |\n| Bremslicht dynamisch - Bezeichnung | Aktivierung Warnblinkanlage |\n| Abbiegelicht | Paket |\n| Kurvenlicht | Paket |\n| Variable Lichtverteilung | Paket |\n| LED-Scheinwerfer | Serie |\n| Lichtsensor | Serie |\n| Regensensor | Serie |\n| Autom. Abstandsregelung | 320 Euro |\n| Stauassistent | Paket |\n| Fußgängererkennung | Serie |\n| Müdigkeitserkennung | Serie |",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/viii/326880"
     }
   ],
   "latestUpdate": {
