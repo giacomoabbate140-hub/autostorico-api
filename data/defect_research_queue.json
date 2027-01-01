@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T19:49:37.652953+00:00",
-  "cursor": 0,
+  "updatedAt": "2027-01-01T06:52:44.959145+00:00",
+  "cursor": 3,
   "candidates": [
     {
       "status": "approved",
@@ -10035,25 +10035,37 @@
       "title": "VW Golf 1.5 TSI ACT MOVE (12/22 - 02/24): Technische Daten, Bilder, Preise | ADAC",
       "snippet": "# Technische Daten des VW Golf 1.5 TSI ACT MOVE (12/22 - 02/24)\n## Messwerte Hersteller\n| Kategorie | Herstellerangabe |\n|---|---|\n| Beschleunigung 0-100km/h | 9,2 s |\n| Höchstgeschwindigkeit | 214 km/h |\n| Fahrgeräusch | 68 dB |\n| Verbrauch Kurzstrecke (WLTP) | 7,5 l/100 km |\n| Verbrauch Stadtrand (WLTP) | 5,3 l/100 km |\n| Verbrauch Landstraße (WLTP) | 4,5 l/100 km |\n| Verbrauch Autobahn (WLTP) | 5,3 l/100 km |\n| Verbrauch kombiniert (WLTP) | 5,4 l/100 km |\n| CO2-Wert kombiniert (WLTP) | 121 g/km |\n| Tankgröße | 45,0 l | [...] \n## Sicherheitsausstattung\n| Kategorie | Herstellerangabe |\n|---|---|\n| Bremsassistent - Bezeichnung | Multikollisionsbremse |\n| City-Notbremsassistent | Serie |\n| Notbremsassistent | Paket |\n| Kollisionswarnung | Serie |\n| Antriebsschlupfregelung | Serie |\n| Antriebsschlupfregelung - Bezeichnung | Antriebsschlupfregelung |\n| Fahrdynamikregelung | Serie |\n| Fahrdynamikregelung - Bezeichnung | Elektronisches Stabilitätsprogramm |\n| Fahrdynamikregelung - Anhänger | Serie | [...] \n| Bremslicht dynamisch | Serie |\n| Bremslicht dynamisch - Bezeichnung | Aktivierung Warnblinkanlage |\n| Abbiegelicht | Paket |\n| Kurvenlicht | Paket |\n| Variable Lichtverteilung | Paket |\n| LED-Scheinwerfer | Serie |\n| Lichtsensor | Serie |\n| Regensensor | Serie |\n| Autom. Abstandsregelung | 320 Euro |\n| Stauassistent | Paket |\n| Fußgängererkennung | Serie |\n| Müdigkeitserkennung | Serie |",
       "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/viii/326880"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2027-01-01T06:52:44.959145+00:00",
+      "make": "Audi",
+      "model": "A1",
+      "year": 2011,
+      "engine": "1.6 TDI CAYB",
+      "sourceName": "Audi Italia",
+      "sourceType": "manufacturer_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Gamma Audi A1 > Configura la tua nuova Audi",
+      "snippet": "Configura oraScopri di piùSono disponibili (801) auto nuoveSono disponibili (97) auto usate\n\nConsumo di carburante combinato\\: 6,2–5,8 l/100 km; Emissioni di CO₂ nel ciclo combinato\\: 141–131 g/km\n\nTorna su\n* #### Gamma Audi e Configuratore [...] \n* + Ricerca auto nuove\n  + Ricerca auto usate\n  + Confronta i modelli Audi\n  + Audi Prima Scelta :plus\n  + Audi for business\n  + Gamma auto per neopatentati\n  + Ecobonus\n  + Formule finanziarie e servizi\n  + Audi Value\n  + Audi Value Noleggio\n  + Audi Value Noleggio Usato\n  + Audi Value Noleggio P. IVA\n  + Audi Urban Value\n  + Audi Value Leasing\n  + Concessionarie Audi\n  + Richiedi un Preventivo\n  + Richiedi un Test Drive\n  + Contatti\n  + Richiedi informazioni\n* #### Servizi e Accessori [...] + Promozioni\n  + Servizi e Manutenzione\n  + Accessori Originali Audi\n  + Servizi di assistenza\n  + Guida per il consumatore sulle garanzie\n  + Restituzione e riciclo\n  + Contributo AdBlue®\n  + Campagna d'intervento\n  + Azioni di richiamo\n  + Schede di Soccorso\n  + Servizi digitali\n  + Functions on Demand\n  + Audi connect\n  + Temi\n  + myAudi\n  + Accedi a myAudi\n  + Partner Audi\n  + Richiesta assistenza\n  + Contatti\n© 2025 Volkswagen Group Italia S.p.A.",
+      "sourceUrl": "https://www.audi.it/it/modelli/a1"
     }
   ],
   "latestUpdate": {
-    "id": "2026-12-29T19:57:04.138046+00:00",
-    "updatedAt": "2026-12-29T19:57:04.138046+00:00",
-    "addedCount": 2,
-    "summary": "Trovate 2 nuove fonti ufficiali per Kia Sportage, in verifica.",
+    "id": "2027-01-01T06:52:44.959145+00:00",
+    "updatedAt": "2027-01-01T06:52:44.959145+00:00",
+    "addedCount": 1,
+    "summary": "Trovate 1 nuove fonti ufficiali per Audi A1, in verifica.",
     "details": [
-      "NHTSA: Vehicle Detail Search - 2026 Kia Sportage recalls | NHTSA",
-      "NHTSA: https://static.nhtsa.gov/odi/rcl/2018/RCLRPT-18V907-8049.PDF"
+      "Audi Italia: Gamma Audi A1 > Configura la tua nuova Audi"
     ],
     "sources": [
-      "https://www.nhtsa.gov/vehicle/2026/Kia/Sportage/recalls",
-      "https://static.nhtsa.gov/odi/rcl/2018/RCLRPT-18V907-8049.PDF"
+      "https://www.audi.it/it/modelli/a1"
     ],
     "vehicles": [
       {
-        "make": "Kia",
-        "model": "Sportage"
+        "make": "Audi",
+        "model": "A1"
       }
     ]
   }
