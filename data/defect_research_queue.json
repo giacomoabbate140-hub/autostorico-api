@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T06:52:44.959145+00:00",
-  "cursor": 3,
+  "updatedAt": "2027-01-01T19:51:06.539804+00:00",
+  "cursor": 6,
   "candidates": [
     {
       "status": "approved",
@@ -10049,23 +10049,121 @@
       "title": "Gamma Audi A1 > Configura la tua nuova Audi",
       "snippet": "Configura oraScopri di piùSono disponibili (801) auto nuoveSono disponibili (97) auto usate\n\nConsumo di carburante combinato\\: 6,2–5,8 l/100 km; Emissioni di CO₂ nel ciclo combinato\\: 141–131 g/km\n\nTorna su\n* #### Gamma Audi e Configuratore [...] \n* + Ricerca auto nuove\n  + Ricerca auto usate\n  + Confronta i modelli Audi\n  + Audi Prima Scelta :plus\n  + Audi for business\n  + Gamma auto per neopatentati\n  + Ecobonus\n  + Formule finanziarie e servizi\n  + Audi Value\n  + Audi Value Noleggio\n  + Audi Value Noleggio Usato\n  + Audi Value Noleggio P. IVA\n  + Audi Urban Value\n  + Audi Value Leasing\n  + Concessionarie Audi\n  + Richiedi un Preventivo\n  + Richiedi un Test Drive\n  + Contatti\n  + Richiedi informazioni\n* #### Servizi e Accessori [...] + Promozioni\n  + Servizi e Manutenzione\n  + Accessori Originali Audi\n  + Servizi di assistenza\n  + Guida per il consumatore sulle garanzie\n  + Restituzione e riciclo\n  + Contributo AdBlue®\n  + Campagna d'intervento\n  + Azioni di richiamo\n  + Schede di Soccorso\n  + Servizi digitali\n  + Functions on Demand\n  + Audi connect\n  + Temi\n  + myAudi\n  + Accedi a myAudi\n  + Partner Audi\n  + Richiesta assistenza\n  + Contatti\n© 2025 Volkswagen Group Italia S.p.A.",
       "sourceUrl": "https://www.audi.it/it/modelli/a1"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2027-01-01T19:51:06.539804+00:00",
+      "make": "Audi",
+      "model": "A3",
+      "year": 2017,
+      "engine": "1.6 TDI",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Audi A3 1.6 TDI 99g Attraction (DPF)",
+      "snippet": "# Amit neuem 1.6-TDI-Motor und spezieller Sparausrüstung ist\nmomentan die sparsamste Möglichkeit, einen neuen Audi zu fahren.2,2 TECHNIK/ UMWELT Die nur als Dreitürer lieferbare A3-Variante bietet die gewohnte hohe Audi-Qualität und zeigt sich voll alltagstauglich. Einige Ein-2,7 Karosserie/Kofferraum schränkungen muss man bei der lieferbaren Extra-Ausstattung machen (kein Schiebedach, keine Anhängerkupplung usw.). Auch der 1,8 Innenraum [...] \n## Kofferraum-Variabilität\nDie Bedienelemente der Klimaautomatik (Aufpreis) liegen insgesamt zu weit unten; einzelne Schalter sind nicht auf Anhieb zu finden. Positiv: es gibt eine Umluftautomatik. Der beim Dreitürer weit hinten angeordnete Gurt ist schlecht zu erreichen. Es fehlen vernünftige Becher- oder Flaschenhalter. Das Handschuhfach ist zerklüftet und daher schlecht nutzbar. [...] \n## 2,6 KOMFORT\n##### 2,1Sitze\n\nDie Vordersitze sind straff gepolstert, bieten dennoch genügend Komfort. Sitzfläche und Rückenlehne sind körpergerecht gestaltet und geben festen Halt. Der Seitenhalt in Kurven ist zufriedenstellend. Der Fahrersitz hat serienmäßig eine Höheneinstellung,",
+      "sourceUrl": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT4344_Audi_A3_16_TDI_99g_Attraction_DPF/Audi_A3_16_TDI_99g_Attraction_DPF.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2027-01-01T19:51:06.539804+00:00",
+      "make": "Audi",
+      "model": "A3",
+      "year": 2017,
+      "engine": "1.6 TDI",
+      "sourceName": "NHTSA",
+      "sourceType": "official_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Part 573 Safety Recall Report 17V-508",
+      "snippet": "# Part 573 Safety Recall Report 17V-508\n## Vehicle Information :\nVehicle 2 : 2017-2017 Audi A3 Sedan Vehicle Type : Body Style : Power Train : GAS Descriptive Information : Upon analysis, the scope was determined to be limited to vehicles built with data packet software from ECU R4 TFSI 2.0 EA888G3. Vehicles without this software are excluded from the recall scope. Production Dates : JAN 01, 1900 - JAN 01, 1900 VIN Range 1 : Begin : NR End : NR Not sequential [...] \n# Part 573 Safety Recall Report 17V-508Page 3\nfrom a stop or from a slow roll to acceleration. The vehicles can be immediately restarted. Audi received a small number of claims in April and May, 2017, but the number of claims grew substantially during the hot summer months. Audi's investigation revealed that the claims are all associated with hot weather areas. Although Audi recognizes that this issue occurs only at low speeds with immediate restart, Audi has decided to conduct the campaign as a safety recall. [...] \n\n## Description of Remedy :\n## Date of determination: August 09, 2017\n\nDescription of Remedy Program : Audi dealers will install updated software in affected vehicles. This work will be done free of charge for customers. Audi will not offer a reimbursement program in conjunction with this recall. How Remedy Component Differs Updated software does not contain the recall defect that was present/ from Recalled Component : installed in ECU R4 TFSI 2.0 EA888G3.",
+      "sourceUrl": "https://static.nhtsa.gov/odi/rcl/2017/RCLRPT-17V508-8565.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2027-01-01T19:51:06.539804+00:00",
+      "make": "Audi",
+      "model": "A3",
+      "year": 2017,
+      "engine": "1.6 TDI",
+      "sourceName": "What Car? Reliability Survey",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Used Audi A3 e-tron 2014-2018 review - reliability & common problems | What Car?",
+      "snippet": "# Used Audi A3 e-tron 2014-2018 reliability review\n## What should I look for in a used Audi A3?\n### Rear hub carrier\n### What are the most common problems with a used Audi A3?\n\nOn certain A3s produced between 1 August 2017 and 31 August 2017, there was an issue with the rear hub carrier not being manufactured to the correct standard. In extreme circumstances, the car could lose a rear wheel. A recall was issued to replace the carriers on affected cars.",
+      "sourceUrl": "https://www.whatcar.com/audi/a3/hatchback/used-review/n24179/reliability"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2027-01-01T19:51:06.539804+00:00",
+      "make": "Audi",
+      "model": "A3",
+      "year": 2017,
+      "engine": "1.6 TDI",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "ADAC Gebrauchtwageninformation",
+      "snippet": "# Gebrauchtwageninfo\n## Audi A3 (2012-2020) Diesel\n(wichtigste Motorvarianten)\n|TYP|1.6 TDI|1.6 TDI|1.6 TDI|2.0 TDI|2.0 TDI|\n|---|---|---|---|---|---|\n|Aufbau/Türen|SR/3|SR/3|SR/3|SR/3|SR/3|\n|Zylinder/Hubraum [-/ccm]|4/1598|4/1598|4/1598|4/1968|4/1968|\n|Leistung [kW/PS]|77/105|81/110|85/116|110/150|135/184|\n|Max. Drehmoment [Nm] bei U/min|250/1500|250/1500|250/1500|320/1750|380/1750|\n|Beschleunigung 0-100 km/h [s]|10,7|10,5|10,2|8,6|7,3| [...] \n|Höchstgeschwin- digkeit [km/h]|195|200|202|216|234|\n|Verbrauch Hersteller pro 100 km|3,8 l D (NEFZ)|3,8 l D (NEFZ)|4,0 l D (NEFZ)|4,1 l D (NEFZ)|4,1 l D (NEFZ)|\n|CO2 [g/km]|99 g/km|99 g/km|106 g/km|106 g/km|109 g/km|\n|CO2-Effizienzklasse|A|A|A|A|A| [...] \n|Anhängelast ge- bremst/ungebr. [kg]|1500/650|1500/650|1500/650|1600/670|1600/680|\n|Tankinhalt [l]|50,0|50,0|50,0|50,0|50,0|\n|Versicherungsklassen KH/VK/TK|17/19/23|17/19/23|17/19/23|19/19/23|19/21/25|\n|Steuer pro Jahr [Euro]|160|160|174|212|218|\n|Schadstoffklasse|Euro 5|Euro 6b (NEFZ)|Euro 6b (NEFZ)|Euro 5|Euro 6b (NEFZ)|",
+      "sourceUrl": "https://assets.adac.de/Autodatenbank/GWInfo/gw0266-audi-a3-2012-2020-diesel-bericht.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2027-01-01T19:51:06.539804+00:00",
+      "make": "Audi",
+      "model": "Q3",
+      "year": 2020,
+      "engine": "2.0 TDI",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Audi Q3 2.0 TDI S tronic (ab 09/26): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Technische Daten des Audi Q3 2.0 TDI S tronic (ab 09/26)\n## Motor und Antrieb\n| Kategorie | Herstellerangabe |\n|---|---|\n| Anzahl Ventile (Verbrennungsmotor) | 4 |\n| Hubraum (Verbrennungsmotor) | 1968 ccm |\n| Leistung / Drehmoment (Verbrennungsmotor) | 110 kW (150 PS) / 360 Nm |\n| Leistung maximal bei U/min. (Verbrennungsmotor) | 3000 U/min |\n| Drehmoment maximal bei U/min. (Verbrennungsmotor) | 1600 U/min |\n| Start-/Stopp-Automatik (Verbrennungsmotor) | Serie | [...] \n## Sicherheitsausstattung\n| Kategorie | Herstellerangabe |\n|---|---|\n| Spurwechselassistent | Paket |\n| Emergency Assistent | Serie |\n| Kreuzungsassistent | Serie |\n| Abbiegeassistent | Serie |\n| Querverkehrassistent hinten | Paket |\n| Ausstiegswarner | Paket |\n| Verkehrsschild-Erkennung | Serie |\n| Head-up-Display (HUD) | 800 Euro |\n| Speed-Limiter | Serie |\n| Intelligenter Geschwindigkeitsassistent | Serie |\n| Fernlichtassistent | Paket | [...] \n## Preise und Ausstattung\n| Kategorie | Herstellerangabe |\n|---|---|\n| Grundpreis | 48400 Euro |\n| Klassenübliche Ausstattung nach ADAC-Vorgabe | 1850 Euro |\n| Klimaanlage | Serie |\n| Zentralverriegelung | Serie |\n| Fensterheber elektr. vorne | Serie |\n| Fensterheber elektr. hinten | Serie |\n| Einparkhilfe | Serie |\n| Einparkhilfe - Bezeichnung | vo.+hi. mit Rückfahrkamera |",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/audi/q3/fj/351814"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2027-01-01T19:51:06.539804+00:00",
+      "make": "BMW",
+      "model": "Serie 1",
+      "year": 2015,
+      "engine": "2.0 diesel N47",
+      "sourceName": "Forum Auto Caradisiac",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Serie 1, moteur fiable ? - Série 1 - BMW - Forum Marques Automobile",
+      "snippet": "16 mai 201511 a Merci de ta réponse ! Disons que la puissance ne m’intéresse peu, enfin plus de 100 cv me conviennent, rapport a l'assurance ^^ Ce qui me fait peur, ce sont les problèmes moteurs, du style, casse de la chaîne ou autres ... ainsi que la durabilité dans le temps. A choisir, une essence ou diesel ? [...] 16 mai 201511 a La casse de la chaîne n'est présente que sur les diesel N47, qui équipent la phase 2 : 16d et 23d (existent pas sur phase 1), 18d à 143ch au lieu de 122 et 20d 177 au lieu de 163 Après il y a toujours des petits soucis assez récurrents, un peu plus présents sur phase 1 apparemment : celle qu'on doit retrouver le plus souvent est la panne du neiman électronique... BMW ne prend rien en charge... C'est pas systématique mais c'est une \"maladie\". [...] 16 mai 201511 a Je suis jeune aussi, je n'ai que 23 ans, et j'ai pas eu de soucis pour me faire assurer sur cette caisse (j'avais une A1 de 122ch avant, et ça a été bien plus galère). Tu es chez qui ? A ta place j'éviterais les diesel, même si ils sont normalement fiables, en cas de pannes ou simplement de pièces qui se rincent, ça peut vite arriver bien plus chère que sur une essence, surtout que les N45/N46 sont vraiment basiques de conception par rapport aux diesel.",
+      "sourceUrl": "https://forum-auto.caradisiac.com/topic/166125-serie-1-moteur-fiable"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2027-01-01T19:51:06.539804+00:00",
+      "make": "BMW",
+      "model": "Serie 1",
+      "year": 2015,
+      "engine": "2.0 diesel N47",
+      "sourceName": "Forum BMW",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "[Série 1.20d E82] est-elle concernée par la casse moteur? - FORUM BMW.fr",
+      "snippet": "# FORUM BMW.fr\nJ ai tout de même du mal à croire qu'une marque comme BMW laisse un problème récurrent pendant plus de 5 ans sans agir...à moins qu'ils ne comptent sur ce problème pour faire leur chiffre d'affaire au détriment de leurs clients...qui eux, après un problème comme celui-ci risquent fort de partir à la concurrence !  \n  \nJe voulais savoir si mon moteur est concerné par la casse, car on parle de moteur N47 mais personne ne dit clairement si le N47D20C est concerné.  \nMa voiture à 53000 kms. [...] \n### [Re: [Série 1.20d E82] est-elle concernée par la casse moteur](./viewtopic.php?p=722533&sid=915208e7a4a2a1dbda527baa4da01dea#p722533)\n* Citer\nMessage  par PDD »\n\nOui bien sur tous les moteur N47 (et N57!) sont potentiellement concernés, le 2d \"serait\" un peu moins touché...A vérifier. Bon il \"semble\" que 4 à 5% des moteurs sont concernés, pas trop de paranoÏa donc...\n\nHaut\n\ndid29 [...] \n\n### [Re: [Série 1.20d E82] est-elle concernée par la casse moteur](./viewtopic.php?p=722668&sid=915208e7a4a2a1dbda527baa4da01dea#p722668)\n* Citer\nMessage  par did29 »\n\nSalut  \nRegarde là petition-bmw-moteur-n47-probleme-chaine-de-distribution-t57166.html\n\nHaut\n\nnakamiki\n:   Membre Elite\n:   Messages : 3528\n:   Enregistré le : 18 mars 2012 09:46\n:   Véhicule : M5 E39 +318ti MK Turbo + M3 e46\n:   VIN (Les 7 derniers caractères) : patator",
+      "sourceUrl": "https://www.forum-bmw.fr/viewtopic.php?t=63816"
     }
   ],
   "latestUpdate": {
-    "id": "2027-01-01T06:52:44.959145+00:00",
-    "updatedAt": "2027-01-01T06:52:44.959145+00:00",
+    "id": "2027-01-01T19:51:06.539804+00:00",
+    "updatedAt": "2027-01-01T19:51:06.539804+00:00",
     "addedCount": 1,
-    "summary": "Trovate 1 nuove fonti ufficiali per Audi A1, in verifica.",
+    "summary": "Trovate 1 nuove fonti ufficiali per Audi A3, in verifica.",
     "details": [
-      "Audi Italia: Gamma Audi A1 > Configura la tua nuova Audi"
+      "NHTSA: Part 573 Safety Recall Report 17V-508"
     ],
     "sources": [
-      "https://www.audi.it/it/modelli/a1"
+      "https://static.nhtsa.gov/odi/rcl/2017/RCLRPT-17V508-8565.pdf"
     ],
     "vehicles": [
       {
         "make": "Audi",
-        "model": "A1"
+        "model": "A3"
       }
     ]
   }
