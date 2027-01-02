@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T06:10:29.538846+00:00",
-  "cursor": 9,
+  "updatedAt": "2027-01-02T13:42:29.995164+00:00",
+  "cursor": 12,
   "candidates": [
     {
       "status": "approved",
@@ -10231,6 +10231,62 @@
       "title": "Multijet no start. | FIAT Panda (Mk3) | Page 4 | The FIAT Forum",
       "snippet": "# Currently reading: Technical Multijet no start.\nNew fuel filter seems to have removed the high fuel temperature errors and I have connectors that font have broken release caps. However I am getting a spike drop in fuel pressure that throws up the warning light and it’s getting worse. It spikes down and straight back up.   \n   \n It seems to be be consistent with pressing the throttle pedal. But I’m not sure of that because it doesn’t happen at idle. [...] Fuel pressure has reached 550 bar at 2000rpm. The pressure drop is so steep, I think it’s being commanded by a valve or signal to a valve.  \n   \n Any ideas what can cause the fuel rail pressure to drop to zero and jump straight back? faulty valve? Faulty pressure sensor? [...] I cannot find a fuel pressure relief valve on the ECU listing.   \n   \n I did find the engine ECU earth was not connected. It is now and there’s no difference at all.   \n   \n It idles fine and revs no problem, but a normal acceleration throttle pedal under load causes the spike pressure drop. It works normally thereafter though with reduced power.   \n   \n Can the Crank Sensor cause transient faults? It’s unlikely as I’m becoming sure it happens when I load the engine.   \n   \n Latest trace",
       "sourceUrl": "https://www.fiatforum.com/threads/multijet-no-start.509736/page-4"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2027-01-02T13:42:29.995164+00:00",
+      "make": "Ford",
+      "model": "Fiesta",
+      "year": 2018,
+      "engine": "1.0 EcoBoost",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Autotest",
+      "snippet": "# Autotest\n## Ford Fiesta 1.0 EcoBoost Start/Stopp Titanium\nFünftüriger Kleinwagen mit Schrägheck (74 kW / 100 PS)\n\nit einem umfangreichen Facelift frischt Ford seinen Kleinwagen auf und bietet nun neben neuen Dreizylinder-Motoren eine ReiheADAC-URTEIL\n\n# Man innovativen Sicherheitssystemen an. Die neu gestaltete\n\n#### 2,4 AUTOTEST\n\nFrontpartie mit markantem Kühlergrill gehört optisch zu den auffälligsten Änderungen. [...] Der Motorraum ist beim EcoBoost unten komplett unverkleidet, dadurch wird nicht nur der Motor stark verschmutzt, sondern aufgrund der Luftverwirbelungen auch der Verbrauch erhöht. Die Fahrzeugflanken haben keine Leisten, die beim Parken die Karosserie vor dagegen schlagenden Autotüren schützen könnten. Das Wechseln der Scheinwerferlampen gestaltet sich schwierig. Die Motorhaube wird nur über einen Haltestab offen gehalten. [...] \n\n##### 2,9Alltagstauglichkeit\n\nDer Fiesta 1,0 EcoBoost besitzt eine zufriedenstellende Alltagstauglichkeit. Er bietet vier vollwertige Plätze und einen schmalen Notsitz hinten in der Mitte.\n\nDie Reichweite fällt dank des 42 l Tanks mit rund 840 km für einen Benziner großzügig aus.",
+      "sourceUrl": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT4886_Ford_Fiesta_1_0_EcoBoost_Start_Stopp_Titanium/Ford_Fiesta_1_0_EcoBoost_Start_Stopp_Titanium.pdf"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2027-01-02T13:42:29.995164+00:00",
+      "make": "Ford",
+      "model": "Fiesta",
+      "year": 2018,
+      "engine": "1.0 EcoBoost",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Ford Fiesta 1.0 EcoBoost Start/Stopp Trend (3-Türer) (06/17 - 05/18): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Technische Daten des Ford Fiesta 1.0 EcoBoost Start/Stopp Trend (3-Türer) (06/17 - 05/18)\n## Allgemein\n| Kategorie | Herstellerangabe |\n|---|---|\n| Marke | Ford |\n| Modell | Fiesta 1.0 EcoBoost Start/Stopp |\n| Typ | Trend (3-Türer) |\n| Baureihe | Fiesta (JHH) (06/17 - 01/22) |\n| Herstellerinterne Baureihenbezeichnung | JHH |\n| Modellstart | 06/17 |\n| Modellende | 05/18 |\n| Baureihenstart | 06/17 |\n| Baureihenende | 01/22 |\n| HSN/TSN Schlüsselnummern | 8566/BOF |\n| KFZ-Steuer ohne Befreiung/Jahr (kann durch WLTP abweichen) | 24 Euro |\n| CO2-Effizienzklasse | A |\n| Grundpreis | 15100 Euro | [...] \n## Messwerte Hersteller\n| Kategorie | Herstellerangabe |\n|---|---|\n| Beschleunigung 0-100km/h | 10,5 s |\n| Höchstgeschwindigkeit | 183 km/h |\n| Fahrgeräusch | 69 dB |\n| Verbrauch Innerorts (NEFZ) | 5,4 l/100 km |\n| Verbrauch Außerorts (NEFZ) | 3,6 l/100 km |\n| Verbrauch Gesamt (NEFZ) | 4,3 l/100 km |\n| CO2-Wert (NEFZ) | 97 g/km |\n| Tankgröße | 42,0 l | [...] \n## Preise und Ausstattung\n| Kategorie | Herstellerangabe |\n|---|---|\n| Berganfahrassistent | Serie |\n| Radio | 675 Euro |\n| Radio - Bezeichnung | Ford Audiosystem inkl. MyFord Dock |\n| Navigation | 1525 Euro |\n| Navigation - Bezeichnung | Farbdisplay |\n| Notruffunktion | Paket |\n| Alufelgen | 550 Euro |\n| Metallic-Lackierung | 565 Euro |",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/fiesta/viii/269271"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2027-01-02T13:42:29.995164+00:00",
+      "make": "Ford",
+      "model": "Focus",
+      "year": 2020,
+      "engine": "1.0 EcoBoost mild hybrid",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Ford Focus 1.0 EcoBoost Start/Stopp ST-Line Red (01/17 - 08/17): Technische Daten, Bilder, Preise | ADAC",
+      "snippet": "# Technische Daten des Ford Focus 1.0 EcoBoost Start/Stopp ST-Line Red (01/17 - 08/17)\n## Allgemein\n| Kategorie | Herstellerangabe |\n|---|---|\n| Marke | Ford |\n| Modell | Focus 1.0 EcoBoost Start/Stopp |\n| Typ | ST-Line Red |\n| Baureihe | Focus (DYB) (10/14 - 08/18) |\n| Herstellerinterne Baureihenbezeichnung | DYB |\n| Modellstart | 01/17 |\n| Modellende | 08/17 |\n| Baureihenstart | 10/14 |\n| Baureihenende | 08/18 |\n| HSN/TSN Schlüsselnummern | 8566/BES |\n| KFZ-Steuer ohne Befreiung/Jahr (kann durch WLTP abweichen) | 46 Euro |\n| CO2-Effizienzklasse | A |\n| Grundpreis | 25300 Euro | [...] \n## Sicherheitsausstattung\n| Kategorie | Herstellerangabe |\n|---|---|\n| Antriebsschlupfregelung - Bezeichnung | Traction Control System |\n| Fahrdynamikregelung | Serie |\n| Fahrdynamikregelung - Bezeichnung | Elektronisches Stabilitätsprogramm |\n| Fahrdynamikregelung - Anhänger | Paket |\n| Bremslicht dynamisch | Serie |\n| Bremslicht dynamisch - Bezeichnung | Flashing Brake Light |\n| Nebelscheinwerfer | Serie | [...] \n| Abbiegelicht | Paket |\n| Kurvenlicht | Paket |\n| Xenon-Scheinwerfer | 940 Euro |\n| Lichtsensor | Paket |\n| Regensensor | Paket |\n| Müdigkeitserkennung | Paket |\n| Spurhalteassistent | Paket |\n| Spurwechselassistent | Paket |\n| Querverkehrassistent hinten | Paket |\n| Verkehrsschild-Erkennung | Paket |\n| Speed-Limiter | Paket |\n| Fernlichtassistent | Paket |",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/iii-facelift/267080"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2027-01-02T13:42:29.995164+00:00",
+      "make": "Ford",
+      "model": "Focus",
+      "year": 2020,
+      "engine": "1.0 EcoBoost mild hybrid",
+      "sourceName": "ADAC Pannenstatistik",
+      "sourceType": "independent_candidate",
+      "researchCategory": "official_or_technical",
+      "title": "Ford Focus III (1. Facelift): Technische Daten, Preise | ADAC",
+      "snippet": "Focus (DYB)\n\nBaujahr: 2014 - 2018\n\n95Fahrzeugeausblenden\n\nFord Focus 1.6 Ti-VCT Ambiente (10/14 - 08/17)\n\nFord Focus 1.6 Ti-VCT Trend (10/14 - 08/18)\n\nFord Focus 1.0 EcoBoost Start/Stopp Ambiente (10/14 - 08/17)\n\nFord Focus 1.0 EcoBoost Start/Stopp Trend (10/14 - 08/18)\n\nFord Focus 1.0 EcoBoost Start/Stopp Cool & Connect (01/17 - 08/18)\n\nFord Focus 1.0 EcoBoost Start/Stopp Business Edition (10/14 - 08/18)\n\nFord Focus 1.0 EcoBoost Start/Stopp Titanium (10/14 - 08/18) [...] Ford Focus 1.0 EcoBoost 99g Start/Stopp Trend (10/14 - 08/17)\n\nFord Focus 1.0 EcoBoost 99g Start/Stopp Business Edition (10/14 - 08/17)\n\nFord Focus 1.0 EcoBoost 99g Start/Stopp Titanium (10/14 - 08/17)\n\nFord Focus 1.0 EcoBoost Start/Stopp Trend Automatik (07/15 - 08/18)\n\nFord Focus 1.0 EcoBoost Start/Stopp Cool & Connect Automatik (01/17 - 08/18)\n\nFord Focus 1.0 EcoBoost Start/Stopp Business Edition Automatik (07/15 - 08/18)\n\nFord Focus 1.0 EcoBoost Start/Stopp ST-Line (06/16 - 08/17) [...] Ford Focus 1.0 EcoBoost Start/Stopp ST-Line Automatik (06/16 - 08/18)\n\nFord Focus 1.0 EcoBoost Start/Stopp ST-Line Red (01/17 - 08/17)\n\nFord Focus 1.0 EcoBoost Start/Stopp ST-Line Red Automatik (01/17 - 08/17)\n\nFord Focus 1.0 EcoBoost Start/Stopp ST-Line Black (01/17 - 08/17)\n\nFord Focus 1.0 EcoBoost Start/Stopp ST-Line Black Automatik (01/17 - 08/17)\n\nFord Focus 1.0 EcoBoost Start/Stopp Titanium Automatik (07/15 - 08/18)\n\nFord Focus 1.0 EcoBoost Start/Stopp ST-Line (08/17 - 08/18)",
+      "sourceUrl": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/iii-facelift"
     }
   ],
   "latestUpdate": {
