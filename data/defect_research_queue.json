@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T19:51:06.539804+00:00",
-  "cursor": 6,
+  "updatedAt": "2027-01-02T06:10:29.538846+00:00",
+  "cursor": 9,
   "candidates": [
     {
       "status": "approved",
@@ -10147,6 +10147,90 @@
       "title": "[Série 1.20d E82] est-elle concernée par la casse moteur? - FORUM BMW.fr",
       "snippet": "# FORUM BMW.fr\nJ ai tout de même du mal à croire qu'une marque comme BMW laisse un problème récurrent pendant plus de 5 ans sans agir...à moins qu'ils ne comptent sur ce problème pour faire leur chiffre d'affaire au détriment de leurs clients...qui eux, après un problème comme celui-ci risquent fort de partir à la concurrence !  \n  \nJe voulais savoir si mon moteur est concerné par la casse, car on parle de moteur N47 mais personne ne dit clairement si le N47D20C est concerné.  \nMa voiture à 53000 kms. [...] \n### [Re: [Série 1.20d E82] est-elle concernée par la casse moteur](./viewtopic.php?p=722533&sid=915208e7a4a2a1dbda527baa4da01dea#p722533)\n* Citer\nMessage  par PDD »\n\nOui bien sur tous les moteur N47 (et N57!) sont potentiellement concernés, le 2d \"serait\" un peu moins touché...A vérifier. Bon il \"semble\" que 4 à 5% des moteurs sont concernés, pas trop de paranoÏa donc...\n\nHaut\n\ndid29 [...] \n\n### [Re: [Série 1.20d E82] est-elle concernée par la casse moteur](./viewtopic.php?p=722668&sid=915208e7a4a2a1dbda527baa4da01dea#p722668)\n* Citer\nMessage  par did29 »\n\nSalut  \nRegarde là petition-bmw-moteur-n47-probleme-chaine-de-distribution-t57166.html\n\nHaut\n\nnakamiki\n:   Membre Elite\n:   Messages : 3528\n:   Enregistré le : 18 mars 2012 09:46\n:   Véhicule : M5 E39 +318ti MK Turbo + M3 e46\n:   VIN (Les 7 derniers caractères) : patator",
       "sourceUrl": "https://www.forum-bmw.fr/viewtopic.php?t=63816"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2027-01-02T06:10:29.538846+00:00",
+      "make": "Citroen",
+      "model": "C3",
+      "year": 2019,
+      "engine": "1.2 PureTech",
+      "sourceName": "Passione Peugeot Auto Club Italia",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Estensione garanzia puretech - Passione Peugeot Auto Club Italia - FORUM",
+      "snippet": "App MyCitroen r. 1.51.1 associata a Samsung A51 con Android 13 e NAC WAVE2\n\nEx Citroen C3 Elegance 1,1 60hp 47k km :10/2006\n\nEx Fiat scudo JLX 1.9TD 90hp :12/1996 149k km\n\nAltro articolo utile forse anche per chi ha avuto problemi con AdBlue.\n\n ... 2-puretech\n\nAvatar utentevaletin83\n\nPeugeottista veterano\n\nMessaggi: 235\n\nIscritto il: 12/05/2022, 13:56\n\nLocalità: Belgrado\n\nIl motore Puretech ha causato non pochi problemi a Stellantis che non sono solamente tecnici. [...] Il Gruppo automobilistico ha fatto sapere di aver esteso la garanzia sulle precedenti generazioni di motori PureTech a causa dell'eccessivo consumo di olio e del degrado prematuro della cinghia di distribuzione, coprendo il 100% dei costi per un massimo di 10 anni o 180.000 chilometri sia per le parti che per la manodopera, a determinate condizioni. [...] Stellantis mette a disposizione una piattaforma online dedicata espressamente alla valutazione delle richieste di risarcimento da parte dei consumatori europei che avevano spese di riparazione con le precedenti generazioni di motori PureTech 1.0 e 1.2 (noti anche come EB) a causa del ben noto problema di un consumo eccessivo di olio e/o di un degrado prematuro della cinghia di distribuzione.",
+      "sourceUrl": "https://www.forumpassionepeugeot.it/viewtopic.php?t=126291"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2027-01-02T06:10:29.538846+00:00",
+      "make": "Citroen",
+      "model": "C3",
+      "year": 2019,
+      "engine": "1.2 PureTech",
+      "sourceName": "Citroën-Club Italia",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Citroën-Club e DS Forum • Leggi argomento - Consiglio Acquisto C3 1.2 83 CV benzina",
+      "snippet": "# Consiglio Acquisto C3 1.2 83 CV benzina\n| Autore | Messaggio |\n| --- | --- |\nsto pensando di sostituirla con una C3 nuova o km0 di cui mi sono innamorato da quando è uscita sul mercato.  Non ho grandi esigenze motoristiche pertanto mi limitavo al modello benzina 1.2 83 CV in versione o Shine o Feel Tech (in base a quello che c'è). Cosa mi dite di questo motore? Consumi? Affidabilità? Difetti particolari? Faccio circa 10.000 Km/anno e solitamente le auto me le faccio durare un po' di anni. Sono sempre stato \"metanista\", ma visti i [...] \ncambio auto perché è problematica e non vorrei trovare altre grane....  Qualsiasi parere è ben accetto!   Grazie, Buona Domenica. |  |  | --- | [...] \n|  |  |  |\n| --- | --- | --- |\nvolessi valutare un impianto a gpl o metano potrei avere problemi..... |  |  | --- |",
+      "sourceUrl": "https://www.citroen-club.it/forum/viewtopic.php?t=41748&p=552783"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2027-01-02T06:10:29.538846+00:00",
+      "make": "Citroen",
+      "model": "C3",
+      "year": 2019,
+      "engine": "1.2 PureTech",
+      "sourceName": "Passione Peugeot Auto Club Italia",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Cinghia distribuzione 1.2 PureTech 110 cv - Passione Peugeot Auto Club Italia - FORUM",
+      "snippet": "Saluti\n\nSaluti\n\nPartner 1,6 Hdi 90hp 264k km :10/2008  \nC3 Aircross 1,2 Puretech 110hp EAT6 129k km :05/2018Immagine  \nEx Citroen C3 Elegance 1,1 60hp 47k km :10/2006  \nEx Citroen C3 Picasso Exclusive 1,6 Hdi 92hp 72k km : 08/2014Immagine  \nEx Fiat scudo JLX 1.9TD 90hp :12/1996 149k km  \nApp MyCitroen r. 1.51.1 associata a Samsung A51 con Android 13 e NAC WAVE2\n\nEx Citroen C3 Elegance 1,1 60hp 47k km :10/2006\n\nEx Fiat scudo JLX 1.9TD 90hp :12/1996 149k km\n\nimmatricolata 29 luglio 2015 :mad: [...] 01/06/2016 Toyota auris hybrid touring sport.\n\nOpterei per un difetto congenito dei materiali di costruzione: investi intento del caso la Peugeot Italia, magari insistendo con l'officina autorizzata PSA oppure direttamente dal concessionario che ti ha venduto il veicolo.\n\nSaluti\n\nAvatar utenteRay208\n\nPeugeottista veterano\n\nMessaggi: 211\n\nIscritto il: 09/02/2019, 14:27\n\nL'usura precoce della cinghia di distribuzione è un problema noto dei motori Puretech. [...] Località: Firenze\n\nMi aggrego al problema, distribuzione sfaldata ma non rotta a 66.000km. Ad avvertirmi è stata la spia service con messaggio “difetto motore: far riparare veicolo”.  \nPer fortuna un lavoro, a detta loro, da 1400€ mi è stata riconosciuta una bella percentuale visto i tagliandi tutti fatti in casa.  \nPer farla breve devo pagare solo il cambio olio e filtro ora e un altro tra 1500km, 200€ totali.",
+      "sourceUrl": "https://www.forumpassionepeugeot.it/viewtopic.php?t=113910"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2027-01-02T06:10:29.538846+00:00",
+      "make": "Dacia",
+      "model": "Duster",
+      "year": 2018,
+      "engine": "1.5 dCi",
+      "sourceName": "Comunita Dacia",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Forum DACIA : duster 2 prestige dci 115 - Forum DACIA 3722538",
+      "snippet": "nagea\n\nLe\n\nBjr moi j'ai un sifflement au niveau de la pompe sur le réservoir de gazole qui résonne dans l'habitacle !\n\navez vous le même souci ?\n\nMerci\n\nj'ai un duster 115 dci blue 2020 neuf et apres un an et 15000km anomalie injection et polution,diagnostic mauvaise etancheite sur un cylindre donc certainement moteur a changer la voiture déjà trois semaines au garage [...] @wdeu22634451 Bonjour J'ai le même problème regeneration fap, xx vidange, 2 reprogrammation et toujour pareil tout les 8 a 10000km\n\nBonjour . j'ai le même modèle depuis 14 mois et je n'ai absolument rien à lui reprocher . il est en boite auto et c'est un pur régal . 5,2 L tout confondu .aucun soucis aucune panne désolé pour les mauvaises langues mais cela fonctionne très bien [...] Exact la marque à bien améliorer le duster qui est plus confortable et silencieux .moi je l ai aussi en prestige et avec la boîte auto(edc)c est super.c est le troisième duster que j ai et jamais de soucis avec aucun des trois\n\nbonne route",
+      "sourceUrl": "https://communaute.dacia.fr/forum/DACIA/DACIA-DUSTER/DUSTER-2--PRESTIGE--DCI-115/3722538/188999"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2027-01-02T06:10:29.538846+00:00",
+      "make": "Fiat",
+      "model": "Panda",
+      "year": 2018,
+      "engine": "1.3 Multijet",
+      "sourceName": "FIAT Forum",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "multijet | Page 3 | The FIAT Forum",
+      "snippet": "# multijet\n### Technical 1.3 multijet injectors\n\n   Hi guys I have a strange one for you. I have bought a Alfa Mito 1.3jtdm. (Same engine as 1.3jtd Grande) I bought it with engine problems I am nearly there just a small problem with smoking on start up (black smoke). I have replaced all the injectors and programmed with Multiecuscan no problem...\n   * deltadeano\n   * Thread\n   * diesel   grande   injectors   multiecuscan   multijet\n   * Replies: 0\n   * Forum: Grande Punto\n3. JosephOne [...] \n### Technical 6 speed 'box in a 1.3 multijet?\n\n   I know that some of the GP 1.3 multijets had a 6 speed box, I was just wondering if it was possible to fit one to my Panda multijet, as she really doesn't feel comfortable cruising at motorway speeds! Or as another thought, does anybody know if the 100hp 'box and linkage would fit without much...\n   * DangerousDave\n   * Thread\n   * 6 speed   gearbox   multijet   panda\n   * Replies: 5\n   * Forum: Panda (Mk3)\n5. T",
+      "sourceUrl": "https://fiatforum.com/tags/multijet/page-3"
+    },
+    {
+      "status": "pending_review",
+      "collectedAt": "2027-01-02T06:10:29.538846+00:00",
+      "make": "Fiat",
+      "model": "Panda",
+      "year": 2018,
+      "engine": "1.3 Multijet",
+      "sourceName": "FIAT Forum",
+      "sourceType": "community_candidate",
+      "researchCategory": "community",
+      "title": "Multijet no start. | FIAT Panda (Mk3) | Page 4 | The FIAT Forum",
+      "snippet": "# Currently reading: Technical Multijet no start.\nNew fuel filter seems to have removed the high fuel temperature errors and I have connectors that font have broken release caps. However I am getting a spike drop in fuel pressure that throws up the warning light and it’s getting worse. It spikes down and straight back up.   \n   \n It seems to be be consistent with pressing the throttle pedal. But I’m not sure of that because it doesn’t happen at idle. [...] Fuel pressure has reached 550 bar at 2000rpm. The pressure drop is so steep, I think it’s being commanded by a valve or signal to a valve.  \n   \n Any ideas what can cause the fuel rail pressure to drop to zero and jump straight back? faulty valve? Faulty pressure sensor? [...] I cannot find a fuel pressure relief valve on the ECU listing.   \n   \n I did find the engine ECU earth was not connected. It is now and there’s no difference at all.   \n   \n It idles fine and revs no problem, but a normal acceleration throttle pedal under load causes the spike pressure drop. It works normally thereafter though with reduced power.   \n   \n Can the Crank Sensor cause transient faults? It’s unlikely as I’m becoming sure it happens when I load the engine.   \n   \n Latest trace",
+      "sourceUrl": "https://www.fiatforum.com/threads/multijet-no-start.509736/page-4"
     }
   ],
   "latestUpdate": {
